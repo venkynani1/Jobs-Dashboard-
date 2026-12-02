@@ -1,7 +1,113 @@
 {
-  "refreshedAt": "2026-12-02T17:24:47+05:30",
-  "nextRefreshAt": "2026-12-02T18:57:00+05:30",
+  "refreshedAt": "2026-12-03T04:20:36+05:30",
+  "nextRefreshAt": "2026-12-03T06:57:00+05:30",
   "jobs": [
+    {
+      "id": "bosch-cost-engineering-benchmarking-bangalore",
+      "company": "Bosch",
+      "role": "Cost Engineering & Benchmarking",
+      "location": "bangalore, India",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000164813094",
+      "sourceType": "official",
+      "source": "smartrecruiters",
+      "postedOn": "2026-12-02",
+      "foundOn": "3 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "bosch-active-test-engineer-specialist-bangalore",
+      "company": "Bosch",
+      "role": "Active Test Engineer- Specialist",
+      "location": "bangalore, India",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000164800705",
+      "sourceType": "official",
+      "source": "smartrecruiters",
+      "postedOn": "2026-12-02",
+      "foundOn": "3 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "salesforce-account-executive-india-gurgaon",
+      "company": "Salesforce",
+      "role": "Account Executive",
+      "location": "India - Gurgaon",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Gurgaon/Account-Executive---Manufacturing-Industry_JR354799",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-03",
+      "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
+      "foundOn": "3 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "dbs-tech-india-analyst-credit-analyst-small-medium-enterprises-mumbai",
+      "company": "DBS Tech India",
+      "role": "Analyst, Credit Analyst, Small Medium Enterprises",
+      "location": "Mumbai",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Mumbai/Analyst--Credit-Analyst--Small-Medium-Enterprises_WD91343",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-03",
+      "careersUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers",
+      "foundOn": "3 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
     {
       "id": "amazon-software-development-engineer-contractor-row-sc-tech-job-10616535-gurugra",
       "company": "Amazon",
@@ -19,7 +125,7 @@
       "postedOn": "2026-11-30",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "2 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -54,36 +160,7 @@
       "postedOn": "2026-12-02",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "2 Dec",
-      "isNew": true,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "visa-finance-analyst-it-sox-audit-in-bengaluru",
-      "company": "Visa",
-      "role": "Finance Analyst (IT SOX Audit)",
-      "location": "IN - Bengaluru, India",
-      "experience": "3–5 years",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "Communication"
-      ],
-      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Finance-Analyst--IT-SOX-Audit-_REF090608W",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-02",
-      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
-      "foundOn": "2 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -111,7 +188,7 @@
       "source": "lever",
       "postedOn": "2026-12-02",
       "foundOn": "2 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -137,7 +214,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-02",
       "foundOn": "2 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -163,7 +240,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-02",
       "foundOn": "2 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -198,7 +275,7 @@
       "postedOn": "2026-12-01",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "2 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -233,43 +310,7 @@
       "postedOn": "2026-12-01",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "2 Dec",
-      "isNew": true,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "salesforce-sales-compensation-associate-analyst-india-hyderabad",
-      "company": "Salesforce",
-      "role": "Sales Compensation Associate Analyst",
-      "location": "India - Hyderabad",
-      "experience": "3+ yrs",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "Python",
-        "SQL",
-        "Machine Learning",
-        "RAG",
-        "Prompt Engineering",
-        "Excel",
-        "Salesforce",
-        "Communication"
-      ],
-      "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-02",
-      "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
-      "foundOn": "2 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -295,7 +336,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-02",
       "foundOn": "2 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -321,7 +362,7 @@
       "source": "rss:freshershunt",
       "postedOn": "2026-12-02",
       "foundOn": "2 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "service",
       "salary": {
         "min": 3.5,
@@ -347,7 +388,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-02",
       "foundOn": "2 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": null,
@@ -373,7 +414,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-02",
       "foundOn": "2 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "service",
       "salary": {
         "min": 2.5,
@@ -399,7 +440,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-02",
       "foundOn": "2 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 3,
@@ -439,87 +480,6 @@
         "max": null,
         "estimated": true,
         "text": "Stipend (internship)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "dbs-tech-india-associate-application-developer-institutional-banking-group-techn",
-      "company": "DBS Tech India",
-      "role": "Associate, Application Developer, Institutional Banking Group Technology",
-      "location": "Hyderabad - DTI Skyview SEZ",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "DevOps"
-      ],
-      "keywords": [
-        "Java",
-        "Spring Boot",
-        "Spring",
-        "Microservices",
-        "Oracle",
-        "MongoDB",
-        "Jenkins",
-        "CI/CD",
-        "Git",
-        "Agile",
-        "Communication"
-      ],
-      "applyUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Hyderabad---DTI-Skyview-SEZ/Associate--Application-Developer--Institutional-Banking-Group-Technology_WD91212",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-01",
-      "careersUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers",
-      "foundOn": "1 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "dbs-tech-india-analyst-application-developer-institutional-banking-group-technol",
-      "company": "DBS Tech India",
-      "role": "Analyst, Application Developer, Institutional Banking Group Technology",
-      "location": "Hyderabad - DTI Skyview SEZ",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "DevOps"
-      ],
-      "keywords": [
-        "Java",
-        "Spring Boot",
-        "Spring",
-        "Microservices",
-        "React",
-        "Angular",
-        "SQL",
-        "Jenkins",
-        "CI/CD",
-        "Git",
-        "Agile",
-        "Scrum"
-      ],
-      "applyUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Hyderabad---DTI-Skyview-SEZ/Analyst--Application-Developer--Institutional-Banking-Group-Technology_WD91199",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-01",
-      "careersUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers",
-      "foundOn": "1 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
       },
       "similar": 0
     },
@@ -636,38 +596,6 @@
       "source": "amazon",
       "postedOn": "2026-12-01",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "1 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "visa-wfp-associate-in-bengaluru",
-      "company": "Visa",
-      "role": "WFP Associate",
-      "location": "IN - Bengaluru, India",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "Power BI",
-        "Tableau",
-        "Excel",
-        "ServiceNow"
-      ],
-      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/WFP-Associate_REF091121W",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-01",
-      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
       "foundOn": "1 Dec",
       "isNew": false,
       "companyType": "product",
@@ -1161,38 +1089,6 @@
       "similar": 0
     },
     {
-      "id": "intel-android-hal-camera-domain-engineer-india",
-      "company": "Intel",
-      "role": "Android HAL Camera Domain Engineer",
-      "location": "India, Bangalore",
-      "experience": "3+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "DevOps",
-        "Java"
-      ],
-      "keywords": [
-        "C++",
-        "Linux"
-      ],
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/Android-HAL-Camera-Domain-Engineer_JR0289181",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-16",
-      "careersUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External",
-      "foundOn": "30 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "bosch-software-architect-ebh-10-years-hosur-road-bangalore",
       "company": "Bosch",
       "role": "Software_Architect_EBH_10+Years",
@@ -1281,148 +1177,6 @@
       "postedOn": "2026-11-09",
       "careersUrl": "https://micron.wd1.myworkdayjobs.com/en-US/External",
       "foundOn": "30 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "intel-cloud-software-development-engineer-india",
-      "company": "Intel",
-      "role": "Cloud Software Development Engineer",
-      "location": "India, Bangalore",
-      "experience": "3+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "DevOps",
-        "Python"
-      ],
-      "keywords": [
-        "Java",
-        "Spring Boot",
-        "Spring",
-        "Python",
-        "Angular",
-        "Docker",
-        "Kubernetes",
-        "Terraform",
-        "Jenkins",
-        "GitHub Actions",
-        "CI/CD",
-        "Linux"
-      ],
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/Cloud-Software-Development-Engineer_JR0287692",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-03",
-      "careersUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External",
-      "foundOn": "29 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "intel-ai-model-optimization-engineer-india",
-      "company": "Intel",
-      "role": "AI Model Optimization Engineer",
-      "location": "India, Bangalore",
-      "experience": "2+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "AI/ML",
-        "DevOps"
-      ],
-      "keywords": [
-        "Python",
-        "C++",
-        "Linux",
-        "Git",
-        "Machine Learning",
-        "Deep Learning",
-        "TensorFlow",
-        "PyTorch",
-        "LLM",
-        "GenAI",
-        "Algorithms",
-        "Communication"
-      ],
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/AI-Model-Optimization-Engineer_JR0288104-1",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-02",
-      "careersUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External",
-      "foundOn": "29 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "intel-os-development-engineer-india",
-      "company": "Intel",
-      "role": "OS Development Engineer",
-      "location": "India, Bangalore",
-      "experience": "3+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "Python",
-        "C++",
-        "Networking"
-      ],
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/OS-Development-Engineer_JR0288723",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-03",
-      "careersUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External",
-      "foundOn": "29 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "intel-memory-electrical-validation-engineer-india",
-      "company": "Intel",
-      "role": "Memory Electrical Validation Engineer",
-      "location": "India, Bangalore",
-      "experience": "3+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/Memory-Electrical-Validation-Engineer_JR0287714",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-12",
-      "careersUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External",
-      "foundOn": "29 Nov",
       "isNew": false,
       "companyType": "product",
       "salary": {
@@ -1756,36 +1510,6 @@
       "similar": 0
     },
     {
-      "id": "visa-associate-technical-program-analyst-3-4-years-of-experience-in-project-mana",
-      "company": "Visa",
-      "role": "Associate Technical Program Analyst (3-4 years of experience in Project Management, Workplace Portfolio, Stakeholder Mgt.)",
-      "location": "IN - Bengaluru, India",
-      "experience": "3-4 years",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "Agile",
-        "Communication"
-      ],
-      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Associate-Technical-Program-Analyst_REF084974W",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-05",
-      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
-      "foundOn": "29 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "motorola-solutions-software-engineer-i-bangalore",
       "company": "Motorola Solutions",
       "role": "Software Engineer I",
@@ -1841,7 +1565,7 @@
       "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Product-Analyst_REF090603W",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-11-17",
+      "postedOn": "2026-11-18",
       "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
       "foundOn": "29 Nov",
       "isNew": false,
@@ -1875,42 +1599,6 @@
       "source": "workday",
       "postedOn": "2026-11-24",
       "careersUrl": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers",
-      "foundOn": "29 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "nvidia-research-scientist-nemotron-india-3-locations",
-      "company": "NVIDIA",
-      "role": "Research Scientist - Nemotron India",
-      "location": "3 Locations",
-      "experience": "3+ yrs",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "Python",
-        "C++",
-        "Machine Learning",
-        "Deep Learning",
-        "NLP",
-        "Computer Vision",
-        "PyTorch",
-        "Excel"
-      ],
-      "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Research-Scientist---Nemotron-India_JR2028483",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-19",
-      "careersUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite",
       "foundOn": "29 Nov",
       "isNew": false,
       "companyType": "product",
@@ -2061,47 +1749,6 @@
       "similar": 0
     },
     {
-      "id": "dbs-tech-india-associate-avaloq-developer-consumer-banking-group-technology-hyde",
-      "company": "DBS Tech India",
-      "role": "Associate, Avaloq Developer, Consumer Banking Group Technology",
-      "location": "Hyderabad - DTI Waverock SEZ",
-      "experience": "2+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "AI/ML"
-      ],
-      "keywords": [
-        "Java",
-        "SQL",
-        "PL/SQL",
-        "Oracle",
-        "ETL",
-        "Linux",
-        "Shell scripting",
-        "Git",
-        "Agile",
-        "Scrum",
-        "Communication",
-        "Stakeholder management"
-      ],
-      "applyUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Hyderabad---DTI-Waverock-SEZ/Associate--Avaloq-Developer--Consumer-Banking-Group-Technology_WD90860",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-28",
-      "careersUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers",
-      "foundOn": "28 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "micron-technology-software-engineer-it-enterprise-applications-hyderabad-phoenix",
       "company": "Micron Technology",
       "role": "Software Engineer - IT Enterprise Applications",
@@ -2232,20 +1879,13 @@
         "SDE"
       ],
       "keywords": [
-        "Java",
-        "Python",
-        "JavaScript",
-        "React",
-        "Node.js",
-        "C#",
-        "SQL",
-        "OOP",
-        "Communication"
+        "REST",
+        "Jira"
       ],
-      "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8414242",
+      "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8028473",
       "sourceType": "official",
       "source": "greenhouse",
-      "postedOn": "2026-12-02",
+      "postedOn": "2026-11-05",
       "foundOn": "28 Nov",
       "isNew": false,
       "companyType": "product",
@@ -2641,47 +2281,6 @@
       "similar": 0
     },
     {
-      "id": "paypal-machine-learning-engineer-fraud-crypto-debit-card-2-locations",
-      "company": "PayPal",
-      "role": "Machine Learning Engineer, Fraud (Crypto & Debit Card)",
-      "location": "2 Locations",
-      "experience": "1+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "AI/ML"
-      ],
-      "keywords": [
-        "Python",
-        "SQL",
-        "Spark",
-        "AWS",
-        "Azure",
-        "GCP",
-        "Git",
-        "Machine Learning",
-        "TensorFlow",
-        "PyTorch",
-        "scikit-learn",
-        "Communication"
-      ],
-      "applyUrl": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Machine-Learning-Engineer--Fraud--Crypto---Debit-Card-_R0139149",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-20",
-      "careersUrl": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs",
-      "foundOn": "28 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "kaleris-technical-writer-chennai",
       "company": "Kaleris",
       "role": "Technical Writer",
@@ -2703,7 +2302,7 @@
       "applyUrl": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers/job/Chennai/Technical-Writer_R-100645",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-11-28",
+      "postedOn": "2026-11-29",
       "careersUrl": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers",
       "foundOn": "28 Nov",
       "isNew": false,
@@ -2844,41 +2443,6 @@
         "max": 20,
         "estimated": true,
         "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "nvidia-global-trade-compliance-analyst-india",
-      "company": "NVIDIA",
-      "role": "Global Trade Compliance Analyst",
-      "location": "India, Pune",
-      "experience": "3+ yrs",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "Jira",
-        "Deep Learning",
-        "Excel",
-        "Salesforce",
-        "SAP",
-        "Communication",
-        "MS Office"
-      ],
-      "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Pune/Global-Trade-Compliance-Analyst_JR2028679",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-04",
-      "careersUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite",
-      "foundOn": "28 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
       },
       "similar": 0
     },
@@ -3229,43 +2793,6 @@
       "similar": 0
     },
     {
-      "id": "dbs-tech-india-associate-quality-assurance-engineer-institutional-banking-group-",
-      "company": "DBS Tech India",
-      "role": "Associate, Quality Assurance Engineer, Institutional Banking Group Technology",
-      "location": "Hyderabad - DTI Skyview SEZ",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "DevOps"
-      ],
-      "keywords": [
-        "Java",
-        "Python",
-        "JavaScript",
-        "CI/CD",
-        "Selenium",
-        "Playwright",
-        "Agile",
-        "Scrum"
-      ],
-      "applyUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Hyderabad---DTI-Skyview-SEZ/Associate--Quality-Assurance-Engineer--Institutional-Banking-Group-Technology_WD90804",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-20",
-      "careersUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers",
-      "foundOn": "27 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "mongodb-early-talent-recruiter-gurugram",
       "company": "MongoDB",
       "role": "Early Talent Recruiter",
@@ -3489,7 +3016,7 @@
         "Tableau",
         "Communication"
       ],
-      "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8346263",
+      "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8334053",
       "sourceType": "official",
       "source": "greenhouse",
       "postedOn": "2026-11-05",
@@ -3820,41 +3347,6 @@
         "max": null,
         "estimated": true,
         "text": "Stipend (internship)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "dbs-tech-india-associate-quality-assurance-regional-product-development-hyderaba",
-      "company": "DBS Tech India",
-      "role": "Associate, Quality Assurance, Regional Product Development",
-      "location": "Hyderabad - DTI Waverock SEZ",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "Java",
-        "TypeScript",
-        "Jenkins",
-        "CI/CD",
-        "Git",
-        "Playwright",
-        "Agile"
-      ],
-      "applyUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Hyderabad---DTI-Waverock-SEZ/Associate--Quality-Assurance--Regional-Product-Development_WD90570",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-20",
-      "careersUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers",
-      "foundOn": "27 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
       },
       "similar": 0
     },
@@ -4294,82 +3786,6 @@
       "similar": 0
     },
     {
-      "id": "intel-gpu-software-system-management-engineer-india",
-      "company": "Intel",
-      "role": "GPU Software System Management Engineer",
-      "location": "India, Bangalore",
-      "experience": "3+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "DevOps"
-      ],
-      "keywords": [
-        "Python",
-        "C++",
-        "Go",
-        "Kubernetes",
-        "Ansible",
-        "CI/CD",
-        "Linux",
-        "Bash",
-        "Prometheus",
-        "Grafana"
-      ],
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/GPU-Software-System-Management-Engineer_JR0289214",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-19",
-      "careersUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External",
-      "foundOn": "26 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "paypal-software-engineer-android-bangalore",
-      "company": "PayPal",
-      "role": "Software Engineer, Android",
-      "location": "Bangalore, Karnataka, India",
-      "experience": "1 to 3 years",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "Java"
-      ],
-      "keywords": [
-        "Java",
-        "Go",
-        "Kotlin",
-        "CI/CD",
-        "REST",
-        "GraphQL",
-        "Networking",
-        "Communication"
-      ],
-      "applyUrl": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer--Android_R0138414-1",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-19",
-      "careersUrl": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs",
-      "foundOn": "26 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "rubrik-software-engineer-ui-winter-intern-bangalore",
       "company": "Rubrik",
       "role": "Software Engineer (UI) - Winter Intern",
@@ -4588,35 +4004,6 @@
       "similar": 0
     },
     {
-      "id": "dbs-tech-india-officer-customer-service-officer-consumer-banking-group-royapuram",
-      "company": "DBS Tech India",
-      "role": "Officer, Customer Service Officer, Consumer Banking Group",
-      "location": "Royapuram, Chennai",
-      "experience": "2-4 years",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "Communication"
-      ],
-      "applyUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Royapuram-Chennai/Officer--Customer-Service-Officer--Consumer-Banking-Group_WD91050",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-26",
-      "careersUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers",
-      "foundOn": "26 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "swiggy-captain-2-bengaluru",
       "company": "Swiggy",
       "role": "Captain 2",
@@ -4725,64 +4112,6 @@
         "text": "₹15–35 LPA (est.)"
       },
       "similar": 2
-    },
-    {
-      "id": "nvidia-system-software-engineer-2-locations",
-      "company": "NVIDIA",
-      "role": "System Software Engineer",
-      "location": "2 Locations",
-      "experience": "3+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "C++",
-        "Algorithms",
-        "Communication"
-      ],
-      "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-25",
-      "careersUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite",
-      "foundOn": "26 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "intel-gpu-logic-design-engineer-india",
-      "company": "Intel",
-      "role": "GPU Logic Design Engineer",
-      "location": "India, Bangalore",
-      "experience": "0-1 years",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/GPU-Logic-Design-Engineer_JR0288631",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-25",
-      "careersUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External",
-      "foundOn": "26 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
     },
     {
       "id": "bosch-generative-ai-agent-systems-engineer-bangalore",
@@ -5274,65 +4603,6 @@
       "similar": 0
     },
     {
-      "id": "intel-cpu-verification-engineer-india",
-      "company": "Intel",
-      "role": "CPU Verification Engineer",
-      "location": "India, Bangalore",
-      "experience": "3+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "Python"
-      ],
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/CPU-Verification-Engineer_JR0289257",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-17",
-      "careersUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External",
-      "foundOn": "25 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "paypal-software-engineer-web-2-locations",
-      "company": "PayPal",
-      "role": "Software Engineer, Web",
-      "location": "2 Locations",
-      "experience": "1+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "React",
-        "Communication"
-      ],
-      "applyUrl": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer--Web_R0138963-1",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-25",
-      "careersUrl": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs",
-      "foundOn": "25 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "bosch-in-rbai-engineer-smt-team-leader-production-in-bengaluru",
       "company": "Bosch",
       "role": "IN_RBAI_Engineer - SMT Team Leader Production_IN",
@@ -5664,7 +4934,7 @@
       "applyUrl": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Analyst--Tax---GIR-Compliance_R0138590",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-11-24",
+      "postedOn": "2026-11-25",
       "careersUrl": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs",
       "foundOn": "25 Nov",
       "isNew": false,
@@ -6093,7 +5363,7 @@
       "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Global-Safety---Security-Systems-Analyst---Physical-Security-Systems-Solutions-Engineering-Physical-Security-Technology_REF088925W",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-11-24",
+      "postedOn": "2026-11-25",
       "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
       "foundOn": "24 Nov",
       "isNew": false,
@@ -6103,45 +5373,6 @@
         "max": 35,
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "intel-software-application-development-engineer-india",
-      "company": "Intel",
-      "role": "Software Application Development Engineer",
-      "location": "India, Bangalore",
-      "experience": "2+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "Java",
-        "Python",
-        "React",
-        "Angular",
-        "C++",
-        "Docker",
-        "Jenkins",
-        "JUnit",
-        "Selenium",
-        "Agile",
-        "Communication"
-      ],
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/Software-Application-Development-Engineer_JR0289555",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-24",
-      "careersUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External",
-      "foundOn": "24 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
       },
       "similar": 0
     },
