@@ -1,7 +1,447 @@
 {
-  "refreshedAt": "2026-12-03T04:20:36+05:30",
-  "nextRefreshAt": "2026-12-03T06:57:00+05:30",
+  "refreshedAt": "2026-12-03T21:29:05+05:30",
+  "nextRefreshAt": "2026-12-04T06:57:00+05:30",
   "jobs": [
+    {
+      "id": "visa-associate-technical-program-analyst-3-4-years-of-experience-in-project-mana",
+      "company": "Visa",
+      "role": "Associate Technical Program Analyst (3-4 years of experience in Project Management, Workplace Portfolio, Stakeholder Mgt.)",
+      "location": "IN - Bengaluru, India",
+      "experience": "3-4 years",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Associate-Technical-Program-Analyst_REF084974W",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-11-05",
+      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
+      "foundOn": "3 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "bosch-developer-c-adas-bangalore",
+      "company": "Bosch",
+      "role": "Developer : C++/ADAS",
+      "location": "bangalore, India",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [
+        "C++"
+      ],
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000164988028",
+      "sourceType": "official",
+      "source": "smartrecruiters",
+      "postedOn": "2026-12-03",
+      "foundOn": "3 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "bosch-ai-data-engineer-bpm-products-celonis-signavio-soroco-bengaluru",
+      "company": "Bosch",
+      "role": "AI Data Engineer - BPM products (Celonis, Signavio, Soroco)",
+      "location": "bengaluru, India",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "AI/ML",
+        "Python"
+      ],
+      "keywords": [],
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000164960269",
+      "sourceType": "official",
+      "source": "smartrecruiters",
+      "postedOn": "2026-12-03",
+      "foundOn": "3 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "visa-wfp-associate-in-bengaluru",
+      "company": "Visa",
+      "role": "WFP Associate",
+      "location": "IN - Bengaluru, India",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/WFP-Associate_REF091121W",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-01",
+      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
+      "foundOn": "3 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "bosch-feature-owner-for-functions-bengaluru",
+      "company": "Bosch",
+      "role": "Feature Owner for Functions",
+      "location": "bengaluru, India",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000164981140",
+      "sourceType": "official",
+      "source": "smartrecruiters",
+      "postedOn": "2026-12-03",
+      "foundOn": "3 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "thales-thales-internship-2027-software-intern-bangalore-apply-now-bangalore",
+      "company": "Thales",
+      "role": "Thales Internship 2027 | Software Intern | Bangalore — Apply Now",
+      "location": "Bangalore",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "Python",
+        "Java"
+      ],
+      "keywords": [
+        "Java",
+        "Python",
+        "C++"
+      ],
+      "applyUrl": "https://freshershunt.in/thales-internship-2027/",
+      "sourceType": "aggregator",
+      "source": "rss:freshershunt",
+      "postedOn": "2026-12-03",
+      "foundOn": "3 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": null,
+        "max": null,
+        "estimated": true,
+        "text": "Stipend (internship)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "amazon-amazon-recruitment-2026-associate-retail-process-cmt-india",
+      "company": "Amazon",
+      "role": "Amazon Recruitment 2026 – Associate Retail Process, CMT",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/amazon-recruitment-2026-associate-retail-process-cmt/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-03",
+      "foundOn": "3 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "empower-empower-recruitment-2026-analyst-data-science-mktg-india",
+      "company": "Empower",
+      "role": "Empower Recruitment 2026 – Analyst Data Science Mktg",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "AI/ML"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/empower-recruitment-2026-analyst-data-science-mktg/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-03",
+      "foundOn": "3 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 4,
+        "max": 10,
+        "estimated": true,
+        "text": "₹4–10 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "target-target-recruitment-2026-ux-designer-bangalore-bangalore",
+      "company": "Target",
+      "role": "Target Recruitment 2026 – UX Designer, Bangalore",
+      "location": "Bangalore",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/target-recruitment-2026-ux-designer/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-03",
+      "foundOn": "3 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "emerson-emerson-recruitment-2026-technical-support-engineer-chennai-chennai",
+      "company": "Emerson",
+      "role": "Emerson Recruitment 2026 – Technical Support Engineer, Chennai",
+      "location": "Chennai",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/emerson-recruitment-2026-technical-support-engineer/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-03",
+      "foundOn": "3 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "flex-flex-recruitment-2026-ai-software-engineer-chennai-chennai",
+      "company": "Flex",
+      "role": "Flex Recruitment 2026 – AI Software Engineer, Chennai",
+      "location": "Chennai",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "AI/ML"
+      ],
+      "keywords": [
+        "Machine Learning",
+        "RAG"
+      ],
+      "applyUrl": "https://offcampusjobs4u.com/flex-recruitment-2026-ai-software-engineer/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-03",
+      "foundOn": "3 Dec",
+      "isNew": true,
+      "companyType": "service",
+      "salary": {
+        "min": 3.5,
+        "max": 7,
+        "estimated": true,
+        "text": "₹3.5–7 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "thermo-fisher-thermo-fisher-recruitment-2026-engineer-i-software-test-india",
+      "company": "Thermo Fisher",
+      "role": "Thermo Fisher Recruitment 2026 – Engineer I, Software Test",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "Python"
+      ],
+      "keywords": [
+        "CI/CD"
+      ],
+      "applyUrl": "https://offcampusjobs4u.com/thermo-fisher-recruitment-2026-engineer-i-software-test/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-03",
+      "foundOn": "3 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 4,
+        "max": 10,
+        "estimated": true,
+        "text": "₹4–10 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "pwc-pwc-recruitment-2026-hr-admin-associate-bangalore-bangalore",
+      "company": "PwC",
+      "role": "PwC Recruitment 2026 – HR Admin Associate, Bangalore",
+      "location": "Bangalore",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/pwc-recruitment-2026-hr-admin-associate/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-03",
+      "foundOn": "3 Dec",
+      "isNew": true,
+      "companyType": "service",
+      "salary": {
+        "min": 3.5,
+        "max": 7,
+        "estimated": true,
+        "text": "₹3.5–7 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "thales-thales-internship-2026-software-intern-bangalore-bangalore",
+      "company": "Thales",
+      "role": "Thales Internship 2026 – Software Intern, Bangalore",
+      "location": "Bangalore",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/thales-internship-2026-software-intern/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-03",
+      "foundOn": "3 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": null,
+        "max": null,
+        "estimated": true,
+        "text": "Stipend (internship)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "hitachi-energy-hitachi-energy-recruitment-2026-data-analyst-chennai-chennai",
+      "company": "Hitachi Energy",
+      "role": "Hitachi Energy Recruitment 2026 – Data Analyst, Chennai",
+      "location": "Chennai",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/hitachi-energy-recruitment-2026-data-analyst/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-03",
+      "foundOn": "3 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 4,
+        "max": 10,
+        "estimated": true,
+        "text": "₹4–10 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "cisco-cisco-recruitment-2026-data-engineer-bangalore-hyderabad-bangalore-hyderab",
+      "company": "Cisco",
+      "role": "Cisco Recruitment 2026 – Data Engineer, Bangalore & Hyderabad",
+      "location": "Bangalore / Hyderabad",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "AI/ML",
+        "Python"
+      ],
+      "keywords": [
+        "Machine Learning",
+        "RAG"
+      ],
+      "applyUrl": "https://offcampusjobs4u.com/cisco-recruitment-2026-data-engineer/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-03",
+      "foundOn": "3 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
     {
       "id": "bosch-cost-engineering-benchmarking-bangalore",
       "company": "Bosch",
@@ -18,7 +458,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-02",
       "foundOn": "3 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -44,40 +484,13 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-02",
       "foundOn": "3 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
         "max": 20,
         "estimated": true,
         "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "salesforce-account-executive-india-gurgaon",
-      "company": "Salesforce",
-      "role": "Account Executive",
-      "location": "India - Gurgaon",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Gurgaon/Account-Executive---Manufacturing-Industry_JR354799",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-03",
-      "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
-      "foundOn": "3 Dec",
-      "isNew": true,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
       },
       "similar": 0
     },
@@ -98,7 +511,7 @@
       "postedOn": "2026-12-03",
       "careersUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers",
       "foundOn": "3 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -210,32 +623,6 @@
       ],
       "keywords": [],
       "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000164776278",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-12-02",
-      "foundOn": "2 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "bosch-so-cloud-devops-engineer-sme-2026-pune",
-      "company": "Bosch",
-      "role": "SO_Cloud_Devops_Engineer_SME_2026",
-      "location": "pune, India",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000164718928",
       "sourceType": "official",
       "source": "smartrecruiters",
       "postedOn": "2026-12-02",
@@ -1089,32 +1476,6 @@
       "similar": 0
     },
     {
-      "id": "bosch-software-architect-ebh-10-years-hosur-road-bangalore",
-      "company": "Bosch",
-      "role": "Software_Architect_EBH_10+Years",
-      "location": "hosur road bangalore, India",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000163385089",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-11-24",
-      "foundOn": "30 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "micron-technology-snr-engineer-pkg-reliability-data-science-and-ai-focused-sanan",
       "company": "Micron Technology",
       "role": "SNR ENGINEER, PKG RELIABILITY (Data Science and AI Focused)",
@@ -1549,36 +1910,6 @@
       "similar": 0
     },
     {
-      "id": "visa-product-analyst-in-bengaluru",
-      "company": "Visa",
-      "role": "Product Analyst",
-      "location": "IN - Bengaluru, India",
-      "experience": "2+ yrs",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "Communication",
-        "Stakeholder management"
-      ],
-      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Product-Analyst_REF090603W",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-18",
-      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
-      "foundOn": "29 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "target-marketplace-support-capability-development-specialist-bangalore",
       "company": "Target",
       "role": "Marketplace Support & Capability Development Specialist",
@@ -1685,32 +2016,6 @@
         "max": null,
         "estimated": true,
         "text": "Stipend (internship)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "servicenow-customer-success-executive-bangalore",
-      "company": "ServiceNow",
-      "role": "Customer Success Executive",
-      "location": "Bangalore, Karnataka, India",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/ServiceNow/744000158473789",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-10-29",
-      "foundOn": "29 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
       },
       "similar": 0
     },
@@ -1920,32 +2225,6 @@
       "source": "workday",
       "postedOn": "2026-11-18",
       "careersUrl": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External",
-      "foundOn": "28 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "servicenow-solution-sales-executive-bangalore",
-      "company": "ServiceNow",
-      "role": "Solution Sales Executive",
-      "location": "Bangalore, Karnataka, India",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/ServiceNow/744000162953394",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-11-21",
       "foundOn": "28 Nov",
       "isNew": false,
       "companyType": "product",
@@ -2302,7 +2581,7 @@
       "applyUrl": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers/job/Chennai/Technical-Writer_R-100645",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-11-29",
+      "postedOn": "2026-11-28",
       "careersUrl": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers",
       "foundOn": "28 Nov",
       "isNew": false,
@@ -2647,32 +2926,6 @@
       "similar": 0
     },
     {
-      "id": "servicenow-executive-assistant-sales-bangalore",
-      "company": "ServiceNow",
-      "role": "Executive Assistant - Sales",
-      "location": "Bangalore, Karnataka, India",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/ServiceNow/744000164004019",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-11-27",
-      "foundOn": "28 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "cognizant-cognizant-off-campus-drive-2027-genc-genc-next-genc-pro-pan-india-appl",
       "company": "Cognizant",
       "role": "Cognizant Off Campus Drive 2027 | GenC, GenC Next & GenC Pro | Pan India — Apply Now",
@@ -2928,7 +3181,7 @@
         "SDE"
       ],
       "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000163963208",
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000163963178",
       "sourceType": "official",
       "source": "smartrecruiters",
       "postedOn": "2026-11-27",
@@ -3050,32 +3303,6 @@
       "sourceType": "official",
       "source": "greenhouse",
       "postedOn": "2026-11-20",
-      "foundOn": "27 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "servicenow-enterprise-account-executive-tmt-bangalore",
-      "company": "ServiceNow",
-      "role": "Enterprise Account Executive - TMT",
-      "location": "Bangalore, India",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/ServiceNow/744000159787259",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-11-05",
       "foundOn": "27 Nov",
       "isNew": false,
       "companyType": "product",
@@ -4603,32 +4830,6 @@
       "similar": 0
     },
     {
-      "id": "bosch-in-rbai-engineer-smt-team-leader-production-in-bengaluru",
-      "company": "Bosch",
-      "role": "IN_RBAI_Engineer - SMT Team Leader Production_IN",
-      "location": "Bengaluru, KA, India",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000163606219",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-11-25",
-      "foundOn": "25 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "kla-software-quality-engineer-chennai",
       "company": "KLA",
       "role": "Software Quality Engineer",
@@ -4768,32 +4969,6 @@
       "source": "workday",
       "postedOn": "2026-11-25",
       "careersUrl": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers",
-      "foundOn": "25 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "bosch-asst-manager-plant-controlling-chip-ctg-oragadam",
-      "company": "Bosch",
-      "role": "Asst. Manager_Plant Controlling (ChiP/CTG)",
-      "location": "Oragadam, TN, India",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000163605679",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-11-25",
       "foundOn": "25 Nov",
       "isNew": false,
       "companyType": "product",
@@ -5363,7 +5538,7 @@
       "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Global-Safety---Security-Systems-Analyst---Physical-Security-Systems-Solutions-Engineering-Physical-Security-Technology_REF088925W",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-11-25",
+      "postedOn": "2026-11-24",
       "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
       "foundOn": "24 Nov",
       "isNew": false,
@@ -5373,86 +5548,6 @@
         "max": 35,
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "bosch-autosar-communication-engineer-hosur-road-bangalore",
-      "company": "Bosch",
-      "role": "Autosar Communication engineer",
-      "location": "hosur road bangalore, India",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "Communication"
-      ],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000163427033",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-11-24",
-      "foundOn": "24 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "bosch-reliability-engineer-braking-bangalore",
-      "company": "Bosch",
-      "role": "Reliability Engineer _ Braking",
-      "location": "bangalore, India",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000163412486",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-11-24",
-      "foundOn": "24 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "bosch-public-cloud-migration-build-specialist-telengana",
-      "company": "Bosch",
-      "role": "Public Cloud Migration/Build Specialist",
-      "location": "telengana, India",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "DevOps"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000163380754",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-11-24",
-      "foundOn": "24 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
       },
       "similar": 0
     },
