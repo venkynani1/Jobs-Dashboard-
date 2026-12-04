@@ -1,31 +1,84 @@
 {
-  "refreshedAt": "2026-12-03T21:29:05+05:30",
-  "nextRefreshAt": "2026-12-04T06:57:00+05:30",
+  "refreshedAt": "2026-12-04T07:34:42+05:30",
+  "nextRefreshAt": "2026-12-04T18:57:00+05:30",
   "jobs": [
     {
-      "id": "visa-associate-technical-program-analyst-3-4-years-of-experience-in-project-mana",
-      "company": "Visa",
-      "role": "Associate Technical Program Analyst (3-4 years of experience in Project Management, Workplace Portfolio, Stakeholder Mgt.)",
-      "location": "IN - Bengaluru, India",
-      "experience": "3-4 years",
+      "id": "bosch-mech-design-engineer-specialist-machine-building-station-design-industrial",
+      "company": "Bosch",
+      "role": "Mech Design Engineer (Specialist)- Machine Building, Station Design & Industrial Conveyors",
+      "location": "bengaluru, India",
+      "experience": "Entry level",
       "category": "technical",
       "tracks": [
         "SDE"
       ],
       "keywords": [],
-      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Associate-Technical-Program-Analyst_REF084974W",
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000165099068",
       "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-05",
-      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
-      "foundOn": "3 Dec",
+      "source": "smartrecruiters",
+      "postedOn": "2026-12-03",
+      "foundOn": "4 Dec",
       "isNew": true,
       "companyType": "product",
       "salary": {
-        "min": 15,
-        "max": 35,
+        "min": 8,
+        "max": 20,
         "estimated": true,
-        "text": "₹15–35 LPA (est.)"
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "salesforce-named-account-executive-public-sector-india-gurgaon",
+      "company": "Salesforce",
+      "role": "Named Account Executive - Public Sector",
+      "location": "India - Gurgaon",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Gurgaon/Account-Executive---Public-Sector_JR368339",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-04",
+      "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
+      "foundOn": "4 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "salesforce-sales-compensation-associate-analyst-india-hyderabad",
+      "company": "Salesforce",
+      "role": "Sales Compensation Associate Analyst",
+      "location": "India - Hyderabad",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-03",
+      "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
+      "foundOn": "4 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
       },
       "similar": 0
     },
@@ -47,7 +100,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-03",
       "foundOn": "3 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -75,40 +128,13 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-03",
       "foundOn": "3 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
         "max": 20,
         "estimated": true,
         "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "visa-wfp-associate-in-bengaluru",
-      "company": "Visa",
-      "role": "WFP Associate",
-      "location": "IN - Bengaluru, India",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/WFP-Associate_REF091121W",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-01",
-      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
-      "foundOn": "3 Dec",
-      "isNew": true,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
       },
       "similar": 0
     },
@@ -128,7 +154,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-03",
       "foundOn": "3 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -160,7 +186,7 @@
       "source": "rss:freshershunt",
       "postedOn": "2026-12-03",
       "foundOn": "3 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": null,
@@ -186,7 +212,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-03",
       "foundOn": "3 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -212,7 +238,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-03",
       "foundOn": "3 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -238,7 +264,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-03",
       "foundOn": "3 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -264,7 +290,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-03",
       "foundOn": "3 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -294,7 +320,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-03",
       "foundOn": "3 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "service",
       "salary": {
         "min": 3.5,
@@ -323,7 +349,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-03",
       "foundOn": "3 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -349,7 +375,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-03",
       "foundOn": "3 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "service",
       "salary": {
         "min": 3.5,
@@ -375,7 +401,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-03",
       "foundOn": "3 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": null,
@@ -401,7 +427,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-03",
       "foundOn": "3 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -432,7 +458,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-03",
       "foundOn": "3 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -1117,7 +1143,7 @@
       "applyUrl": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Gurgaon-India/Data-Scientist-II--Product-Data---Analytics_R-292062",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-11-30",
+      "postedOn": "2026-12-01",
       "careersUrl": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers",
       "foundOn": "1 Dec",
       "isNew": false,
@@ -1181,41 +1207,6 @@
         "text": "₹4–9 LPA (est.)"
       },
       "similar": 1
-    },
-    {
-      "id": "micron-technology-cad-enginner-hyderabad-phoenix-aquila",
-      "company": "Micron Technology",
-      "role": "CAD Enginner",
-      "location": "Hyderabad - Phoenix Aquila, India",
-      "experience": "2+ yrs",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "Python",
-        "Linux",
-        "Machine Learning",
-        "PyTorch",
-        "scikit-learn",
-        "LLM",
-        "Communication"
-      ],
-      "applyUrl": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Hyderabad---Phoenix-Aquila-India/CAD-Enginner_JR117692-1",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-01",
-      "careersUrl": "https://micron.wd1.myworkdayjobs.com/en-US/External",
-      "foundOn": "1 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
     },
     {
       "id": "india-india-job-market-today-sap-weighs-10-000-job-cuts-30-nov-2026-india",
@@ -1312,36 +1303,6 @@
       "sourceType": "official",
       "source": "smartrecruiters",
       "postedOn": "2026-11-30",
-      "foundOn": "30 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "micron-technology-graduate-engineering-technician-sanand-303a-at-ssd-mod",
-      "company": "Micron Technology",
-      "role": "Graduate Engineering Technician",
-      "location": "Sanand - 303A - AT/SSD/MOD, India",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "Python"
-      ],
-      "keywords": [
-        "Communication"
-      ],
-      "applyUrl": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Graduate-Engineering-Technician_JR105377",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-30",
-      "careersUrl": "https://micron.wd1.myworkdayjobs.com/en-US/External",
       "foundOn": "30 Nov",
       "isNew": false,
       "companyType": "product",
@@ -1476,79 +1437,6 @@
       "similar": 0
     },
     {
-      "id": "micron-technology-snr-engineer-pkg-reliability-data-science-and-ai-focused-sanan",
-      "company": "Micron Technology",
-      "role": "SNR ENGINEER, PKG RELIABILITY (Data Science and AI Focused)",
-      "location": "Sanand - 303A - AT/SSD/MOD, India",
-      "experience": "2+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "AI/ML"
-      ],
-      "keywords": [
-        "Java",
-        "Python",
-        "HTML",
-        "CSS",
-        "C++",
-        "SQL",
-        "Machine Learning",
-        "Power BI",
-        "Tableau",
-        "Communication"
-      ],
-      "applyUrl": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/SNR-ENGINEER--PKG-RELIABILITY--Data-Science-and-AI-Focused-_JR115158",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-30",
-      "careersUrl": "https://micron.wd1.myworkdayjobs.com/en-US/External",
-      "foundOn": "30 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "micron-technology-pde-cem-graduate-engineering-technician-sanand-303a-at-ssd-mod",
-      "company": "Micron Technology",
-      "role": "PDE CEM Graduate Engineering Technician",
-      "location": "Sanand - 303A - AT/SSD/MOD, India",
-      "experience": "0–3 years",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "Python",
-        "SQL",
-        "Jira",
-        "Machine Learning",
-        "Excel",
-        "Communication"
-      ],
-      "applyUrl": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/PDE-CEM-Graduate-Engineering-Technician_JR105741",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-09",
-      "careersUrl": "https://micron.wd1.myworkdayjobs.com/en-US/External",
-      "foundOn": "30 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "kla-engr-software-chennai",
       "company": "KLA",
       "role": "Engr, Software",
@@ -1578,110 +1466,6 @@
         "text": "₹8–20 LPA (est.)"
       },
       "similar": 0
-    },
-    {
-      "id": "motorola-solutions-software-engineer-bangalore",
-      "company": "Motorola Solutions",
-      "role": "Software Engineer",
-      "location": "Bangalore, India",
-      "experience": "2+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "Python",
-        "TypeScript",
-        "AWS",
-        "Azure",
-        "GCP",
-        "Docker",
-        "Kubernetes",
-        "CI/CD",
-        "Git",
-        "RAG",
-        "Data Structures",
-        "Algorithms"
-      ],
-      "applyUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Software-Engineer_R69470",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-16",
-      "careersUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers",
-      "foundOn": "29 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "motorola-solutions-field-engineer-mumbai",
-      "company": "Motorola Solutions",
-      "role": "Field Engineer",
-      "location": "Mumbai, India (ZIN119)",
-      "experience": "3+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "System Design",
-        "Networking",
-        "SAP",
-        "Communication"
-      ],
-      "applyUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Mumbai-India-ZIN119/Field-Engineer_R70723-1",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-16",
-      "careersUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers",
-      "foundOn": "29 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 1
-    },
-    {
-      "id": "motorola-solutions-field-engineer-location-name-kolkata",
-      "company": "Motorola Solutions",
-      "role": "Field Engineer",
-      "location": "Location Name Kolkata, India",
-      "experience": "3+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "System Design",
-        "Networking",
-        "SAP",
-        "Communication"
-      ],
-      "applyUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Location-Name-Kolkata-India/Field-Engineer_R70722",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-16",
-      "careersUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers",
-      "foundOn": "29 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 1
     },
     {
       "id": "wadhwani-ai-wadhwani-ai-recruitment-2026-associate-full-stack-engineer-remote-in",
@@ -1896,7 +1680,7 @@
       "applyUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Software-Engineer-I_R69349",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-11-13",
+      "postedOn": "2026-11-14",
       "careersUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers",
       "foundOn": "29 Nov",
       "isNew": false,
@@ -2054,45 +1838,6 @@
       "similar": 0
     },
     {
-      "id": "micron-technology-software-engineer-it-enterprise-applications-hyderabad-phoenix",
-      "company": "Micron Technology",
-      "role": "Software Engineer - IT Enterprise Applications",
-      "location": "Hyderabad - Phoenix Aquila, India",
-      "experience": "3–5 years",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "Angular",
-        "C#",
-        ".NET",
-        "SQL",
-        "SQL Server",
-        "Redis",
-        "Azure",
-        "CI/CD",
-        "Git",
-        "REST",
-        "Communication"
-      ],
-      "applyUrl": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Hyderabad---Phoenix-Aquila-India/Software-Engineer---IT-Enterprise-Applications_JR112270",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-06",
-      "careersUrl": "https://micron.wd1.myworkdayjobs.com/en-US/External",
-      "foundOn": "28 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "kla-software-engineer-chennai",
       "company": "KLA",
       "role": "Software Engineer",
@@ -2123,55 +1868,6 @@
         "text": "₹8–20 LPA (est.)"
       },
       "similar": 1
-    },
-    {
-      "id": "motorola-solutions-ai-engineer-developer-cloud-communications-bangalore",
-      "company": "Motorola Solutions",
-      "role": "AI Engineer / Developer (Cloud & Communications)",
-      "location": "Bangalore, India",
-      "experience": "3+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "AI/ML",
-        "DevOps"
-      ],
-      "keywords": [
-        "Microservices",
-        "Python",
-        "C++",
-        "AWS",
-        "Azure",
-        "GCP",
-        "Docker",
-        "Kubernetes",
-        "CI/CD",
-        "Machine Learning",
-        "NLP",
-        "TensorFlow",
-        "PyTorch",
-        "LLM",
-        "GenAI",
-        "RAG",
-        "LangChain",
-        "Prompt Engineering",
-        "Communication"
-      ],
-      "applyUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/AI-Engineer---Developer--Cloud---Communications-_R70675",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-12",
-      "careersUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers",
-      "foundOn": "28 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
     },
     {
       "id": "twilio-technical-support-engineer-2-remote-india",
@@ -2581,7 +2277,7 @@
       "applyUrl": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers/job/Chennai/Technical-Writer_R-100645",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-11-28",
+      "postedOn": "2026-11-29",
       "careersUrl": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers",
       "foundOn": "28 Nov",
       "isNew": false,
@@ -3046,37 +2742,6 @@
       "similar": 0
     },
     {
-      "id": "mongodb-early-talent-recruiter-gurugram",
-      "company": "MongoDB",
-      "role": "Early Talent Recruiter",
-      "location": "Gurugram",
-      "experience": "2+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "MongoDB",
-        "AWS",
-        "Azure",
-        "Communication"
-      ],
-      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8328316",
-      "sourceType": "official",
-      "source": "greenhouse",
-      "postedOn": "2026-11-03",
-      "foundOn": "27 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "zeta-technical-support-engineer-i-ii-hyderabad",
       "company": "Zeta",
       "role": "Technical Support Engineer I/II",
@@ -3439,46 +3104,6 @@
       "similar": 1
     },
     {
-      "id": "motorola-solutions-full-stack-developer-bangalore",
-      "company": "Motorola Solutions",
-      "role": "Full Stack Developer",
-      "location": "Bangalore, India (ZIN114)",
-      "experience": "2+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "Microservices",
-        "Python",
-        "SQL",
-        "MySQL",
-        "PostgreSQL",
-        "Oracle",
-        "MongoDB",
-        "AWS",
-        "Azure",
-        "Bash",
-        "RAG",
-        "Communication"
-      ],
-      "applyUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India-ZIN114/Full-Stack-Developer_R70746",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-20",
-      "careersUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers",
-      "foundOn": "27 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "elastic-ai-tool-admin-bangalore",
       "company": "Elastic",
       "role": "AI Tool Admin",
@@ -3661,35 +3286,7 @@
         "estimated": true,
         "text": "₹4–9 LPA (est.)"
       },
-      "similar": 1
-    },
-    {
-      "id": "meesho-graphic-designer-kirana-club-bangalore",
-      "company": "Meesho",
-      "role": "Graphic Designer (Kirana Club)",
-      "location": "Bangalore, Karnataka",
-      "experience": "2–5 years",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "Go"
-      ],
-      "applyUrl": "https://jobs.lever.co/meesho/766519e2-7639-43ed-a2f6-511b7cf621c4",
-      "sourceType": "official",
-      "source": "lever",
-      "postedOn": "2026-11-18",
-      "foundOn": "27 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 1
+      "similar": 0
     },
     {
       "id": "zeta-personal-assistant-mumbai",
@@ -3761,36 +3358,6 @@
       "sourceType": "official",
       "source": "smartrecruiters",
       "postedOn": "2026-12-02",
-      "foundOn": "27 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "micron-technology-electrical-shift-technician-facilities-operations-sanand-303a-",
-      "company": "Micron Technology",
-      "role": "Electrical Shift Technician – Facilities Operations",
-      "location": "Sanand - 303A - AT/SSD/MOD, India",
-      "experience": "3+ yrs",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "SAP",
-        "Communication"
-      ],
-      "applyUrl": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Electrical-Shift-Technician---Facilities-Operations_JR118039",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-26",
-      "careersUrl": "https://micron.wd1.myworkdayjobs.com/en-US/External",
       "foundOn": "27 Nov",
       "isNew": false,
       "companyType": "product",
@@ -4146,47 +3713,6 @@
       "sourceType": "official",
       "source": "smartrecruiters",
       "postedOn": "2026-11-26",
-      "foundOn": "26 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "motorola-solutions-software-engineer-golang-java-data-structures-algorithms-bang",
-      "company": "Motorola Solutions",
-      "role": "Software Engineer-Golang/Java/Data Structures/Algorithms",
-      "location": "Bangalore, India",
-      "experience": "3+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "Java"
-      ],
-      "keywords": [
-        "Java",
-        "C++",
-        "Golang",
-        "PostgreSQL",
-        "Redis",
-        "Elasticsearch",
-        "RabbitMQ",
-        "gRPC",
-        "Data Structures",
-        "Algorithms",
-        "Networking",
-        "Communication"
-      ],
-      "applyUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Software-Engineer-Golang-Java-Data-Structures-Algorithms_R68250",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-03",
-      "careersUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers",
       "foundOn": "26 Nov",
       "isNew": false,
       "companyType": "product",
@@ -5514,82 +5040,6 @@
       "similar": 0
     },
     {
-      "id": "visa-global-safety-security-systems-analyst-physical-security-systems-solutions-",
-      "company": "Visa",
-      "role": "Global Safety & Security Systems Analyst – Physical Security Systems Solutions Engineering Physical Security Technology",
-      "location": "IN - Bengaluru, India",
-      "experience": "3+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "SQL",
-        "PostgreSQL",
-        "MongoDB",
-        "CI/CD",
-        "Linux",
-        "REST",
-        "Postman",
-        "Jira",
-        "Grafana",
-        "Networking"
-      ],
-      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Global-Safety---Security-Systems-Analyst---Physical-Security-Systems-Solutions-Engineering-Physical-Security-Technology_REF088925W",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-24",
-      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
-      "foundOn": "24 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "adobe-data-engineer-3-pyspark-databricks-data-ai-governance-noida",
-      "company": "Adobe",
-      "role": "Data Engineer 3 -  PySpark, Databricks (Data & AI Governance)",
-      "location": "Noida",
-      "experience": "2+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "AI/ML",
-        "Python"
-      ],
-      "keywords": [
-        "Express",
-        "SQL",
-        "Databricks",
-        "ETL",
-        "Azure",
-        "Power BI",
-        "Tableau",
-        "Communication"
-      ],
-      "applyUrl": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Data-Engineer-3----PySpark--Databricks--Data---AI-Governance-_R173685",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-24",
-      "careersUrl": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced",
-      "foundOn": "24 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "amazon-business-analyst-i-cmt-job-10612369-bengaluru",
       "company": "Amazon",
       "role": "Business Analyst I, CMT (Job 10612369)",
@@ -5669,37 +5119,6 @@
       "source": "workday",
       "postedOn": "2026-11-27",
       "careersUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search",
-      "foundOn": "24 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "thermo-fisher-scientific-customer-service-representative-ii-bangalore",
-      "company": "Thermo Fisher Scientific",
-      "role": "Customer Service Representative II",
-      "location": "Bangalore, India",
-      "experience": "2-3years",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "Oracle",
-        "SAP",
-        "Communication"
-      ],
-      "applyUrl": "https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Bangalore-India/Customer-Service-Representative-II_R-01375301",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-19",
-      "careersUrl": "https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers",
       "foundOn": "24 Nov",
       "isNew": false,
       "companyType": "product",
