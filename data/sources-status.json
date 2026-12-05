@@ -1,41 +1,41 @@
 {
- "checkedAt": "2026-12-05T03:03:03+05:30",
+ "checkedAt": "2026-12-05T14:45:14+05:30",
  "sources": [
   {
    "name": "Amazon",
    "type": "amazon",
    "ok": true,
-   "count": 45,
+   "count": 44,
    "error": "",
-   "lastOk": "2026-12-05T03:03:03+05:30",
+   "lastOk": "2026-12-05T14:45:14+05:30",
    "failStreak": 0
   },
   {
    "name": "Visa",
    "type": "workday",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "lastOk": "2026-12-03T21:29:05+05:30",
-   "failStreak": 2
+   "error": "",
+   "lastOk": "2026-12-05T14:45:14+05:30",
+   "failStreak": 0
   },
   {
    "name": "Salesforce",
    "type": "workday",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "lastOk": "2026-12-04T07:34:42+05:30",
-   "failStreak": 1
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "lastOk": "2026-12-05T14:45:14+05:30",
+   "failStreak": 0
   },
   {
    "name": "Target",
    "type": "workday",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "lastOk": "2026-12-01T23:01:38+05:30",
-   "failStreak": 5
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "lastOk": "2026-12-05T14:45:14+05:30",
+   "failStreak": 0
   },
   {
    "name": "NVIDIA",
@@ -44,7 +44,7 @@
    "count": 0,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "lastOk": "2026-12-03T04:20:36+05:30",
-   "failStreak": 3
+   "failStreak": 4
   },
   {
    "name": "Walmart Global Tech",
@@ -53,7 +53,7 @@
    "count": 0,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "lastOk": null,
-   "failStreak": 94
+   "failStreak": 95
   },
   {
    "name": "Dell",
@@ -62,7 +62,7 @@
    "count": 0,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "lastOk": null,
-   "failStreak": 94
+   "failStreak": 95
   },
   {
    "name": "Intel",
@@ -71,7 +71,7 @@
    "count": 0,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "lastOk": "2026-12-04T07:34:42+05:30",
-   "failStreak": 1
+   "failStreak": 2
   },
   {
    "name": "PayPal",
@@ -80,16 +80,16 @@
    "count": 0,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "lastOk": "2026-12-04T07:34:42+05:30",
-   "failStreak": 1
+   "failStreak": 2
   },
   {
    "name": "Mastercard",
    "type": "workday",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "lastOk": "2026-12-04T07:34:42+05:30",
-   "failStreak": 1
+   "error": "",
+   "lastOk": "2026-12-05T14:45:14+05:30",
+   "failStreak": 0
   },
   {
    "name": "DBS Tech India",
@@ -98,16 +98,16 @@
    "count": 0,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "lastOk": "2026-12-03T04:20:36+05:30",
-   "failStreak": 3
+   "failStreak": 4
   },
   {
    "name": "Kaleris",
    "type": "workday",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "lastOk": "2026-12-04T07:34:42+05:30",
-   "failStreak": 1
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "lastOk": "2026-12-05T14:45:14+05:30",
+   "failStreak": 0
   },
   {
    "name": "Altera",
@@ -116,16 +116,16 @@
    "count": 0,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "lastOk": "2026-12-04T07:34:42+05:30",
-   "failStreak": 1
+   "failStreak": 2
   },
   {
    "name": "Broadcom",
    "type": "workday",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "lastOk": "2026-12-04T07:34:42+05:30",
-   "failStreak": 1
+   "error": "",
+   "lastOk": "2026-12-05T14:45:14+05:30",
+   "failStreak": 0
   },
   {
    "name": "PhonePe",
@@ -134,7 +134,7 @@
    "count": 0,
    "error": "HTTPError: HTTP Error 404: Not Found",
    "lastOk": null,
-   "failStreak": 94
+   "failStreak": 95
   },
   {
    "name": "Rubrik",
@@ -142,7 +142,7 @@
    "ok": true,
    "count": 5,
    "error": "",
-   "lastOk": "2026-12-05T03:03:03+05:30",
+   "lastOk": "2026-12-05T14:45:14+05:30",
    "failStreak": 0
   },
   {
@@ -151,7 +151,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "lastOk": "2026-12-05T03:03:03+05:30",
+   "lastOk": "2026-12-05T14:45:14+05:30",
    "failStreak": 0
   },
   {
@@ -161,7 +161,7 @@
    "count": 0,
    "error": "HTTPError: HTTP Error 404: Not Found",
    "lastOk": null,
-   "failStreak": 94
+   "failStreak": 95
   },
   {
    "name": "MongoDB",
@@ -169,7 +169,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "lastOk": "2026-12-05T03:03:03+05:30",
+   "lastOk": "2026-12-05T14:45:14+05:30",
    "failStreak": 0
   },
   {
@@ -178,7 +178,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "lastOk": "2026-12-05T03:03:03+05:30",
+   "lastOk": "2026-12-05T14:45:14+05:30",
    "failStreak": 0
   },
   {
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "lastOk": "2026-12-05T03:03:03+05:30",
+   "lastOk": "2026-12-05T14:45:14+05:30",
    "failStreak": 0
   },
   {
@@ -196,7 +196,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "lastOk": "2026-12-05T03:03:03+05:30",
+   "lastOk": "2026-12-05T14:45:14+05:30",
    "failStreak": 0
   },
   {
@@ -205,7 +205,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "lastOk": "2026-12-05T03:03:03+05:30",
+   "lastOk": "2026-12-05T14:45:14+05:30",
    "failStreak": 0
   },
   {
@@ -214,7 +214,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "lastOk": "2026-12-05T03:03:03+05:30",
+   "lastOk": "2026-12-05T14:45:14+05:30",
    "failStreak": 0
   },
   {
@@ -223,7 +223,7 @@
    "ok": true,
    "count": 6,
    "error": "",
-   "lastOk": "2026-12-05T03:03:03+05:30",
+   "lastOk": "2026-12-05T14:45:14+05:30",
    "failStreak": 0
   },
   {
@@ -232,7 +232,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "lastOk": "2026-12-05T03:03:03+05:30",
+   "lastOk": "2026-12-05T14:45:14+05:30",
    "failStreak": 0
   },
   {
@@ -241,7 +241,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "lastOk": "2026-12-05T03:03:03+05:30",
+   "lastOk": "2026-12-05T14:45:14+05:30",
    "failStreak": 0
   },
   {
@@ -250,7 +250,7 @@
    "ok": true,
    "count": 31,
    "error": "",
-   "lastOk": "2026-12-05T03:03:03+05:30",
+   "lastOk": "2026-12-05T14:45:14+05:30",
    "failStreak": 0
   },
   {
@@ -259,16 +259,16 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "lastOk": "2026-12-05T03:03:03+05:30",
+   "lastOk": "2026-12-05T14:45:14+05:30",
    "failStreak": 0
   },
   {
    "name": "Adobe",
    "type": "workday",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": "",
-   "lastOk": "2026-12-05T03:03:03+05:30",
+   "lastOk": "2026-12-05T14:45:14+05:30",
    "failStreak": 0
   },
   {
@@ -277,7 +277,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "lastOk": "2026-12-05T03:03:03+05:30",
+   "lastOk": "2026-12-05T14:45:14+05:30",
    "failStreak": 0
   },
   {
@@ -287,16 +287,16 @@
    "count": 0,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "lastOk": "2026-12-04T07:34:42+05:30",
-   "failStreak": 1
+   "failStreak": 2
   },
   {
    "name": "Analog Devices",
    "type": "workday",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "lastOk": "2026-12-01T23:01:38+05:30",
-   "failStreak": 5
+   "error": "",
+   "lastOk": "2026-12-05T14:45:14+05:30",
+   "failStreak": 0
   },
   {
    "name": "Micron Technology",
@@ -305,7 +305,7 @@
    "count": 0,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "lastOk": "2026-12-04T07:34:42+05:30",
-   "failStreak": 1
+   "failStreak": 2
   },
   {
    "name": "KLA",
@@ -314,25 +314,25 @@
    "count": 0,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "lastOk": "2026-12-01T23:01:38+05:30",
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "name": "Motorola Solutions",
    "type": "workday",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": "",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "lastOk": "2026-12-05T03:03:03+05:30",
-   "failStreak": 0
+   "failStreak": 1
   },
   {
    "name": "Thermo Fisher Scientific",
    "type": "workday",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "lastOk": "2026-12-04T07:34:42+05:30",
-   "failStreak": 1
+   "error": "",
+   "lastOk": "2026-12-05T14:45:14+05:30",
+   "failStreak": 0
   },
   {
    "name": "GitLab",
@@ -340,7 +340,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "lastOk": "2026-12-05T03:03:03+05:30",
+   "lastOk": "2026-12-05T14:45:14+05:30",
    "failStreak": 0
   },
   {
@@ -349,7 +349,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "lastOk": "2026-12-05T03:03:03+05:30",
+   "lastOk": "2026-12-05T14:45:14+05:30",
    "failStreak": 0
   },
   {
@@ -358,7 +358,7 @@
    "ok": true,
    "count": 5,
    "error": "",
-   "lastOk": "2026-12-05T03:03:03+05:30",
+   "lastOk": "2026-12-05T14:45:14+05:30",
    "failStreak": 0
   },
   {
@@ -367,7 +367,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "lastOk": "2026-12-05T03:03:03+05:30",
+   "lastOk": "2026-12-05T14:45:14+05:30",
    "failStreak": 0
   },
   {
@@ -376,7 +376,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "lastOk": "2026-12-05T03:03:03+05:30",
+   "lastOk": "2026-12-05T14:45:14+05:30",
    "failStreak": 0
   },
   {
@@ -385,7 +385,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "lastOk": "2026-12-05T03:03:03+05:30",
+   "lastOk": "2026-12-05T14:45:14+05:30",
    "failStreak": 0
   },
   {
@@ -395,7 +395,7 @@
    "count": 0,
    "error": "ParseError: syntax error: line 1, column 0",
    "lastOk": null,
-   "failStreak": 94
+   "failStreak": 95
   },
   {
    "name": "enggwave",
@@ -403,7 +403,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "lastOk": "2026-12-05T03:03:03+05:30",
+   "lastOk": "2026-12-05T14:45:14+05:30",
    "failStreak": 0
   },
   {
@@ -412,7 +412,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "lastOk": "2026-12-05T03:03:03+05:30",
+   "lastOk": "2026-12-05T14:45:14+05:30",
    "failStreak": 0
   },
   {
@@ -422,7 +422,7 @@
    "count": 0,
    "error": "URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>",
    "lastOk": null,
-   "failStreak": 94
+   "failStreak": 95
   }
  ]
 }
