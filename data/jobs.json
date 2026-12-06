@@ -1,7 +1,197 @@
 {
-  "refreshedAt": "2026-12-06T02:53:29+05:30",
-  "nextRefreshAt": "2026-12-06T06:57:00+05:30",
+  "refreshedAt": "2026-12-06T14:28:43+05:30",
+  "nextRefreshAt": "2026-12-06T18:57:00+05:30",
   "jobs": [
+    {
+      "id": "visa-finance-analyst-it-sox-audit-in-bengaluru",
+      "company": "Visa",
+      "role": "Finance Analyst (IT SOX Audit)",
+      "location": "IN - Bengaluru, India",
+      "experience": "3–5 years",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [
+        "Communication"
+      ],
+      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Finance-Analyst--IT-SOX-Audit-_REF090608W",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-02",
+      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
+      "foundOn": "6 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "visa-global-safety-security-systems-analyst-physical-security-systems-solutions-",
+      "company": "Visa",
+      "role": "Global Safety & Security Systems Analyst – Physical Security Systems Solutions Engineering Physical Security Technology",
+      "location": "IN - Bengaluru, India",
+      "experience": "3+ yrs",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [
+        "SQL",
+        "PostgreSQL",
+        "MongoDB",
+        "CI/CD",
+        "Linux",
+        "REST",
+        "Postman",
+        "Jira",
+        "Grafana",
+        "Networking"
+      ],
+      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Global-Safety---Security-Systems-Analyst---Physical-Security-Systems-Solutions-Engineering-Physical-Security-Technology_REF088925W",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-11-24",
+      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
+      "foundOn": "6 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "target-engineer-target-india-l4",
+      "company": "Target",
+      "role": "Engineer - Target India",
+      "location": "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065",
+      "experience": "3+ yrs",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [
+        "Java",
+        "Spring Boot",
+        "Spring",
+        "Microservices",
+        "React",
+        "CI/CD",
+        "REST",
+        "Agile",
+        "Scrum",
+        "Communication"
+      ],
+      "applyUrl": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Engineer---Target-India_R0000477074",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-04",
+      "careersUrl": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers",
+      "foundOn": "6 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "visa-product-analyst-in-bengaluru",
+      "company": "Visa",
+      "role": "Product Analyst",
+      "location": "IN - Bengaluru, India",
+      "experience": "2+ yrs",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [
+        "SQL",
+        "Hadoop",
+        "Agile",
+        "Communication"
+      ],
+      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Analyst--Data-Production_REF090285W-1",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-02",
+      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
+      "foundOn": "6 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "pwc-pwc-off-campus-drive-2027-specialist-ai-ml-risk-consulting-pan-india-apply-n",
+      "company": "PwC",
+      "role": "PwC Off Campus Drive 2027 | Specialist – AI/ML (Risk Consulting) | PAN India — Apply Now",
+      "location": "Pan India",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "AI/ML"
+      ],
+      "keywords": [],
+      "applyUrl": "https://freshershunt.in/pwc-off-campus-drive-2027/",
+      "sourceType": "aggregator",
+      "source": "rss:freshershunt",
+      "postedOn": "2026-12-06",
+      "salary": {
+        "min": 3.5,
+        "max": 5.0,
+        "estimated": false,
+        "text": "₹3.5–5 LPA"
+      },
+      "foundOn": "6 Dec",
+      "isNew": true,
+      "companyType": "service",
+      "similar": 0
+    },
+    {
+      "id": "india-india-job-market-today-ai-cuts-iit-software-offers-30-6-dec-2026-india",
+      "company": "India",
+      "role": "India Job Market Today: AI Cuts IIT Software Offers 30% — 6 Dec 2026",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "AI/ML"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/india-job-market-today-6-dec-2026/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-06",
+      "foundOn": "6 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 4,
+        "max": 10,
+        "estimated": true,
+        "text": "₹4–10 LPA (est.)"
+      },
+      "similar": 0
+    },
     {
       "id": "motorola-solutions-software-engineer-bangalore",
       "company": "Motorola Solutions",
@@ -32,7 +222,7 @@
       "postedOn": "2026-11-17",
       "careersUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers",
       "foundOn": "6 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -71,7 +261,7 @@
       "postedOn": "2026-11-14",
       "careersUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers",
       "foundOn": "6 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -103,7 +293,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-05",
       "foundOn": "6 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -131,7 +321,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-05",
       "foundOn": "6 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": null,
@@ -157,7 +347,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-05",
       "foundOn": "6 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -183,7 +373,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-05",
       "foundOn": "6 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -211,7 +401,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-05",
       "foundOn": "6 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -244,7 +434,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-05",
       "foundOn": "6 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "service",
       "salary": {
         "min": 3.5,
@@ -275,7 +465,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-05",
       "foundOn": "6 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -301,7 +491,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-05",
       "foundOn": "6 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": null,
@@ -327,7 +517,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-05",
       "foundOn": "6 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "service",
       "salary": {
         "min": 3.5,
@@ -353,7 +543,7 @@
       "source": "rss:freshershunt",
       "postedOn": "2026-12-05",
       "foundOn": "6 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -377,7 +567,7 @@
       "applyUrl": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/BangaloreIndia/Data-Analyst_R0000431066",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-12-04",
+      "postedOn": "2026-12-03",
       "careersUrl": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers",
       "foundOn": "5 Dec",
       "isNew": false,
@@ -536,7 +726,7 @@
       "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Business-Development-Representative_JR370485",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-12-06",
+      "postedOn": "2026-12-05",
       "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
       "foundOn": "5 Dec",
       "isNew": false,
@@ -563,7 +753,7 @@
       "applyUrl": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/BangaloreIndia/Pricing-Analyst-4_R0000481760-1",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-12-01",
+      "postedOn": "2026-11-30",
       "careersUrl": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers",
       "foundOn": "5 Dec",
       "isNew": false,
@@ -1649,7 +1839,7 @@
       "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-12-03",
+      "postedOn": "2026-12-02",
       "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
       "foundOn": "4 Dec",
       "isNew": false,
@@ -3319,13 +3509,12 @@
         "SDE"
       ],
       "keywords": [
-        "REST",
-        "Jira"
+        "Communication"
       ],
-      "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8028473",
+      "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8437972",
       "sourceType": "official",
       "source": "greenhouse",
-      "postedOn": "2026-11-05",
+      "postedOn": "2026-12-04",
       "foundOn": "28 Nov",
       "isNew": false,
       "companyType": "product",
@@ -3682,7 +3871,7 @@
       "applyUrl": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers/job/Chennai/Technical-Writer_R-100645",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-11-29",
+      "postedOn": "2026-11-28",
       "careersUrl": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers",
       "foundOn": "28 Nov",
       "isNew": false,
@@ -4183,10 +4372,10 @@
         "SDE"
       ],
       "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000163963178",
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000165535449",
       "sourceType": "official",
       "source": "smartrecruiters",
-      "postedOn": "2026-11-27",
+      "postedOn": "2026-12-06",
       "foundOn": "27 Nov",
       "isNew": false,
       "companyType": "product",
@@ -4242,7 +4431,7 @@
         "Tableau",
         "Communication"
       ],
-      "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8346263",
+      "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8334053",
       "sourceType": "official",
       "source": "greenhouse",
       "postedOn": "2026-11-05",
@@ -5983,36 +6172,6 @@
       "similar": 0
     },
     {
-      "id": "target-marketplace-new-business-development-associate-1-bangalore",
-      "company": "Target",
-      "role": "Marketplace New Business Development Associate-1",
-      "location": "Bangalore,India",
-      "experience": "2+ yrs",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "Salesforce",
-        "Communication"
-      ],
-      "applyUrl": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/BangaloreIndia/Marketplace-New-Business-Development-Associate-1_R0000481148",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-25",
-      "careersUrl": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers",
-      "foundOn": "24 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "kla-engr-regional-dev-apps-2-chennai",
       "company": "KLA",
       "role": "Engr, Regional Dev Apps 2",
@@ -6183,89 +6342,6 @@
         "text": "₹15–35 LPA (est.)"
       },
       "similar": 2
-    },
-    {
-      "id": "cred-fraud-analytics-engineer-bengaluru",
-      "company": "CRED",
-      "role": "fraud analytics engineer",
-      "location": "bengaluru",
-      "experience": "1–2 years",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "Python",
-        "SQL"
-      ],
-      "applyUrl": "https://jobs.lever.co/cred/913a6616-78c9-4ca3-8c92-67ddea8a80df",
-      "sourceType": "official",
-      "source": "lever",
-      "postedOn": "2026-11-05",
-      "foundOn": "24 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "cred-product-design-bengaluru",
-      "company": "CRED",
-      "role": "product design",
-      "location": "bengaluru",
-      "experience": "1-5 years",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "Agile"
-      ],
-      "applyUrl": "https://jobs.lever.co/cred/70783f5e-1264-4149-b165-bd3b72854da8",
-      "sourceType": "official",
-      "source": "lever",
-      "postedOn": "2026-11-06",
-      "foundOn": "24 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "microsoft-apprenticeship-microsoft-apprenticeship-2027-software-engineer-apprent",
-      "company": "Microsoft Apprenticeship",
-      "role": "Microsoft Apprenticeship 2027 | Software Engineer Apprentice | India — Apply Now",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://freshershunt.in/microsoft-apprenticeship-2027/",
-      "sourceType": "aggregator",
-      "source": "rss:freshershunt",
-      "postedOn": "2026-11-23",
-      "foundOn": "24 Nov",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
     }
   ]
 }
