@@ -1,41 +1,85 @@
 {
-  "refreshedAt": "2026-12-10T20:58:21+05:30",
-  "nextRefreshAt": "2026-12-11T06:57:00+05:30",
+  "refreshedAt": "2026-12-11T12:12:42+05:30",
+  "nextRefreshAt": "2026-12-11T18:57:00+05:30",
   "jobs": [
     {
-      "id": "visa-data-platform-engineer-java-scala-hadoop-hive-spark-trino-starrocks-clickho",
-      "company": "Visa",
-      "role": "Data platform Engineer- Java, Scala ,Hadoop,Hive,Spark,Trino, StarRocks,ClickHouse,Data Engineering-1-2yrs",
-      "location": "IN - Bengaluru, India",
-      "experience": "1-2yrs",
+      "id": "dbs-tech-india-analyst-application-developer-future-ready-technology-hyderabad-d",
+      "company": "DBS Tech India",
+      "role": "Analyst, Application Developer, Future Ready Technology",
+      "location": "Hyderabad - DTI Skyview SEZ",
+      "experience": "Entry level",
       "category": "technical",
       "tracks": [
-        "SDE",
-        "DevOps",
-        "Python",
-        "Java"
+        "SDE"
       ],
-      "keywords": [
-        "Java",
-        "Python",
-        "C++",
-        "Scala",
-        "Spark",
-        "Hadoop"
-      ],
-      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Data-platform-Engineer-REF089928W-Java--Scala-Hadoop-Hive-Spark-Trino--StarRocks-ClickHouse-Data-Engineering-1-2yrs_REF091214W",
+      "keywords": [],
+      "applyUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Hyderabad---DTI-Skyview-SEZ/Analyst--Application-Developer--Future-Ready-Technology_WD90454",
       "sourceType": "official",
       "source": "workday",
       "postedOn": "2026-12-08",
-      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
-      "foundOn": "10 Dec",
+      "careersUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers",
+      "foundOn": "11 Dec",
       "isNew": true,
       "companyType": "product",
       "salary": {
-        "min": 15,
-        "max": 35,
+        "min": 8,
+        "max": 20,
         "estimated": true,
-        "text": "₹15–35 LPA (est.)"
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "dbs-tech-india-associate-infrastructure-engineer-central-operation-office-hydera",
+      "company": "DBS Tech India",
+      "role": "Associate, Infrastructure Engineer, Central Operation Office",
+      "location": "Hyderabad - DTI Waverock SEZ",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "DevOps"
+      ],
+      "keywords": [],
+      "applyUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Hyderabad---DTI-Waverock-SEZ/Associate--Infrastructure-Engineer--Central-Operation-Office_WD88167",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-11-21",
+      "careersUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers",
+      "foundOn": "11 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "tech-mahindra-tech-mahindra-internship-2027-it-monitoring-intern-under-pm-intern",
+      "company": "Tech Mahindra",
+      "role": "Tech Mahindra Internship 2027 | IT Monitoring Intern under PM Internship Scheme | Hyderabad — Apply Now",
+      "location": "Hyderabad",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://freshershunt.in/tech-mahindra-internship-2027/",
+      "sourceType": "aggregator",
+      "source": "rss:freshershunt",
+      "postedOn": "2026-12-11",
+      "foundOn": "11 Dec",
+      "isNew": true,
+      "companyType": "service",
+      "salary": {
+        "min": null,
+        "max": null,
+        "estimated": true,
+        "text": "Stipend (internship)"
       },
       "similar": 0
     },
@@ -56,7 +100,7 @@
       "postedOn": "2026-11-30",
       "careersUrl": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers",
       "foundOn": "10 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -91,7 +135,7 @@
       "postedOn": "2026-11-28",
       "careersUrl": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers",
       "foundOn": "10 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -129,7 +173,7 @@
       "source": "greenhouse",
       "postedOn": "2026-11-26",
       "foundOn": "10 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": null,
@@ -157,7 +201,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-10",
       "foundOn": "10 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -183,7 +227,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-10",
       "foundOn": "10 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -209,7 +253,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-10",
       "foundOn": "10 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -237,7 +281,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-10",
       "foundOn": "10 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -264,7 +308,7 @@
       "postedOn": "2026-12-04",
       "careersUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search",
       "foundOn": "10 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -298,7 +342,7 @@
       "source": "greenhouse",
       "postedOn": "2026-12-10",
       "foundOn": "10 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -331,7 +375,7 @@
       "postedOn": "2026-12-10",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "10 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -357,7 +401,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-10",
       "foundOn": "10 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -384,7 +428,7 @@
       "postedOn": "2026-12-10",
       "careersUrl": "https://micron.wd1.myworkdayjobs.com/en-US/External",
       "foundOn": "10 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -410,7 +454,7 @@
       "source": "rss:freshershunt",
       "postedOn": "2026-12-10",
       "foundOn": "10 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "service",
       "salary": {
         "min": 2.5,
@@ -1236,35 +1280,6 @@
       "similar": 0
     },
     {
-      "id": "salesforce-business-development-representative-india-bangalore",
-      "company": "Salesforce",
-      "role": "Business Development Representative",
-      "location": "India - Bangalore",
-      "experience": "3+ yrs",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "Salesforce"
-      ],
-      "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Business-Development-Representative_JR370485",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-08",
-      "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
-      "foundOn": "9 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "bosch-vehicle-diagnostic-content-author-hosur-road-bangalore",
       "company": "Bosch",
       "role": "Vehicle Diagnostic Content Author",
@@ -1661,36 +1676,6 @@
       "similar": 0
     },
     {
-      "id": "salesforce-global-support-contract-specialist-india-hyderabad",
-      "company": "Salesforce",
-      "role": "Global Support Contract Specialist",
-      "location": "India - Hyderabad",
-      "experience": "2+ yrs",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "Excel",
-        "Salesforce"
-      ],
-      "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Contract-Sales-Operations-Associate-Analyst_JR367849",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-08",
-      "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
-      "foundOn": "8 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "salesforce-social-experience-analyst-india-hyderabad",
       "company": "Salesforce",
       "role": "Social Experience Analyst",
@@ -1708,7 +1693,7 @@
       "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Social-Experience-Analyst_JR367933",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-12-08",
+      "postedOn": "2026-12-09",
       "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
       "foundOn": "8 Dec",
       "isNew": false,
@@ -4003,7 +3988,7 @@
       "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-12-10",
+      "postedOn": "2026-12-11",
       "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
       "foundOn": "4 Dec",
       "isNew": false,
