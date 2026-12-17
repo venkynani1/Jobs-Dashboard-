@@ -1,28 +1,27 @@
 {
-  "refreshedAt": "2026-12-17T12:54:54+05:30",
-  "nextRefreshAt": "2026-12-17T18:57:00+05:30",
+  "refreshedAt": "2026-12-18T00:03:13+05:30",
+  "nextRefreshAt": "2026-12-18T06:57:00+05:30",
   "jobs": [
     {
-      "id": "salesforce-associate-technical-support-engineer-french-german-italian-portuguese",
-      "company": "Salesforce",
-      "role": "Associate Technical Support Engineer (French/German/ Italian/Portuguese Speaking)",
-      "location": "India - Hyderabad",
+      "id": "amazon-data-center-engineering-operations-engineer-bom-infraops-job-10631741-mum",
+      "company": "Amazon",
+      "role": "Data Center Engineering Operations engineer, BOM Infraops  (Job 10631741)",
+      "location": "Mumbai, Maharashtra, IND",
       "experience": "Entry level",
       "category": "technical",
       "tracks": [
-        "SDE"
+        "SDE",
+        "DevOps"
       ],
       "keywords": [
-        "LLM",
-        "Salesforce",
-        "Communication"
+        "AWS"
       ],
-      "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Associate-Technical-Support-Engineer_JR356515",
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10631741/data-center-engineering-operations-engineer-bom-infraops",
       "sourceType": "official",
-      "source": "workday",
+      "source": "amazon",
       "postedOn": "2026-12-17",
-      "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
-      "foundOn": "17 Dec",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "18 Dec",
       "isNew": true,
       "companyType": "product",
       "salary": {
@@ -30,6 +29,319 @@
         "max": 35,
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 1
+    },
+    {
+      "id": "amazon-data-center-engineering-operations-dceo-engineer-bom-infraops-job-1063174",
+      "company": "Amazon",
+      "role": "Data Center Engineering Operations (DCEO) Engineer, BOM InfraOps (Job 10631740)",
+      "location": "Mumbai, Maharashtra, IND",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "DevOps"
+      ],
+      "keywords": [
+        "AWS"
+      ],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10631740/data-center-engineering-operations-dceo-engineer-bom-infraops",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-17",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 1
+    },
+    {
+      "id": "amazon-dceo-engineer-dceo-bom-infraops-job-10631743-mumbai",
+      "company": "Amazon",
+      "role": "DCEO Engineer, DCEO, BOM InfraOps (Job 10631743)",
+      "location": "Mumbai, Maharashtra, IND",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "DevOps"
+      ],
+      "keywords": [
+        "AWS"
+      ],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10631743/dceo-engineer-dceo-bom-infraops",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-17",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "amazon-data-center-engineering-operations-engineer-bom-dceo-job-10631771-mumbai",
+      "company": "Amazon",
+      "role": "Data Center Engineering Operations Engineer, BOM  DCEO (Job 10631771)",
+      "location": "Mumbai, Maharashtra, IND",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "DevOps"
+      ],
+      "keywords": [
+        "AWS"
+      ],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10631771/data-center-engineering-operations-engineer-bom-dceo",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-17",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "amazon-associate-ml-data-operations-go-ai-operations-job-10611291-hyderabad",
+      "company": "Amazon",
+      "role": "Associate, ML Data Operations, GO-AI Operations (Job 10611291)",
+      "location": "Hyderabad, Telangana, IND",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "AI/ML"
+      ],
+      "keywords": [
+        "Go",
+        "Computer Vision"
+      ],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10611291/associate-ml-data-operations-go-ai-operations",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-11-23",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 1
+    },
+    {
+      "id": "cred-fraud-analytics-engineer-bengaluru",
+      "company": "CRED",
+      "role": "fraud analytics engineer",
+      "location": "bengaluru",
+      "experience": "1–2 years",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [
+        "Python",
+        "SQL"
+      ],
+      "applyUrl": "https://jobs.lever.co/cred/913a6616-78c9-4ca3-8c92-67ddea8a80df",
+      "sourceType": "official",
+      "source": "lever",
+      "postedOn": "2026-11-05",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "bosch-sap-hr-abap-functional-consultant-bangalore",
+      "company": "Bosch",
+      "role": "SAP HR ABAP Functional consultant",
+      "location": "bangalore, India",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [
+        "SAP"
+      ],
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000167652379",
+      "sourceType": "official",
+      "source": "smartrecruiters",
+      "postedOn": "2026-12-17",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "bosch-2026-03-hw-developer-ps-dc-projects-bengaluru",
+      "company": "Bosch",
+      "role": "2026/03: HW Developer (PS-DC Projects)",
+      "location": "bengaluru, India",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000167649028",
+      "sourceType": "official",
+      "source": "smartrecruiters",
+      "postedOn": "2026-12-17",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "rubrik-orders-installed-base-specialist-bangalore",
+      "company": "Rubrik",
+      "role": "Orders & Installed Base Specialist",
+      "location": "Bangalore",
+      "experience": "2+ yrs",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [
+        "Salesforce",
+        "Communication"
+      ],
+      "applyUrl": "https://www.rubrik.com/company/careers/departments/job.8492525?gh_jid=8492525",
+      "sourceType": "official",
+      "source": "greenhouse",
+      "postedOn": "2026-12-17",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "cred-product-design-bengaluru",
+      "company": "CRED",
+      "role": "product design",
+      "location": "bengaluru",
+      "experience": "1-5 years",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [
+        "Agile"
+      ],
+      "applyUrl": "https://jobs.lever.co/cred/70783f5e-1264-4149-b165-bd3b72854da8",
+      "sourceType": "official",
+      "source": "lever",
+      "postedOn": "2026-11-06",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "adobe-spot-analyst-bangalore",
+      "company": "Adobe",
+      "role": "SPOT Analyst",
+      "location": "Bangalore",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/SPOT-Analyst_R173963",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-16",
+      "careersUrl": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "dtcc-dtcc-off-campus-drive-2027-edge-it-analyst-2027-batch-chennai-hyderabad-app",
+      "company": "DTCC",
+      "role": "DTCC Off Campus Drive 2027 | EDGE IT Analyst (2027 Batch) | Chennai, Hyderabad — Apply Now",
+      "location": "Chennai / Hyderabad",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "AI/ML"
+      ],
+      "keywords": [],
+      "applyUrl": "https://freshershunt.in/dtcc-off-campus-drive-2027/",
+      "sourceType": "aggregator",
+      "source": "rss:freshershunt",
+      "postedOn": "2026-12-17",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 4,
+        "max": 10,
+        "estimated": true,
+        "text": "₹4–10 LPA (est.)"
       },
       "similar": 0
     },
@@ -63,7 +375,7 @@
       "postedOn": "2026-11-17",
       "careersUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers",
       "foundOn": "17 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -89,7 +401,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-17",
       "foundOn": "17 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -116,7 +428,7 @@
       "postedOn": "2026-12-16",
       "careersUrl": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External",
       "foundOn": "17 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": null,
@@ -142,7 +454,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-17",
       "foundOn": "17 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -171,7 +483,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-17",
       "foundOn": "17 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": null,
@@ -201,7 +513,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-17",
       "foundOn": "17 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": null,
@@ -227,7 +539,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-17",
       "foundOn": "17 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -254,7 +566,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-17",
       "foundOn": "17 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -281,7 +593,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-17",
       "foundOn": "17 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "service",
       "salary": {
         "min": 3.5,
@@ -307,7 +619,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-17",
       "foundOn": "17 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -333,7 +645,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-16",
       "foundOn": "17 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -359,7 +671,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-17",
       "foundOn": "17 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 3,
@@ -530,47 +842,6 @@
         "text": "₹15–35 LPA (est.)"
       },
       "similar": 3
-    },
-    {
-      "id": "salesforce-summer-2027-intern-software-engineer-2-locations",
-      "company": "Salesforce",
-      "role": "Summer 2027 Intern - Software Engineer",
-      "location": "2 Locations",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "Java",
-        "Python",
-        "JavaScript",
-        "React",
-        "Angular",
-        "Vue",
-        "HTML",
-        "CSS",
-        "C++",
-        "SQL",
-        "Scrum",
-        "Data Structures",
-        "Salesforce"
-      ],
-      "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-17",
-      "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
-      "foundOn": "16 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": null,
-        "max": null,
-        "estimated": true,
-        "text": "Stipend (internship)"
-      },
-      "similar": 0
     },
     {
       "id": "kaleris-technical-writer-chennai",
@@ -989,33 +1260,6 @@
       "sourceType": "official",
       "source": "lever",
       "postedOn": "2026-12-15",
-      "foundOn": "16 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "adobe-purchasing-analyst-3-bangalore",
-      "company": "Adobe",
-      "role": "Purchasing Analyst 3",
-      "location": "Bangalore",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Purchasing-Analyst-3_R173909",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-16",
-      "careersUrl": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced",
       "foundOn": "16 Dec",
       "isNew": false,
       "companyType": "product",
@@ -3655,10 +3899,10 @@
         "OOP",
         "Communication"
       ],
-      "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8414242",
+      "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8473209",
       "sourceType": "official",
       "source": "greenhouse",
-      "postedOn": "2026-12-02",
+      "postedOn": "2026-12-14",
       "foundOn": "13 Dec",
       "isNew": false,
       "companyType": "product",
@@ -4094,36 +4338,6 @@
       "similar": 0
     },
     {
-      "id": "rubrik-order-fulfilment-specialist-bangalore",
-      "company": "Rubrik",
-      "role": "Order Fulfilment Specialist",
-      "location": "Bangalore",
-      "experience": "2+ yrs",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "HTML",
-        "Salesforce",
-        "Communication"
-      ],
-      "applyUrl": "https://www.rubrik.com/company/careers/departments/job.8410806?gh_jid=8410806",
-      "sourceType": "official",
-      "source": "greenhouse",
-      "postedOn": "2026-11-26",
-      "foundOn": "12 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "swiggy-content-executive-chandigarh",
       "company": "Swiggy",
       "role": "Content Executive",
@@ -4286,32 +4500,6 @@
       "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8473189",
       "sourceType": "official",
       "source": "greenhouse",
-      "postedOn": "2026-12-11",
-      "foundOn": "11 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "bosch-content-artist-3d-testing-technical-deployment-consultant-telengana",
-      "company": "Bosch",
-      "role": "Content Artist (3D), Testing & Technical Deployment Consultant",
-      "location": "telengana, India",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000166652518",
-      "sourceType": "official",
-      "source": "smartrecruiters",
       "postedOn": "2026-12-11",
       "foundOn": "11 Dec",
       "isNew": false,
@@ -4665,98 +4853,6 @@
         "max": null,
         "estimated": true,
         "text": "Stipend (internship)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "rubrik-software-engineer-ui-winter-intern-bangalore",
-      "company": "Rubrik",
-      "role": "Software Engineer (UI) - Winter Intern",
-      "location": "Bangalore",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "DevOps"
-      ],
-      "keywords": [
-        "JavaScript",
-        "TypeScript",
-        "React",
-        "HTML",
-        "CSS",
-        "GraphQL",
-        "Machine Learning",
-        "Prompt Engineering",
-        "Data Structures",
-        "Algorithms"
-      ],
-      "applyUrl": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157",
-      "sourceType": "official",
-      "source": "greenhouse",
-      "postedOn": "2026-11-26",
-      "foundOn": "10 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": null,
-        "max": null,
-        "estimated": true,
-        "text": "Stipend (internship)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "bosch-genai-agentic-ai-specialists-bengaluru",
-      "company": "Bosch",
-      "role": "GenAI/Agentic AI specialists",
-      "location": "bengaluru, India",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "AI/ML"
-      ],
-      "keywords": [
-        "GenAI"
-      ],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000166471249",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-12-10",
-      "foundOn": "10 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "bosch-reliability-engineer-cv-bengaluru",
-      "company": "Bosch",
-      "role": "Reliability Engineer _CV",
-      "location": "Bengaluru, India",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000166462418",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-12-10",
-      "foundOn": "10 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
       },
       "similar": 0
     },
@@ -5336,7 +5432,7 @@
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
       },
-      "similar": 0
+      "similar": 1
     },
     {
       "id": "zeta-site-reliability-engineer-ii-mumbai",
@@ -6108,116 +6204,6 @@
       ],
       "keywords": [],
       "applyUrl": "https://offcampusjobs4u.com/northern-trust-off-campus-drive-2026-technology-apprentice/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-07",
-      "foundOn": "8 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 4,
-        "max": 10,
-        "estimated": true,
-        "text": "₹4–10 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "genpact-genpact-recruitment-2026-associate-f-a-india",
-      "company": "Genpact",
-      "role": "Genpact Recruitment 2026 – Associate F&A",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/genpact-recruitment-2026-associate-fa-r2r-5a/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-07",
-      "foundOn": "8 Dec",
-      "isNew": false,
-      "companyType": "service",
-      "salary": {
-        "min": 3.5,
-        "max": 7,
-        "estimated": true,
-        "text": "₹3.5–7 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "ntt-data-ntt-data-recruitment-2026-data-engineer-bangalore-bangalore",
-      "company": "NTT DATA",
-      "role": "NTT DATA Recruitment 2026 – Data Engineer (Bangalore)",
-      "location": "Bangalore",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "Python"
-      ],
-      "keywords": [
-        "ETL"
-      ],
-      "applyUrl": "https://offcampusjobs4u.com/ntt-data-recruitment-2026-data-engineer/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-07",
-      "foundOn": "8 Dec",
-      "isNew": false,
-      "companyType": "service",
-      "salary": {
-        "min": 3.5,
-        "max": 7,
-        "estimated": true,
-        "text": "₹3.5–7 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "1-club-1-club-recruitment-2026-sde-i-backend-engineer-india",
-      "company": "1% Club",
-      "role": "1% Club Recruitment 2026: SDE-I Backend Engineer",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "Go",
-        "Golang"
-      ],
-      "applyUrl": "https://offcampusjobs4u.com/1-percent-club-recruitment-2026-sde-i-backend/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-07",
-      "foundOn": "8 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 4,
-        "max": 10,
-        "estimated": true,
-        "text": "₹4–10 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "stripe-stripe-off-campus-drive-2026-software-engineer-new-grad-india",
-      "company": "Stripe",
-      "role": "Stripe Off Campus Drive 2026 – Software Engineer New Grad",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/stripe-off-campus-drive-2026-software-engineer-new-grad-2027-batch/",
       "sourceType": "aggregator",
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-07",
