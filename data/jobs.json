@@ -1,7 +1,611 @@
 {
-  "refreshedAt": "2026-12-18T00:03:13+05:30",
-  "nextRefreshAt": "2026-12-18T06:57:00+05:30",
+  "refreshedAt": "2026-12-18T12:17:50+05:30",
+  "nextRefreshAt": "2026-12-18T18:57:00+05:30",
   "jobs": [
+    {
+      "id": "amazon-data-center-technician-dco-data-center-operations-job-10626521-mumbai",
+      "company": "Amazon",
+      "role": "Data Center Technician (DCO), Data Center Operations (Job 10626521)",
+      "location": "Mumbai, Maharashtra, IND",
+      "experience": "1+ yrs",
+      "category": "technical",
+      "tracks": [
+        "DevOps"
+      ],
+      "keywords": [
+        "AWS",
+        "Networking"
+      ],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10626521/data-center-technician-dco-data-center-operations",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-18",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "amazon-data-scientist-ii-risk-and-compliance-solutions-rcs-job-10632946-bengalur",
+      "company": "Amazon",
+      "role": "Data Scientist II, Risk and Compliance Solutions (RCS) (Job 10632946)",
+      "location": "Bengaluru, Karnataka, IND",
+      "experience": "1+ yrs",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "AI/ML",
+        "Python"
+      ],
+      "keywords": [
+        "Python",
+        "SQL",
+        "Machine Learning"
+      ],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10632946/data-scientist-ii-risk-and-compliance-solutions-rcs",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-18",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "visa-data-engineer-06-months-24-months-experience-in-java-python-go-kafka-flink-",
+      "company": "Visa",
+      "role": "Data Engineer (06 months - 24 months experience in Java / Python / Go, Kafka, Flink, Hadoop)",
+      "location": "IN - Bengaluru, India",
+      "experience": "3+ yrs",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "Python",
+        "Java"
+      ],
+      "keywords": [
+        "Java",
+        "Python",
+        "Go",
+        "Kafka",
+        "Hadoop"
+      ],
+      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Data-Engineer--06-months---24-months-experience-in-Java---Python---Go--Kafka--Flink--Hadoop-_REF090671W",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-18",
+      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 1
+    },
+    {
+      "id": "visa-sw-engineer-sw-engineer-1-2-years-of-exp-as-full-stack-developers-python-ja",
+      "company": "Visa",
+      "role": "SW Engineer SW Engineer (1 - 2 years of exp as Full Stack Developers Python / Java,  Angular / React and GenAI)",
+      "location": "IN - Bengaluru, India",
+      "experience": "1 - 2 years",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "AI/ML",
+        "Python",
+        "Java"
+      ],
+      "keywords": [
+        "Java",
+        "Spring Boot",
+        "Spring",
+        "Microservices",
+        "Python",
+        "React",
+        "Angular",
+        "Machine Learning",
+        "GenAI",
+        "Prompt Engineering",
+        "Data Structures",
+        "Algorithms",
+        "Communication"
+      ],
+      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/SW-Engineer-SW-Engineer--1---2-years-of-exp-as-Full-Stack-Developers-Python---Java---Angular---React-and-GenAI-_REF090566W",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-18",
+      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "visa-data-engineer-1-2-years-of-experience-in-java-python-go-kafka-flink-hadoop-",
+      "company": "Visa",
+      "role": "Data Engineer (1 - 2 years of experience in Java / Python / Go, Kafka, Flink, Hadoop)",
+      "location": "IN - Bengaluru, India",
+      "experience": "1 - 2 years",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "Python",
+        "Java"
+      ],
+      "keywords": [
+        "Java",
+        "Python",
+        "Go",
+        "Kafka",
+        "Hadoop"
+      ],
+      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Data-Engineer--1---2-years-of-experience-in-Java---Python---Go--Kafka--Flink--Hadoop-_REF087958W",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-18",
+      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 1
+    },
+    {
+      "id": "visa-data-scientist-python-ml-scientist-statistical-modelling-end-to-end-model-d",
+      "company": "Visa",
+      "role": "Data Scientist (Python, ML Scientist, Statistical Modelling, End to End Model Development) (3-5 years)",
+      "location": "IN - Bengaluru, India",
+      "experience": "3-5 years",
+      "category": "technical",
+      "tracks": [
+        "AI/ML",
+        "Python"
+      ],
+      "keywords": [
+        "Python"
+      ],
+      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Data-Scientist--Python--ML-Scientist--Statistical-Modelling--End-to-End-Model-Development---3-5-years-_REF090789W",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-16",
+      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "micron-technology-snr-engineer-pkg-reliability-data-science-and-ai-focused-sanan",
+      "company": "Micron Technology",
+      "role": "SNR ENGINEER, PKG RELIABILITY (Data Science and AI Focused)",
+      "location": "Sanand - 303A - AT/SSD/MOD, India",
+      "experience": "2+ yrs",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "AI/ML"
+      ],
+      "keywords": [
+        "Java",
+        "Python",
+        "HTML",
+        "CSS",
+        "C++",
+        "SQL",
+        "Machine Learning",
+        "Power BI",
+        "Tableau",
+        "Communication"
+      ],
+      "applyUrl": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/SNR-ENGINEER--PKG-RELIABILITY--Data-Science-and-AI-Focused-_JR115158",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-11",
+      "careersUrl": "https://micron.wd1.myworkdayjobs.com/en-US/External",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "cred-influencer-marketing-bengaluru",
+      "company": "CRED",
+      "role": "influencer marketing",
+      "location": "bengaluru",
+      "experience": "1–3 years",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://jobs.lever.co/cred/7fb37860-3138-4ea7-9a16-06ab8aabd498",
+      "sourceType": "official",
+      "source": "lever",
+      "postedOn": "2026-12-18",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "adobe-value-analyst-bangalore",
+      "company": "Adobe",
+      "role": "Value Analyst",
+      "location": "Bangalore",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Value-Analyst_R174248",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-18",
+      "careersUrl": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "abc-fitness-junior-ai-engineer-abc-fitness-junior-ai-engineer-2027-ai-agent-tool",
+      "company": "ABC Fitness Junior AI Engineer",
+      "role": "ABC Fitness Junior AI Engineer 2027 | AI Agent Tooling (MCP), 0–2 Yrs | Hyderabad — Apply Now",
+      "location": "Hyderabad",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "AI/ML",
+        "Python",
+        "Java"
+      ],
+      "keywords": [
+        "Java",
+        "Python",
+        "Go",
+        "LLM"
+      ],
+      "applyUrl": "https://freshershunt.in/abc-fitness-junior-ai-engineer-2027/",
+      "sourceType": "aggregator",
+      "source": "rss:freshershunt",
+      "postedOn": "2026-12-18",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 4,
+        "max": 10,
+        "estimated": true,
+        "text": "₹4–10 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "lowe-s-lowe-s-recruitment-2026-associate-software-engineer-bengaluru-bengaluru",
+      "company": "Lowe’s",
+      "role": "Lowe’s Recruitment 2026 – Associate Software Engineer, Bengaluru",
+      "location": "Bengaluru",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "DevOps"
+      ],
+      "keywords": [
+        "Microservices",
+        "REST"
+      ],
+      "applyUrl": "https://offcampusjobs4u.com/lowes-recruitment-2026-associate-software-engineer/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-18",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 4,
+        "max": 10,
+        "estimated": true,
+        "text": "₹4–10 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "gartner-gartner-recruitment-2026-associate-forward-deployed-data-scientist-india",
+      "company": "Gartner",
+      "role": "Gartner Recruitment 2026 – Associate Forward Deployed Data Scientist",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "AI/ML"
+      ],
+      "keywords": [
+        "Machine Learning"
+      ],
+      "applyUrl": "https://offcampusjobs4u.com/gartner-recruitment-2026-associate-forward-deployed-data-scientist/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-18",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 4,
+        "max": 10,
+        "estimated": true,
+        "text": "₹4–10 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "jll-technologies-jll-technologies-recruitment-2026-data-engineer-2-india",
+      "company": "JLL Technologies",
+      "role": "JLL Technologies Recruitment 2026 – Data Engineer 2",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "Python"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/jll-technologies-recruitment-2026-data-engineer-2/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-18",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 4,
+        "max": 10,
+        "estimated": true,
+        "text": "₹4–10 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "qualcomm-qualcomm-recruitment-2026-associate-engineer-bangalore-bangalore",
+      "company": "Qualcomm",
+      "role": "Qualcomm Recruitment 2026 – Associate Engineer, Bangalore",
+      "location": "Bangalore",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/qualcomm-recruitment-2026-associate-engineer/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-18",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "airbus-airbus-recruitment-2026-ai-engineer-bangalore-bangalore",
+      "company": "Airbus",
+      "role": "Airbus Recruitment 2026 – AI Engineer, Bangalore",
+      "location": "Bangalore",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "AI/ML"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/airbus-recruitment-2026-ai-engineer/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-18",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 4,
+        "max": 10,
+        "estimated": true,
+        "text": "₹4–10 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "ge-vernova-ge-vernova-internship-2026-software-intern-chennai-chennai",
+      "company": "GE Vernova",
+      "role": "GE Vernova Internship 2026 – Software Intern, Chennai",
+      "location": "Chennai",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "AI/ML",
+        "Python"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/ge-vernova-internship-2026-software-intern/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-18",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": null,
+        "max": null,
+        "estimated": true,
+        "text": "Stipend (internship)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "ingram-micro-ingram-micro-recruitment-2026-software-engineer-full-stack-india",
+      "company": "Ingram Micro",
+      "role": "Ingram Micro Recruitment 2026 – Software Engineer (Full Stack)",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/ingram-micro-recruitment-2026-software-engineer-full-stack/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-18",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 4,
+        "max": 10,
+        "estimated": true,
+        "text": "₹4–10 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "hpe-hpe-recruitment-2026-network-engineer-software-tac-bangalore-chennai-bangalo",
+      "company": "HPE",
+      "role": "HPE Recruitment 2026 | Network Engineer (Software TAC) | Bangalore & Chennai",
+      "location": "Bangalore / Chennai",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/hpe-recruitment-2026-network-engineer-software-tac/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-18",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "india-india-job-market-today-ibps-result-out-7-890-lekhpal-picks-18-dec-2026-ind",
+      "company": "India",
+      "role": "India Job Market Today: IBPS Result Out, 7,890 Lekhpal Picks — 18 Dec 2026",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/india-job-market-today-18-dec-2026/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-18",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 3,
+        "max": 6,
+        "estimated": true,
+        "text": "₹3–6 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "telus-digital-telus-digital-walk-in-drive-2026-customer-service-associate-noida-",
+      "company": "TELUS Digital",
+      "role": "TELUS Digital Walk-in Drive 2026 – Customer Service Associate, Noida",
+      "location": "Noida",
+      "experience": "Freshers",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/telus-digital-walk-in-drive-2026-customer-service-associate-noida/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-18",
+      "foundOn": "18 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 3,
+        "max": 6,
+        "estimated": true,
+        "text": "₹3–6 LPA (est.)"
+      },
+      "similar": 0
+    },
     {
       "id": "amazon-data-center-engineering-operations-engineer-bom-infraops-job-10631741-mum",
       "company": "Amazon",
@@ -22,7 +626,7 @@
       "postedOn": "2026-12-17",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "18 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -52,7 +656,7 @@
       "postedOn": "2026-12-17",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "18 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -82,7 +686,7 @@
       "postedOn": "2026-12-17",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "18 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -112,7 +716,7 @@
       "postedOn": "2026-12-17",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "18 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -142,7 +746,7 @@
       "postedOn": "2026-11-23",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "18 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -171,7 +775,7 @@
       "source": "lever",
       "postedOn": "2026-11-05",
       "foundOn": "18 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -199,7 +803,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-17",
       "foundOn": "18 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -225,7 +829,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-17",
       "foundOn": "18 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -254,7 +858,7 @@
       "source": "greenhouse",
       "postedOn": "2026-12-17",
       "foundOn": "18 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -282,34 +886,7 @@
       "source": "lever",
       "postedOn": "2026-11-06",
       "foundOn": "18 Dec",
-      "isNew": true,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "adobe-spot-analyst-bangalore",
-      "company": "Adobe",
-      "role": "SPOT Analyst",
-      "location": "Bangalore",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/SPOT-Analyst_R173963",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-16",
-      "careersUrl": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced",
-      "foundOn": "18 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -335,7 +912,7 @@
       "source": "rss:freshershunt",
       "postedOn": "2026-12-17",
       "foundOn": "18 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -3562,7 +4139,7 @@
         "estimated": true,
         "text": "₹4–9 LPA (est.)"
       },
-      "similar": 1
+      "similar": 0
     },
     {
       "id": "bosch-codebeamer-development-and-tool-support-hosur-road-bangalore",
@@ -3889,20 +4466,13 @@
         "SDE"
       ],
       "keywords": [
-        "Java",
-        "Python",
-        "JavaScript",
-        "React",
-        "Node.js",
-        "C#",
-        "SQL",
-        "OOP",
-        "Communication"
+        "REST",
+        "Jira"
       ],
-      "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8473209",
+      "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8028473",
       "sourceType": "official",
       "source": "greenhouse",
-      "postedOn": "2026-12-14",
+      "postedOn": "2026-11-05",
       "foundOn": "13 Dec",
       "isNew": false,
       "companyType": "product",
@@ -4513,32 +5083,6 @@
       "similar": 0
     },
     {
-      "id": "bosch-product-data-change-management-specialist-power-tools-bangalore",
-      "company": "Bosch",
-      "role": "Product Data & Change Management specialist (Power tools)",
-      "location": "Bangalore, India",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000166595459",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-12-11",
-      "foundOn": "11 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "elastic-mid-market-account-executive-bangalore",
       "company": "Elastic",
       "role": "Mid Market Account Executive",
@@ -4880,33 +5424,6 @@
         "max": 20,
         "estimated": true,
         "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "micron-technology-analyst-gq-ops-tactical-planner-sanand-303a-at-ssd-mod",
-      "company": "Micron Technology",
-      "role": "Analyst, GQ OPS-Tactical Planner",
-      "location": "Sanand - 303A - AT/SSD/MOD, India",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Analyst--GQ-OPS-Tactical-Planner_JR105596",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-10",
-      "careersUrl": "https://micron.wd1.myworkdayjobs.com/en-US/External",
-      "foundOn": "10 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
       },
       "similar": 0
     },
@@ -5725,496 +6242,6 @@
         "max": 7,
         "estimated": true,
         "text": "₹3.5–7 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "cashfree-cashfree-recruitment-2026-software-development-engineer-infra-india",
-      "company": "Cashfree",
-      "role": "Cashfree Recruitment 2026 – Software Development Engineer Infra",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "DevOps"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/cashfree-recruitment-2026-software-development-engineer-infra/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-08",
-      "foundOn": "9 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 4,
-        "max": 10,
-        "estimated": true,
-        "text": "₹4–10 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "genpact-genpact-recruitment-2026-engineer-application-support-5b-india",
-      "company": "Genpact",
-      "role": "Genpact Recruitment 2026 – Engineer, Application Support 5B",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "SQL"
-      ],
-      "applyUrl": "https://offcampusjobs4u.com/genpact-recruitment-2026-engineer-application-support/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-08",
-      "foundOn": "9 Dec",
-      "isNew": false,
-      "companyType": "service",
-      "salary": {
-        "min": 3.5,
-        "max": 7,
-        "estimated": true,
-        "text": "₹3.5–7 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "barclays-barclays-recruitment-2026-software-engineer-android-india",
-      "company": "Barclays",
-      "role": "Barclays Recruitment 2026 – Software Engineer Android",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "DevOps",
-        "Java"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/barclays-recruitment-2026-software-engineer-android/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-08",
-      "foundOn": "9 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 4,
-        "max": 10,
-        "estimated": true,
-        "text": "₹4–10 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "wipro-wipro-recruitment-2026-ops-engineer-l1-india",
-      "company": "Wipro",
-      "role": "Wipro Recruitment 2026 – OPS Engineer L1",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/wipro-recruitment-2026-ops-engineer-l1/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-08",
-      "foundOn": "9 Dec",
-      "isNew": false,
-      "companyType": "service",
-      "salary": {
-        "min": 3.5,
-        "max": 7,
-        "estimated": true,
-        "text": "₹3.5–7 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "movate-movate-recruitment-2026-customer-support-executive-india",
-      "company": "Movate",
-      "role": "Movate Recruitment 2026 – Customer Support Executive",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "CSS"
-      ],
-      "applyUrl": "https://offcampusjobs4u.com/movate-recruitment-2026-customer-support-executive-us-voice-process/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-08",
-      "foundOn": "9 Dec",
-      "isNew": false,
-      "companyType": "service",
-      "salary": {
-        "min": 3.5,
-        "max": 7,
-        "estimated": true,
-        "text": "₹3.5–7 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "uber-uber-recruitment-2026-applications-developer-i-india",
-      "company": "Uber",
-      "role": "Uber Recruitment 2026 – Applications Developer I",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "DevOps"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/uber-recruitment-2026-applications-developer-i/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-08",
-      "foundOn": "9 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "siemens-eda-siemens-eda-recruitment-2026-software-engineer-chennai-tamil-nadu-in",
-      "company": "Siemens EDA",
-      "role": "Siemens EDA Recruitment 2026: Software Engineer | Chennai – Tamil Nadu – India",
-      "location": "Chennai / India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "C++",
-        "Algorithms"
-      ],
-      "applyUrl": "https://offcampusjobs4u.com/siemens-eda-recruitment-2026-software-engineer-new-delhi/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-08",
-      "foundOn": "9 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "light-wonder-light-wonder-recruitment-2026-associate-front-end-software-engineer",
-      "company": "Light & Wonder",
-      "role": "Light & Wonder Recruitment 2026 | Associate Front-end Software Engineer | Pune",
-      "location": "Pune",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "DevOps"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/light-wonder-recruitment-2026-associate-front-end-software-engineer-pune/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-08",
-      "foundOn": "9 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "amazon-data-engineer-i-job-10616803-hyderabad",
-      "company": "Amazon",
-      "role": "Data Engineer I (Job 10616803)",
-      "location": "Hyderabad, Telangana, IND",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "Python"
-      ],
-      "keywords": [
-        "Python",
-        "Scala",
-        "SQL",
-        "PL/SQL",
-        "ETL"
-      ],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10616803/data-engineer-i",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-08",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "8 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "amazon-data-scientist-ii-risk-and-compliance-solutions-rcs-job-10621957-bengalur",
-      "company": "Amazon",
-      "role": "Data Scientist II, Risk and Compliance Solutions (RCS) (Job 10621957)",
-      "location": "Bengaluru, Karnataka, IND",
-      "experience": "1+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "AI/ML",
-        "Python"
-      ],
-      "keywords": [
-        "Python",
-        "SQL",
-        "Machine Learning"
-      ],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10621957/data-scientist-ii-risk-and-compliance-solutions-rcs",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-08",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "8 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "mongodb-talent-discovery-sourcer-gurugram",
-      "company": "MongoDB",
-      "role": "Talent Discovery Sourcer",
-      "location": "Gurugram",
-      "experience": "2+ yrs",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "MongoDB",
-        "AWS",
-        "Azure",
-        "Communication"
-      ],
-      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8381898",
-      "sourceType": "official",
-      "source": "greenhouse",
-      "postedOn": "2026-11-16",
-      "foundOn": "8 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "swiggy-executive-videographer-mumbai",
-      "company": "Swiggy",
-      "role": "Executive - Videographer",
-      "location": "Mumbai, MH, India",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/SWIGGY/6000000001584413",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-11-17",
-      "foundOn": "8 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 1
-    },
-    {
-      "id": "okta-benefits-operations-specialist-bengaluru",
-      "company": "Okta",
-      "role": "Benefits Operations Specialist",
-      "location": "Bengaluru",
-      "experience": "2 to 5 years",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "HTML",
-        "Machine Learning",
-        "ServiceNow",
-        "Communication"
-      ],
-      "applyUrl": "https://www.okta.com/company/careers/job-listing/?gh_jid=8354829",
-      "sourceType": "official",
-      "source": "greenhouse",
-      "postedOn": "2026-11-16",
-      "foundOn": "8 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "okta-payroll-accountant-bengaluru",
-      "company": "Okta",
-      "role": "Payroll Accountant",
-      "location": "Bengaluru, India",
-      "experience": "2-4 years",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "HTML",
-        "Machine Learning",
-        "Excel",
-        "Communication"
-      ],
-      "applyUrl": "https://www.okta.com/company/careers/job-listing/?gh_jid=8323989",
-      "sourceType": "official",
-      "source": "greenhouse",
-      "postedOn": "2026-11-02",
-      "foundOn": "8 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "mykaarma-mykaarma-recruitment-2026-software-developer-i-india",
-      "company": "myKaarma",
-      "role": "myKaarma Recruitment 2026 – Software Developer I",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "AI/ML",
-        "DevOps"
-      ],
-      "keywords": [
-        "Machine Learning"
-      ],
-      "applyUrl": "https://offcampusjobs4u.com/mykaarma-recruitment-2026-software-developer-i/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-07",
-      "foundOn": "8 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 4,
-        "max": 10,
-        "estimated": true,
-        "text": "₹4–10 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "netsfere-netsfere-recruitment-2026-junior-software-engineer-india",
-      "company": "NetSfere",
-      "role": "NetSfere Recruitment 2026 – Junior Software Engineer",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "Communication"
-      ],
-      "applyUrl": "https://offcampusjobs4u.com/netsfere-recruitment-2026-junior-software-engineer/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-07",
-      "foundOn": "8 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 4,
-        "max": 10,
-        "estimated": true,
-        "text": "₹4–10 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "northern-trust-northern-trust-off-campus-drive-2026-technology-apprentice-india",
-      "company": "Northern Trust",
-      "role": "Northern Trust Off Campus Drive 2026 – Technology Apprentice",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/northern-trust-off-campus-drive-2026-technology-apprentice/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-07",
-      "foundOn": "8 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 4,
-        "max": 10,
-        "estimated": true,
-        "text": "₹4–10 LPA (est.)"
       },
       "similar": 0
     }
