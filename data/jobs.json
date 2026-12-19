@@ -1,7 +1,194 @@
 {
-  "refreshedAt": "2026-12-19T12:01:11+05:30",
-  "nextRefreshAt": "2026-12-19T18:57:00+05:30",
+  "refreshedAt": "2026-12-19T23:15:12+05:30",
+  "nextRefreshAt": "2026-12-20T06:57:00+05:30",
   "jobs": [
+    {
+      "id": "amazon-data-engineer-i-translation-services-data-and-analytics-job-10624190-hyde",
+      "company": "Amazon",
+      "role": "Data Engineer I, Translation Services Data and Analytics (Job 10624190)",
+      "location": "Hyderabad, Telangana, IND",
+      "experience": "1+ yrs",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "DevOps",
+        "Python"
+      ],
+      "keywords": [
+        "Python",
+        "Scala",
+        "SQL",
+        "PL/SQL",
+        "ETL"
+      ],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10624190/data-engineer-i-translation-services-data-and-analytics",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-09",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "19 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "amazon-data-engineer-agentic-data-platform-partner-data-and-analytics-job-106021",
+      "company": "Amazon",
+      "role": "Data Engineer, Agentic Data Platform, Partner Data And Analytics (Job 10602106)",
+      "location": "Chennai, Tamil Nadu, IND",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "AI/ML",
+        "DevOps",
+        "Python",
+        "Java"
+      ],
+      "keywords": [
+        "Java",
+        "Python",
+        "C++",
+        "SQL",
+        "ETL"
+      ],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10602106/data-engineer-agentic-data-platform-partner-data-and-analytics",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-09",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "19 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "amazon-associate-ii-ml-data-operations-go-ai-operations-job-10624198-hyderabad",
+      "company": "Amazon",
+      "role": "Associate II, ML Data Operations, GO-AI Operations (Job 10624198)",
+      "location": "Hyderabad, Telangana, IND",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "AI/ML"
+      ],
+      "keywords": [
+        "Go",
+        "Computer Vision",
+        "Excel",
+        "MS Office"
+      ],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10624198/associate-ii-ml-data-operations-go-ai-operations",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-09",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "19 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "amazon-associate-ml-data-operations-go-ai-operations-job-10611254-hyderabad",
+      "company": "Amazon",
+      "role": "Associate, ML Data Operations, GO-AI Operations (Job 10611254)",
+      "location": "Hyderabad, Telangana, IND",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "AI/ML"
+      ],
+      "keywords": [
+        "Go",
+        "Computer Vision"
+      ],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10611254/associate-ml-data-operations-go-ai-operations",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-11-23",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "19 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 2
+    },
+    {
+      "id": "paypal-data-science-intern-chennai",
+      "company": "PayPal",
+      "role": "Data Science Intern",
+      "location": "Chennai, Tamil Nadu, India",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "AI/ML"
+      ],
+      "keywords": [],
+      "applyUrl": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-15",
+      "careersUrl": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs",
+      "foundOn": "19 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": null,
+        "max": null,
+        "estimated": true,
+        "text": "Stipend (internship)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "zepcruit-zepcruit-internship-2026-devops-cloud-intern-pune-apply-now-pune",
+      "company": "Zepcruit",
+      "role": "Zepcruit Internship 2026 | DevOps / Cloud Intern | Pune — Apply Now",
+      "location": "Pune",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "DevOps"
+      ],
+      "keywords": [],
+      "applyUrl": "https://freshershunt.in/zepcruit-internship-2026/",
+      "sourceType": "aggregator",
+      "source": "rss:freshershunt",
+      "postedOn": "2026-12-19",
+      "foundOn": "19 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": null,
+        "max": null,
+        "estimated": true,
+        "text": "Stipend (internship)"
+      },
+      "similar": 0
+    },
     {
       "id": "amazon-data-engineer-finops-fp-a-job-10609447-bengaluru",
       "company": "Amazon",
@@ -26,7 +213,7 @@
       "postedOn": "2026-11-25",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "19 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -60,7 +247,7 @@
       "postedOn": "2026-11-10",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "19 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -97,7 +284,7 @@
       "source": "lever",
       "postedOn": "2026-12-09",
       "foundOn": "19 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -123,7 +310,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-08",
       "foundOn": "19 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -150,7 +337,7 @@
       "postedOn": "2026-12-16",
       "careersUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers",
       "foundOn": "19 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -177,7 +364,7 @@
       "postedOn": "2026-12-16",
       "careersUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers",
       "foundOn": "19 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -204,7 +391,7 @@
       "postedOn": "2026-12-16",
       "careersUrl": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced",
       "foundOn": "19 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -233,7 +420,7 @@
       "source": "greenhouse",
       "postedOn": "2026-11-06",
       "foundOn": "19 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -265,7 +452,7 @@
         "text": "₹13 LPA"
       },
       "foundOn": "19 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "service",
       "similar": 0
     },
@@ -290,7 +477,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-19",
       "foundOn": "19 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -316,7 +503,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-19",
       "foundOn": "19 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -342,7 +529,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-19",
       "foundOn": "19 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -368,7 +555,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-19",
       "foundOn": "19 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -394,7 +581,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-19",
       "foundOn": "19 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -428,7 +615,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-19",
       "foundOn": "19 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -454,7 +641,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-18",
       "foundOn": "19 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "service",
       "salary": {
         "min": 3.5,
@@ -480,7 +667,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-19",
       "foundOn": "19 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 3,
@@ -509,7 +696,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-19",
       "foundOn": "19 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": null,
@@ -615,7 +802,7 @@
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
       },
-      "similar": 1
+      "similar": 2
     },
     {
       "id": "amazon-data-scientist-ii-risk-and-compliance-solutions-rcs-job-10621957-bengalur",
@@ -1405,7 +1592,7 @@
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
       },
-      "similar": 1
+      "similar": 2
     },
     {
       "id": "cred-fraud-analytics-engineer-bengaluru",
@@ -1978,41 +2165,6 @@
         "text": "₹15–35 LPA (est.)"
       },
       "similar": 3
-    },
-    {
-      "id": "kaleris-technical-writer-chennai",
-      "company": "Kaleris",
-      "role": "Technical Writer",
-      "location": "Chennai",
-      "experience": "2 - 4 years",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "HTML",
-        "CSS",
-        "Swagger",
-        "Jira",
-        "Agile",
-        "Salesforce",
-        "Communication"
-      ],
-      "applyUrl": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers/job/Chennai/Technical-Writer_R-100645",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-29",
-      "careersUrl": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers",
-      "foundOn": "16 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
     },
     {
       "id": "rubrik-software-engineer-enterprise-apps-bangalore",
@@ -2671,7 +2823,7 @@
       "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-12-11",
+      "postedOn": "2026-12-10",
       "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
       "foundOn": "16 Dec",
       "isNew": false,
@@ -4169,43 +4321,6 @@
         "max": 35,
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "paypal-software-engineer-backend-2-locations",
-      "company": "PayPal",
-      "role": "Software Engineer - Backend",
-      "location": "2 Locations",
-      "experience": "1 to 3 years",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "Java",
-        "Go",
-        "PostgreSQL",
-        "Cassandra",
-        "AWS",
-        "Terraform",
-        "REST",
-        "GraphQL",
-        "Communication"
-      ],
-      "applyUrl": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer---Backend_R0139459",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-14",
-      "careersUrl": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs",
-      "foundOn": "14 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
       },
       "similar": 0
     },
@@ -6105,115 +6220,6 @@
         "max": 20,
         "estimated": true,
         "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "nike-nike-recruitment-2026-retail-associate-india",
-      "company": "Nike",
-      "role": "Nike Recruitment 2026 – Retail Associate",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/nike-recruitment-2026-retail-associate-gurgaon/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-09",
-      "foundOn": "10 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 4,
-        "max": 10,
-        "estimated": true,
-        "text": "₹4–10 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "happiest-minds-happiest-minds-recruitment-2026-associate-engineer-india",
-      "company": "Happiest Minds",
-      "role": "Happiest Minds Recruitment 2026 – Associate Engineer",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "Java"
-      ],
-      "keywords": [
-        "Java"
-      ],
-      "applyUrl": "https://offcampusjobs4u.com/happiest-minds-recruitment-2026-associate-engineer-pune/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-09",
-      "foundOn": "10 Dec",
-      "isNew": false,
-      "companyType": "service",
-      "salary": {
-        "min": 3.5,
-        "max": 7,
-        "estimated": true,
-        "text": "₹3.5–7 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "hpe-hpe-recruitment-2026-wlan-engineer-india",
-      "company": "HPE",
-      "role": "HPE Recruitment 2026 – WLAN Engineer",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/hpe-recruitment-2026-wlan-engineer-chennai/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-09",
-      "foundOn": "10 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "rtx-rtx-recruitment-2026-associate-engineer-india",
-      "company": "RTX",
-      "role": "RTX Recruitment 2026 – Associate Engineer",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "C++"
-      ],
-      "applyUrl": "https://offcampusjobs4u.com/rtx-recruitment-2026-associate-engineer-hyderabad/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-09",
-      "foundOn": "10 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 4,
-        "max": 10,
-        "estimated": true,
-        "text": "₹4–10 LPA (est.)"
       },
       "similar": 0
     }
