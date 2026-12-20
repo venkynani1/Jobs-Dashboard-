@@ -1,7 +1,271 @@
 {
-  "refreshedAt": "2026-12-20T12:09:22+05:30",
-  "nextRefreshAt": "2026-12-20T18:57:00+05:30",
+  "refreshedAt": "2026-12-20T23:22:42+05:30",
+  "nextRefreshAt": "2026-12-21T06:57:00+05:30",
   "jobs": [
+    {
+      "id": "amazon-data-engineer-i-data-engineer-i-job-10625261-bengaluru",
+      "company": "Amazon",
+      "role": "Data Engineer I, Data Engineer I (Job 10625261)",
+      "location": "Bengaluru, Karnataka, IND",
+      "experience": "3+ yrs",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "AI/ML",
+        "DevOps",
+        "Python"
+      ],
+      "keywords": [
+        "Python",
+        "Scala",
+        "SQL",
+        "PL/SQL",
+        "ETL",
+        "AWS"
+      ],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10625261/data-engineer-i-data-engineer-i",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-10",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "20 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "visa-data-engineer-06-months-24-months-experience-in-java-python-go-kafka-flink-",
+      "company": "Visa",
+      "role": "Data Engineer (06 months - 24 months experience in Java / Python / Go, Kafka, Flink, Hadoop)",
+      "location": "IN - Bengaluru, India",
+      "experience": "3+ yrs",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "Python",
+        "Java"
+      ],
+      "keywords": [
+        "Java",
+        "Python",
+        "Go",
+        "Kafka",
+        "Hadoop"
+      ],
+      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Data-Engineer--06-months---24-months-experience-in-Java---Python---Go--Kafka--Flink--Hadoop-_REF090671W",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-17",
+      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
+      "foundOn": "20 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 1
+    },
+    {
+      "id": "visa-sw-engineer-sw-engineer-1-2-years-of-exp-as-full-stack-developers-python-ja",
+      "company": "Visa",
+      "role": "SW Engineer SW Engineer (1 - 2 years of exp as Full Stack Developers Python / Java,  Angular / React and GenAI)",
+      "location": "IN - Bengaluru, India",
+      "experience": "1 - 2 years",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "AI/ML",
+        "Python",
+        "Java"
+      ],
+      "keywords": [
+        "Java",
+        "Spring Boot",
+        "Spring",
+        "Microservices",
+        "Python",
+        "React",
+        "Angular",
+        "Machine Learning",
+        "GenAI",
+        "Prompt Engineering",
+        "Data Structures",
+        "Algorithms",
+        "Communication"
+      ],
+      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/SW-Engineer-SW-Engineer--1---2-years-of-exp-as-Full-Stack-Developers-Python---Java---Angular---React-and-GenAI-_REF090566W",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-17",
+      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
+      "foundOn": "20 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "visa-data-engineer-1-2-years-of-experience-in-java-python-go-kafka-flink-hadoop-",
+      "company": "Visa",
+      "role": "Data Engineer (1 - 2 years of experience in Java / Python / Go, Kafka, Flink, Hadoop)",
+      "location": "IN - Bengaluru, India",
+      "experience": "1 - 2 years",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "Python",
+        "Java"
+      ],
+      "keywords": [
+        "Java",
+        "Python",
+        "Go",
+        "Kafka",
+        "Hadoop"
+      ],
+      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Data-Engineer--1---2-years-of-experience-in-Java---Python---Go--Kafka--Flink--Hadoop-_REF087958W",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-17",
+      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
+      "foundOn": "20 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 1
+    },
+    {
+      "id": "mongodb-software-engineer-3-gurugram",
+      "company": "MongoDB",
+      "role": "Software Engineer 3",
+      "location": "Gurugram",
+      "experience": "3+ yrs",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [
+        "Java",
+        "C#",
+        "Go",
+        "MongoDB",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Communication"
+      ],
+      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
+      "sourceType": "official",
+      "source": "greenhouse",
+      "postedOn": "2026-12-09",
+      "foundOn": "20 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "bosch-calibration-engineer-adas-application-bangalore",
+      "company": "Bosch",
+      "role": "Calibration Engineer - ADAS Application",
+      "location": "bangalore, India",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000168044794",
+      "sourceType": "official",
+      "source": "smartrecruiters",
+      "postedOn": "2026-12-20",
+      "foundOn": "20 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "bosch-technical-operations-service-reliability-engineer-telangana",
+      "company": "Bosch",
+      "role": "Technical Operations & Service Reliability Engineer",
+      "location": "telangana, India",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000168044668",
+      "sourceType": "official",
+      "source": "smartrecruiters",
+      "postedOn": "2026-12-20",
+      "foundOn": "20 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "bosch-hardware-spjm-bengaluru",
+      "company": "Bosch",
+      "role": "Hardware SPjM",
+      "location": "bengaluru, India",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000168044768",
+      "sourceType": "official",
+      "source": "smartrecruiters",
+      "postedOn": "2026-12-20",
+      "foundOn": "20 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
     {
       "id": "intel-supply-chain-technical-analyst-india",
       "company": "Intel",
@@ -28,7 +292,7 @@
       "postedOn": "2026-12-07",
       "careersUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External",
       "foundOn": "20 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -55,7 +319,7 @@
       "postedOn": "2026-11-25",
       "careersUrl": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers",
       "foundOn": "20 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -81,7 +345,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-20",
       "foundOn": "20 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -107,7 +371,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-20",
       "foundOn": "20 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": null,
@@ -137,7 +401,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-20",
       "foundOn": "20 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -170,7 +434,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-20",
       "foundOn": "20 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -197,7 +461,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-20",
       "foundOn": "20 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -226,7 +490,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-20",
       "foundOn": "20 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -252,7 +516,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-20",
       "foundOn": "20 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -278,7 +542,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-20",
       "foundOn": "20 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -307,7 +571,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-20",
       "foundOn": "20 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -3138,7 +3402,7 @@
       "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-12-11",
+      "postedOn": "2026-12-10",
       "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
       "foundOn": "16 Dec",
       "isNew": false,
@@ -4966,32 +5230,6 @@
       "similar": 1
     },
     {
-      "id": "bosch-hardware-safety-engineer-bangalore",
-      "company": "Bosch",
-      "role": "Hardware Safety Engineer",
-      "location": "bangalore, India",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000166829548",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-12-14",
-      "foundOn": "14 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "swiggy-executive-videographer-ahmedabad",
       "company": "Swiggy",
       "role": "Executive - Videographer",
@@ -5016,32 +5254,6 @@
         "text": "₹4–9 LPA (est.)"
       },
       "similar": 1
-    },
-    {
-      "id": "bosch-codebeamer-development-and-tool-support-hosur-road-bangalore",
-      "company": "Bosch",
-      "role": "Codebeamer Development and Tool Support",
-      "location": "hosur road bangalore, India",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000166828508",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-12-14",
-      "foundOn": "14 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
     },
     {
       "id": "hpe-hpe-recruitment-2026-software-engineer-job-in-bangalore-bangalore",
@@ -5481,34 +5693,6 @@
         "text": "₹8–20 LPA (est.)"
       },
       "similar": 1
-    },
-    {
-      "id": "rubrik-product-management-intern-bangalore",
-      "company": "Rubrik",
-      "role": "Product Management Intern",
-      "location": "Bangalore",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "Communication"
-      ],
-      "applyUrl": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
-      "sourceType": "official",
-      "source": "greenhouse",
-      "postedOn": "2026-11-04",
-      "foundOn": "12 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": null,
-        "max": null,
-        "estimated": true,
-        "text": "Stipend (internship)"
-      },
-      "similar": 0
     },
     {
       "id": "global-payments-global-payments-recruitment-2026-associate-software-engineer-ind",
@@ -6089,136 +6273,6 @@
         "max": 35,
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "rolls-royce-rolls-royce-recruitment-2026-data-analytics-intern-pune-job-drive-pu",
-      "company": "Rolls-Royce",
-      "role": "Rolls-Royce Recruitment 2026: Data Analytics Intern | Pune Job Drive",
-      "location": "Pune",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/rolls-royce-recruitment-2026-data-analytics-intern-pune/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-11",
-      "foundOn": "11 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": null,
-        "max": null,
-        "estimated": true,
-        "text": "Stipend (internship)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "deloitte-deloitte-recruitment-2026-services-support-associate-i-india",
-      "company": "Deloitte",
-      "role": "Deloitte Recruitment 2026 – Services Support Associate I",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/deloitte-recruitment-2026-services-support-associate-i-hyderabad/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-11",
-      "foundOn": "11 Dec",
-      "isNew": false,
-      "companyType": "service",
-      "salary": {
-        "min": 3.5,
-        "max": 7,
-        "estimated": true,
-        "text": "₹3.5–7 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "deloitte-deloitte-recruitment-2026-services-associate-india",
-      "company": "Deloitte",
-      "role": "Deloitte Recruitment 2026 – Services Associate",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/deloitte-recruitment-2026-services-associate-hyderabad/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-11",
-      "foundOn": "11 Dec",
-      "isNew": false,
-      "companyType": "service",
-      "salary": {
-        "min": 3.5,
-        "max": 7,
-        "estimated": true,
-        "text": "₹3.5–7 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "deloitte-deloitte-recruitment-2026-analyst-data-analytics-india",
-      "company": "Deloitte",
-      "role": "Deloitte Recruitment 2026 – Analyst, Data Analytics",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "AI/ML"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/deloitte-recruitment-2026-analyst-data-analytics-mumbai/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-11",
-      "foundOn": "11 Dec",
-      "isNew": false,
-      "companyType": "service",
-      "salary": {
-        "min": 3.5,
-        "max": 7,
-        "estimated": true,
-        "text": "₹3.5–7 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "tech-mahindra-tech-mahindra-internship-2027-it-monitoring-intern-under-pm-intern",
-      "company": "Tech Mahindra",
-      "role": "Tech Mahindra Internship 2027 | IT Monitoring Intern under PM Internship Scheme | Hyderabad — Apply Now",
-      "location": "Hyderabad",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://freshershunt.in/tech-mahindra-internship-2027/",
-      "sourceType": "aggregator",
-      "source": "rss:freshershunt",
-      "postedOn": "2026-12-11",
-      "foundOn": "11 Dec",
-      "isNew": false,
-      "companyType": "service",
-      "salary": {
-        "min": null,
-        "max": null,
-        "estimated": true,
-        "text": "Stipend (internship)"
       },
       "similar": 0
     }
