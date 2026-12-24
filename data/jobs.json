@@ -1,7 +1,442 @@
 {
-  "refreshedAt": "2026-12-24T01:09:36+05:30",
-  "nextRefreshAt": "2026-12-24T06:57:00+05:30",
+  "refreshedAt": "2026-12-24T13:01:02+05:30",
+  "nextRefreshAt": "2026-12-24T18:57:00+05:30",
   "jobs": [
+    {
+      "id": "amazon-software-development-engineer-contractor-row-sc-tech-job-10616535-gurugra",
+      "company": "Amazon",
+      "role": "Software Development Engineer - Contractor, RoW SC Tech (Job 10616535)",
+      "location": "Gurugram, Haryana, IND",
+      "experience": "1+ yrs",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10616535/software-development-engineer-contractor-row-sc-tech",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-11-30",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "24 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "amazon-data-center-security-intern-data-center-security-job-10627610-mumbai",
+      "company": "Amazon",
+      "role": "Data Center Security Intern, Data Center Security (Job 10627610)",
+      "location": "Mumbai, Maharashtra, IND",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "DevOps"
+      ],
+      "keywords": [
+        "AWS"
+      ],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-14",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "24 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": null,
+        "max": null,
+        "estimated": true,
+        "text": "Stipend (internship)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "amazon-data-scientist-ii-aws-quick-job-10636965-chennai",
+      "company": "Amazon",
+      "role": "Data Scientist II, AWS - Quick (Job 10636965)",
+      "location": "Chennai, Tamil Nadu, IND",
+      "experience": "1+ yrs",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "AI/ML",
+        "DevOps",
+        "Python"
+      ],
+      "keywords": [
+        "Python",
+        "SQL",
+        "AWS",
+        "Machine Learning"
+      ],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10636965/data-scientist-ii-aws-quick",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-24",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "24 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "salesforce-sales-compensation-associate-analyst-ai-india-hyderabad",
+      "company": "Salesforce",
+      "role": "Sales Compensation Associate Analyst +AI",
+      "location": "India - Hyderabad",
+      "experience": "3+ yrs",
+      "category": "technical",
+      "tracks": [
+        "AI/ML"
+      ],
+      "keywords": [
+        "Python",
+        "SQL",
+        "Machine Learning",
+        "RAG",
+        "Prompt Engineering",
+        "Excel",
+        "Salesforce",
+        "Communication"
+      ],
+      "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-24",
+      "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
+      "foundOn": "24 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "bosch-in-rbic-senior-engineer-flm-chkp-mfo2-1-kurli",
+      "company": "Bosch",
+      "role": "IN_RBIC_Senior Engineer_FLM_ChkP/MFO2.1",
+      "location": "Kurli, MH, India",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000166875770",
+      "sourceType": "official",
+      "source": "smartrecruiters",
+      "postedOn": "2026-12-14",
+      "foundOn": "24 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "analog-devices-design-evaluation-engineer-india",
+      "company": "Analog Devices",
+      "role": "Design Evaluation Engineer",
+      "location": "India, Hyderabad",
+      "experience": "0-2yrs",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "AI/ML",
+        "Python"
+      ],
+      "keywords": [
+        "Python",
+        "Go",
+        "Networking",
+        "Communication"
+      ],
+      "applyUrl": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/India-Hyderabad/Design-Evaluation-Engineer_R266293",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-11",
+      "careersUrl": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External",
+      "foundOn": "24 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "rubrik-product-management-intern-bangalore",
+      "company": "Rubrik",
+      "role": "Product Management Intern",
+      "location": "Bangalore",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [
+        "Go",
+        "Linux",
+        "Networking",
+        "Communication"
+      ],
+      "applyUrl": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
+      "sourceType": "official",
+      "source": "greenhouse",
+      "postedOn": "2026-12-24",
+      "foundOn": "24 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": null,
+        "max": null,
+        "estimated": true,
+        "text": "Stipend (internship)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "ey-ey-recruitment-2027-security-engineer-kochi-kochi",
+      "company": "EY",
+      "role": "EY Recruitment 2027 – Security Engineer, Kochi",
+      "location": "Kochi",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "Python"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/ey-recruitment-2027-security-engineer/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-24",
+      "foundOn": "24 Dec",
+      "isNew": true,
+      "companyType": "service",
+      "salary": {
+        "min": 3.5,
+        "max": 7,
+        "estimated": true,
+        "text": "₹3.5–7 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "slb-slb-recruitment-2027-full-stack-software-engineer-pune-pune",
+      "company": "SLB",
+      "role": "SLB Recruitment 2027: Full Stack Software Engineer – Pune",
+      "location": "Pune",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/slb-recruitment-2027-full-stack-software-engineer/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-24",
+      "foundOn": "24 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 4,
+        "max": 10,
+        "estimated": true,
+        "text": "₹4–10 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "carrier-carrier-recruitment-2027-technical-specialist-hyderabad-hyderabad",
+      "company": "Carrier",
+      "role": "Carrier Recruitment 2027: Technical Specialist – Hyderabad",
+      "location": "Hyderabad",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "DevOps"
+      ],
+      "keywords": [
+        "C++",
+        "Linux"
+      ],
+      "applyUrl": "https://offcampusjobs4u.com/carrier-recruitment-2027-technical-specialist/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-24",
+      "foundOn": "24 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 4,
+        "max": 10,
+        "estimated": true,
+        "text": "₹4–10 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "paypal-paypal-internship-2027-machine-learning-ai-intern-apply-online-india",
+      "company": "PayPal",
+      "role": "PayPal Internship 2027: Machine Learning, AI Intern – Apply Online",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "AI/ML"
+      ],
+      "keywords": [
+        "Machine Learning"
+      ],
+      "applyUrl": "https://offcampusjobs4u.com/paypal-internship-2027-machine-learning-ai-intern/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-24",
+      "foundOn": "24 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": null,
+        "max": null,
+        "estimated": true,
+        "text": "Stipend (internship)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "nielseniq-nielseniq-off-campus-drive-2027-apprentice-data-operations-analyst-ind",
+      "company": "NielsenIQ",
+      "role": "NielsenIQ Off Campus Drive 2027: Apprentice – Data Operations Analyst",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/nielseniq-off-campus-drive-2027/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-24",
+      "foundOn": "24 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 4,
+        "max": 10,
+        "estimated": true,
+        "text": "₹4–10 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "thomson-reuters-thomson-reuters-recruitment-2026-technical-support-engineer-indi",
+      "company": "Thomson Reuters",
+      "role": "Thomson Reuters Recruitment 2026 – Technical Support Engineer",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [
+        "SQL"
+      ],
+      "applyUrl": "https://offcampusjobs4u.com/thomson-reuters-recruitment-2026-technical-support-engineer/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-24",
+      "foundOn": "24 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 4,
+        "max": 10,
+        "estimated": true,
+        "text": "₹4–10 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "india-india-job-market-today-ibps-clerk-posts-rise-to-14-353-24-dec-2026-india",
+      "company": "India",
+      "role": "India Job Market Today: IBPS Clerk Posts Rise to 14,353 — 24 Dec 2026",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/india-job-market-today-24-dec-2026/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-24",
+      "foundOn": "24 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 3,
+        "max": 6,
+        "estimated": true,
+        "text": "₹3–6 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "johnson-controls-johnson-controls-internship-2027-intern-jobs-for-freshers-india",
+      "company": "Johnson Controls",
+      "role": "Johnson Controls Internship 2027 – Intern Jobs for Freshers",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/johnson-controls-internship-2027/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-24",
+      "foundOn": "24 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": null,
+        "max": null,
+        "estimated": true,
+        "text": "Stipend (internship)"
+      },
+      "similar": 0
+    },
     {
       "id": "amazon-data-engineer-digi-ads-marketing-finance-job-10617967-bengaluru",
       "company": "Amazon",
@@ -27,7 +462,7 @@
       "postedOn": "2026-12-02",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -60,7 +495,7 @@
       "postedOn": "2026-12-01",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": null,
@@ -102,7 +537,7 @@
       "source": "greenhouse",
       "postedOn": "2026-12-23",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -144,7 +579,7 @@
       "source": "greenhouse",
       "postedOn": "2026-12-23",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -170,7 +605,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-23",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -199,7 +634,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-22",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -228,7 +663,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-15",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -254,7 +689,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-15",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -281,7 +716,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-15",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -311,7 +746,7 @@
       "postedOn": "2026-12-01",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -346,7 +781,7 @@
       "postedOn": "2026-12-01",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -376,7 +811,7 @@
       "source": "greenhouse",
       "postedOn": "2026-11-12",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -402,7 +837,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-23",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -430,7 +865,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-15",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -456,7 +891,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-15",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -482,7 +917,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-15",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -508,7 +943,7 @@
       "source": "rss:freshershunt",
       "postedOn": "2026-12-23",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -534,7 +969,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-23",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -1202,32 +1637,6 @@
       "similar": 0
     },
     {
-      "id": "bosch-product-development-engineer-bengaluru",
-      "company": "Bosch",
-      "role": "Product Development Engineer",
-      "location": "Bengaluru, KA, India",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000168491958",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-12-22",
-      "foundOn": "23 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "bosch-mes-application-engineer-ecf2-bengaluru",
       "company": "Bosch",
       "role": "MES Application Engineer-ECF2",
@@ -1518,32 +1927,6 @@
         "max": null,
         "estimated": true,
         "text": "Stipend (internship)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "bosch-business-coordination-specialist-eal1-bangalore",
-      "company": "Bosch",
-      "role": "Business_Coordination_Specialist_EAL1",
-      "location": "bangalore, India",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000168462729",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-12-22",
-      "foundOn": "22 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
       },
       "similar": 0
     },
@@ -2844,142 +3227,6 @@
       "similar": 15
     },
     {
-      "id": "intel-intel-foundry-logic-technology-development-yield-engineer-india",
-      "company": "Intel",
-      "role": "Intel Foundry Logic Technology Development Yield Engineer",
-      "location": "India, Bangalore",
-      "experience": "2+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "Machine Learning",
-        "Communication"
-      ],
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/Intel-Foundry-Logic-Technology-Development-Yield-Engineer_JR0289040",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-14",
-      "careersUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External",
-      "foundOn": "21 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "intel-embedded-firmware-engineer-india",
-      "company": "Intel",
-      "role": "Embedded Firmware Engineer",
-      "location": "India, Bangalore",
-      "experience": "2+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "DevOps"
-      ],
-      "keywords": [
-        "C++"
-      ],
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/Embedded-Firmware-Engineer_JR0289547",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-28",
-      "careersUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External",
-      "foundOn": "21 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "intel-data-platform-capability-engineer-india",
-      "company": "Intel",
-      "role": "Data Platform Capability Engineer",
-      "location": "India, Bangalore",
-      "experience": "3+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "DevOps",
-        "Python"
-      ],
-      "keywords": [
-        "Python",
-        "Go",
-        "Golang",
-        "SQL",
-        "Spark",
-        "Snowflake",
-        "Databricks",
-        "Azure",
-        "GCP",
-        "Terraform",
-        "GitHub Actions",
-        "Git",
-        "REST",
-        "Networking",
-        "Communication"
-      ],
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/Data-Platform-Capability-Engineer_JR0289992",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-11",
-      "careersUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External",
-      "foundOn": "21 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "intel-circuit-design-engineer-india",
-      "company": "Intel",
-      "role": "Circuit Design Engineer",
-      "location": "India, Bangalore",
-      "experience": "3+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "Python",
-        "Shell scripting",
-        "Communication"
-      ],
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/Circuit-Design-Engineer_JR0289634",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-04",
-      "careersUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External",
-      "foundOn": "21 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "kaleris-technical-writer-chennai",
       "company": "Kaleris",
       "role": "Technical Writer",
@@ -3011,36 +3258,6 @@
         "max": 20,
         "estimated": true,
         "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "kaleris-hr-coordinator-chennai",
-      "company": "Kaleris",
-      "role": "HR Coordinator",
-      "location": "Chennai",
-      "experience": "0–2 years",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "Excel",
-        "Communication"
-      ],
-      "applyUrl": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers/job/Chennai/HR-Coordinator_R-100704",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-22",
-      "careersUrl": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers",
-      "foundOn": "21 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
       },
       "similar": 0
     },
@@ -4250,32 +4467,6 @@
         "max": 35,
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "bosch-product-certification-engineer-power-tools-chennai",
-      "company": "Bosch",
-      "role": "Product Certification Engineer – Power tools",
-      "location": "Chennai, India",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000167862639",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-12-18",
-      "foundOn": "18 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
       },
       "similar": 0
     },
@@ -5985,39 +6176,6 @@
       "similar": 8
     },
     {
-      "id": "salesforce-sales-compensation-associate-analyst-india-hyderabad",
-      "company": "Salesforce",
-      "role": "Sales Compensation Associate Analyst",
-      "location": "India - Hyderabad",
-      "experience": "3+ yrs",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "Python",
-        "SQL",
-        "Excel",
-        "Salesforce",
-        "Communication"
-      ],
-      "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-11",
-      "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
-      "foundOn": "16 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "bosch-its-associate-it-support-bangalore",
       "company": "Bosch",
       "role": "ITS_Associate_IT Support",
@@ -6229,166 +6387,6 @@
         "max": 20,
         "estimated": true,
         "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "swiggy-legal-analyst-bengaluru",
-      "company": "Swiggy",
-      "role": "Legal Analyst",
-      "location": "Bengaluru, India",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/SWIGGY/6000000001651880",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-12-15",
-      "foundOn": "16 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "bosch-associate-project-management-associate-coimbatore",
-      "company": "Bosch",
-      "role": "Associate _ Project Management Associate",
-      "location": "coimbatore, India",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000167203388",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-12-15",
-      "foundOn": "16 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "mouser-electronics-mouser-electronics-recruitment-2026-junior-technical-data-eng",
-      "company": "Mouser Electronics",
-      "role": "Mouser Electronics Recruitment 2026 – Junior Technical Data Engineer",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "Python"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/mouser-electronics-recruitment-2026-junior-technical-data-engineer/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-16",
-      "foundOn": "16 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 4,
-        "max": 10,
-        "estimated": true,
-        "text": "₹4–10 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "amazon-amazon-internship-2027-sde-i-intern-for-2028-batch-india",
-      "company": "Amazon",
-      "role": "Amazon Internship 2027 – SDE I Intern for 2028 Batch",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/amazon-internship-2027-sde-i-intern/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-16",
-      "foundOn": "16 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": null,
-        "max": null,
-        "estimated": true,
-        "text": "Stipend (internship)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "capco-capco-recruitment-2026-technical-analyst-technical-data-lineage-india",
-      "company": "Capco",
-      "role": "Capco Recruitment 2026 – Technical Analyst, Technical Data Lineage",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/capco-recruitment-2026-technical-analyst-data-lineage/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-16",
-      "foundOn": "16 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 4,
-        "max": 10,
-        "estimated": true,
-        "text": "₹4–10 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "magna-magna-internship-2026-it-infrastructure-engineering-intern-india",
-      "company": "Magna",
-      "role": "Magna Internship 2026 – IT Infrastructure & Engineering Intern",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "DevOps"
-      ],
-      "keywords": [
-        "Networking"
-      ],
-      "applyUrl": "https://offcampusjobs4u.com/magna-internship-2026-it-infrastructure-engineering/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-16",
-      "foundOn": "16 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": null,
-        "max": null,
-        "estimated": true,
-        "text": "Stipend (internship)"
       },
       "similar": 0
     }
