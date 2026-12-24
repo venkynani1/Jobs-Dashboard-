@@ -1,7 +1,276 @@
 {
-  "refreshedAt": "2026-12-24T13:01:02+05:30",
-  "nextRefreshAt": "2026-12-24T18:57:00+05:30",
+  "refreshedAt": "2026-12-25T01:07:05+05:30",
+  "nextRefreshAt": "2026-12-25T06:57:00+05:30",
   "jobs": [
+    {
+      "id": "visa-data-engineer-06-months-24-months-experience-in-java-python-go-kafka-flink-",
+      "company": "Visa",
+      "role": "Data Engineer (06 months - 24 months experience in Java / Python / Go, Kafka, Flink, Hadoop)",
+      "location": "IN - Bengaluru, India",
+      "experience": "3+ yrs",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "Python",
+        "Java"
+      ],
+      "keywords": [
+        "Java",
+        "Python",
+        "Go",
+        "Kafka",
+        "Hadoop"
+      ],
+      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Data-Engineer--06-months---24-months-experience-in-Java---Python---Go--Kafka--Flink--Hadoop-_REF090671W",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-18",
+      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
+      "foundOn": "25 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 1
+    },
+    {
+      "id": "visa-data-engineer-1-2-years-of-experience-in-java-python-go-kafka-flink-hadoop-",
+      "company": "Visa",
+      "role": "Data Engineer (1 - 2 years of experience in Java / Python / Go, Kafka, Flink, Hadoop)",
+      "location": "IN - Bengaluru, India",
+      "experience": "1 - 2 years",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "Python",
+        "Java"
+      ],
+      "keywords": [
+        "Java",
+        "Python",
+        "Go",
+        "Kafka",
+        "Hadoop"
+      ],
+      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Data-Engineer--1---2-years-of-experience-in-Java---Python---Go--Kafka--Flink--Hadoop-_REF087958W",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-18",
+      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
+      "foundOn": "25 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 1
+    },
+    {
+      "id": "target-engineer-target-india-bangalore",
+      "company": "Target",
+      "role": "Engineer - Target India",
+      "location": "Bangalore,India",
+      "experience": "1+ yrs",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [
+        "Agile"
+      ],
+      "applyUrl": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/BangaloreIndia/Engineer---Target-India_R0000483462",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-22",
+      "careersUrl": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers",
+      "foundOn": "25 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "nvidia-system-software-engineer-2-locations",
+      "company": "NVIDIA",
+      "role": "System Software Engineer",
+      "location": "2 Locations",
+      "experience": "3+ yrs",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [
+        "C++",
+        "Algorithms",
+        "Communication"
+      ],
+      "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-11-26",
+      "careersUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite",
+      "foundOn": "25 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "nvidia-system-software-engineer-gpu-profiling-engineer-2-locations",
+      "company": "NVIDIA",
+      "role": "System Software Engineer - GPU Profiling Engineer",
+      "location": "2 Locations",
+      "experience": "2+ yrs",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "AI/ML"
+      ],
+      "keywords": [
+        "Python",
+        "C++",
+        "Deep Learning",
+        "Data Structures",
+        "Algorithms"
+      ],
+      "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Pune/System-Software-Engineer---GPU-Profiling-Engineer_JR2031871",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-17",
+      "careersUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite",
+      "foundOn": "25 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "swiggy-legal-analyst-bengaluru",
+      "company": "Swiggy",
+      "role": "Legal Analyst",
+      "location": "Bengaluru, India",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://jobs.smartrecruiters.com/SWIGGY/6000000001651880",
+      "sourceType": "official",
+      "source": "smartrecruiters",
+      "postedOn": "2026-12-15",
+      "foundOn": "25 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "bosch-associate-project-management-associate-coimbatore",
+      "company": "Bosch",
+      "role": "Associate _ Project Management Associate",
+      "location": "coimbatore, India",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000167203388",
+      "sourceType": "official",
+      "source": "smartrecruiters",
+      "postedOn": "2026-12-15",
+      "foundOn": "25 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "analog-devices-analyst-applications-programming-india",
+      "company": "Analog Devices",
+      "role": "Analyst, Applications Programming",
+      "location": "India, Gandhinagar",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/India-Gandhinagar/Senior-Analyst--Applications-Programming_R267271",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-25",
+      "careersUrl": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External",
+      "foundOn": "25 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "target-apprenticeship-target-apprenticeship-2027-apprentice-technology-retail-op",
+      "company": "Target Apprenticeship",
+      "role": "Target Apprenticeship 2027 | Apprentice – Technology & Retail Ops | Bangalore — Apply Now",
+      "location": "Bangalore",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://freshershunt.in/target-apprenticeship-2027/",
+      "sourceType": "aggregator",
+      "source": "rss:freshershunt",
+      "postedOn": "2026-12-24",
+      "foundOn": "25 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
     {
       "id": "amazon-software-development-engineer-contractor-row-sc-tech-job-10616535-gurugra",
       "company": "Amazon",
@@ -19,7 +288,7 @@
       "postedOn": "2026-11-30",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -49,7 +318,7 @@
       "postedOn": "2026-12-14",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": null,
@@ -84,7 +353,7 @@
       "postedOn": "2026-12-24",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -117,10 +386,10 @@
       "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-12-24",
+      "postedOn": "2026-12-25",
       "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -146,41 +415,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-14",
       "foundOn": "24 Dec",
-      "isNew": true,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "analog-devices-design-evaluation-engineer-india",
-      "company": "Analog Devices",
-      "role": "Design Evaluation Engineer",
-      "location": "India, Hyderabad",
-      "experience": "0-2yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "AI/ML",
-        "Python"
-      ],
-      "keywords": [
-        "Python",
-        "Go",
-        "Networking",
-        "Communication"
-      ],
-      "applyUrl": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/India-Hyderabad/Design-Evaluation-Engineer_R266293",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-11",
-      "careersUrl": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External",
-      "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -211,7 +446,7 @@
       "source": "greenhouse",
       "postedOn": "2026-12-24",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": null,
@@ -238,7 +473,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-24",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "service",
       "salary": {
         "min": 3.5,
@@ -264,7 +499,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-24",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -293,7 +528,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-24",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -321,7 +556,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-24",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": null,
@@ -347,7 +582,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-24",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -375,7 +610,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-24",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -401,7 +636,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-24",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 3,
@@ -427,7 +662,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-24",
       "foundOn": "24 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": null,
@@ -1529,45 +1764,6 @@
       "similar": 0
     },
     {
-      "id": "amazon-system-dev-engineer-wwrr-tech-f-fixed-job-10616709-hyderabad",
-      "company": "Amazon",
-      "role": "System Dev Engineer, WWRR Tech - F Fixed (Job 10616709)",
-      "location": "Hyderabad, Telangana, IND",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "DevOps",
-        "Python",
-        "Java"
-      ],
-      "keywords": [
-        "Java",
-        "Python",
-        "C++",
-        "C#",
-        "Golang",
-        "Rust",
-        "Linux",
-        "Agile"
-      ],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10616709/system-dev-engineer-wwrr-tech-f-fixed",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-11-30",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "23 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "mongodb-software-engineer-3-atlas-clusters-gurugram",
       "company": "MongoDB",
       "role": "Software Engineer 3- Atlas Clusters",
@@ -1861,10 +2057,10 @@
         "OOP",
         "Communication"
       ],
-      "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8473209",
+      "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8414242",
       "sourceType": "official",
       "source": "greenhouse",
-      "postedOn": "2026-12-14",
+      "postedOn": "2026-12-02",
       "foundOn": "22 Dec",
       "isNew": false,
       "companyType": "product",
@@ -2666,33 +2862,6 @@
       "similar": 0
     },
     {
-      "id": "motorola-solutions-ai-native-experience-design-intern-bangalore",
-      "company": "Motorola Solutions",
-      "role": "AI Native Experience Design Intern",
-      "location": "Bangalore, India (ZIN114)",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "AI/ML"
-      ],
-      "keywords": [],
-      "applyUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-22",
-      "careersUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers",
-      "foundOn": "22 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": null,
-        "max": null,
-        "estimated": true,
-        "text": "Stipend (internship)"
-      },
-      "similar": 0
-    },
-    {
       "id": "paypal-analyst-tax-gir-compliance-2-locations",
       "company": "PayPal",
       "role": "Analyst, Tax - GIR Compliance",
@@ -2737,36 +2906,6 @@
       "sourceType": "official",
       "source": "greenhouse",
       "postedOn": "2026-12-11",
-      "foundOn": "22 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "okta-people-operations-specialist-payroll-compensation-bengaluru",
-      "company": "Okta",
-      "role": "People Operations Specialist (Payroll & Compensation )",
-      "location": "Bengaluru",
-      "experience": "2 to 3 years",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "HTML",
-        "Machine Learning",
-        "ServiceNow"
-      ],
-      "applyUrl": "https://www.okta.com/company/careers/job-listing/?gh_jid=8405211",
-      "sourceType": "official",
-      "source": "greenhouse",
-      "postedOn": "2026-11-20",
       "foundOn": "22 Dec",
       "isNew": false,
       "companyType": "product",
@@ -3494,33 +3633,6 @@
       "similar": 0
     },
     {
-      "id": "target-marketplace-new-business-development-associate-1-bangalore",
-      "company": "Target",
-      "role": "Marketplace New Business Development Associate-1",
-      "location": "Bangalore,India",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/BangaloreIndia/Marketplace-New-Business-Development-Associate-1_R0000481148",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-25",
-      "careersUrl": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers",
-      "foundOn": "20 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "india-india-job-market-today-it-hiring-down-50-rrb-mains-20-dec-2026-india",
       "company": "India",
       "role": "India Job Market Today: IT Hiring Down 50%, RRB Mains — 20 Dec 2026",
@@ -3929,40 +4041,6 @@
         "max": null,
         "estimated": true,
         "text": "Stipend (internship)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "amazon-data-engineer-finops-fp-a-job-10609447-bengaluru",
-      "company": "Amazon",
-      "role": "Data Engineer, FinOps FP&A (Job 10609447)",
-      "location": "Bengaluru, Karnataka, IND",
-      "experience": "1+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "Python"
-      ],
-      "keywords": [
-        "Python",
-        "Scala",
-        "SQL",
-        "PL/SQL",
-        "ETL"
-      ],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10609447/data-engineer-finops-fp-a",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-11-25",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "19 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
       },
       "similar": 0
     },
@@ -6302,91 +6380,6 @@
         "max": 6,
         "estimated": true,
         "text": "₹3–6 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "amazon-data-scientist-ii-ecommerce-services-data-engineering-and-analytics-job-1",
-      "company": "Amazon",
-      "role": "Data Scientist II, eCommerce Services Data engineering and Analytics (Job 10630090)",
-      "location": "Bengaluru, Karnataka, IND",
-      "experience": "1+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "AI/ML",
-        "Python"
-      ],
-      "keywords": [
-        "Python",
-        "SQL",
-        "Machine Learning"
-      ],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10630090/data-scientist-ii-ecommerce-services-data-engineering-and-analytics",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-15",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "16 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "bosch-ead2-jd003-drive-software-developer-hosur-road-bangalore",
-      "company": "Bosch",
-      "role": "EAD2-JD003 Drive Software Developer",
-      "location": "hosur road bangalore, India",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000167187116",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-12-15",
-      "foundOn": "16 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "bosch-system-test-engineer-electrification-coimbatore",
-      "company": "Bosch",
-      "role": "System test Engineer Electrification",
-      "location": "coimbatore, India",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000167191448",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-12-15",
-      "foundOn": "16 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
       },
       "similar": 0
     }
