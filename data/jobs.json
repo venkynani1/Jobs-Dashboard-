@@ -1,7 +1,922 @@
 {
-  "refreshedAt": "2026-12-25T13:15:16+05:30",
-  "nextRefreshAt": "2026-12-25T18:57:00+05:30",
+  "refreshedAt": "2026-12-26T00:53:54+05:30",
+  "nextRefreshAt": "2026-12-26T06:57:00+05:30",
   "jobs": [
+    {
+      "id": "visa-client-consulting-analyst-data-science-exp-in-portfolio-analytics-mandate-i",
+      "company": "Visa",
+      "role": "Client Consulting Analyst(Data Science exp in Portfolio Analytics mandate)",
+      "location": "IN - Bengaluru, India",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "AI/ML"
+      ],
+      "keywords": [],
+      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Portfolio-Specialist_REF089167W",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-16",
+      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "visa-financial-analyst-revenue-contract-accounting-experience-is-a-must-with-ca-",
+      "company": "Visa",
+      "role": "Financial Analyst(Revenue/Contract Accounting experience is a must with CA/CPA/ICWA or equivalent)",
+      "location": "IN - Bengaluru, India",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Financial-Analyst_REF090735W-1",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-09",
+      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "visa-finance-analyst-it-sox-audit-in-bengaluru",
+      "company": "Visa",
+      "role": "Finance Analyst (IT SOX Audit)",
+      "location": "IN - Bengaluru, India",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Finance-Analyst--IT-SOX-Audit-_REF090608W",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-03",
+      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 1
+    },
+    {
+      "id": "bosch-ect2-embedded-iot-testengineer-kadi-pune",
+      "company": "Bosch",
+      "role": "ECT2_Embedded-IoT-TestEngineer_Kadi",
+      "location": "pune, India",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000168462029",
+      "sourceType": "official",
+      "source": "smartrecruiters",
+      "postedOn": "2026-12-22",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "bosch-ect2-testautomation-8-years-bangalore",
+      "company": "Bosch",
+      "role": "ECT2_TestAutomation_8+years_",
+      "location": "bangalore, India",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000168460795",
+      "sourceType": "official",
+      "source": "smartrecruiters",
+      "postedOn": "2026-12-22",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "bosch-sw-typescript-nodejs-developer-ect-bangalore",
+      "company": "Bosch",
+      "role": "SW_TypeScript_NodeJS_Developer_ECT",
+      "location": "bangalore, India",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [
+        "TypeScript"
+      ],
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000168217989",
+      "sourceType": "official",
+      "source": "smartrecruiters",
+      "postedOn": "2026-12-21",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "bosch-ios-developer-ept-bangalore",
+      "company": "Bosch",
+      "role": "iOS Developer_EPT",
+      "location": "bangalore, India",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000167360549",
+      "sourceType": "official",
+      "source": "smartrecruiters",
+      "postedOn": "2026-12-16",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "bosch-android-mobile-app-developer-ept-bangalore",
+      "company": "Bosch",
+      "role": "Android Mobile App Developer_EPT",
+      "location": "bangalore, India",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "Java"
+      ],
+      "keywords": [],
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000167360509",
+      "sourceType": "official",
+      "source": "smartrecruiters",
+      "postedOn": "2026-12-16",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "bosch-ebh1-embedded-testing-5-to-7y-naos-prj-new-bangalore",
+      "company": "Bosch",
+      "role": "EBH1_Embedded Testing_5 to 7Y_NaOS-Prj-New",
+      "location": "bangalore, India",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000167359550",
+      "sourceType": "official",
+      "source": "smartrecruiters",
+      "postedOn": "2026-12-16",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "kla-software-engineer-chennai",
+      "company": "KLA",
+      "role": "Software Engineer",
+      "location": "Chennai, India",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [
+        "C++",
+        "Docker",
+        "Linux",
+        "Machine Learning"
+      ],
+      "applyUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Chennai-India/Software-Engineer--C----Linux----Associate--Software-Development_2636502",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-11-26",
+      "careersUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "kla-engineer-product-applications-chennai",
+      "company": "KLA",
+      "role": "Engineer, Product Applications",
+      "location": "Chennai, India",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [
+        "Machine Learning"
+      ],
+      "applyUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Chennai-India/Engineer--Product-Applications_2640820",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-11-28",
+      "careersUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "kla-specialist-network-engineering-chennai",
+      "company": "KLA",
+      "role": "Specialist, Network Engineering",
+      "location": "Chennai, India",
+      "experience": "3+ yrs",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [
+        "Python",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Ansible",
+        "Machine Learning",
+        "Networking",
+        "Communication"
+      ],
+      "applyUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Chennai-India/Senior-Cloud-and-AI-operation-leader_2640299",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-08",
+      "careersUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "amazon-investigation-specialist-de-psme-abbo-verification-operations-variable-jo-5",
+      "company": "Amazon",
+      "role": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable (Job 10620852)",
+      "location": "Hyderabad, Telangana, IND",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10620852/investigation-specialist-de-psme-abbo-verification-operations-variable",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-04",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 4
+    },
+    {
+      "id": "amazon-investigation-specialist-de-psme-abbo-verification-operations-variable-jo-6",
+      "company": "Amazon",
+      "role": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable (Job 10620851)",
+      "location": "Hyderabad, Telangana, IND",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10620851/investigation-specialist-de-psme-abbo-verification-operations-variable",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-04",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 4
+    },
+    {
+      "id": "amazon-investigation-specialist-de-psme-abbo-verification-operations-variable-jo-7",
+      "company": "Amazon",
+      "role": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable (Job 10620856)",
+      "location": "Hyderabad, Telangana, IND",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10620856/investigation-specialist-de-psme-abbo-verification-operations-variable",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-04",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 4
+    },
+    {
+      "id": "amazon-investigation-specialist-fr-amazon-business-biz-operations-abbizops-job-1",
+      "company": "Amazon",
+      "role": "Investigation Specialist-FR, Amazon Business Biz Operations (AbbizOps)  (Job 10620850)",
+      "location": "Bengaluru, Karnataka, IND",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10620850/investigation-specialist-fr-amazon-business-biz-operations-abbizops",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-04",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 1
+    },
+    {
+      "id": "amazon-investigation-specialist-fr-amazon-business-biz-operations-abbizops-job-1-2",
+      "company": "Amazon",
+      "role": "Investigation Specialist-FR, Amazon Business Biz Operations (AbbizOps)  (Job 10620849)",
+      "location": "Bengaluru, Karnataka, IND",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10620849/investigation-specialist-fr-amazon-business-biz-operations-abbizops",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-04",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 1
+    },
+    {
+      "id": "amazon-investigation-specialist-de-psme-abbo-verification-operations-variable-jo-8",
+      "company": "Amazon",
+      "role": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable (Job 10620855)",
+      "location": "Hyderabad, Telangana, IND",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10620855/investigation-specialist-de-psme-abbo-verification-operations-variable",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-04",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 4
+    },
+    {
+      "id": "amazon-investigation-specialist-de-psme-abbo-verification-operations-variable-jo-9",
+      "company": "Amazon",
+      "role": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable (Job 10620874)",
+      "location": "Hyderabad, Telangana, IND",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10620874/investigation-specialist-de-psme-abbo-verification-operations-variable",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-04",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 4
+    },
+    {
+      "id": "visa-finance-analyst-accounts-receivable-billing-cash-application-pricing-3-5-ye",
+      "company": "Visa",
+      "role": "Finance Analyst (Accounts Receivable, Billing, Cash Application, Pricing) (3-5 years)",
+      "location": "IN - Bengaluru, India",
+      "experience": "3-5 years",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Finance-Analyst--Accounts-Receivable--Billing--Cash-Application--Pricing---3-5-years-_REF091527W",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-17",
+      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 1
+    },
+    {
+      "id": "groww-associate-enterprise-risk-management-bengaluru",
+      "company": "Groww",
+      "role": "Associate - Enterprise Risk Management",
+      "location": "Bengaluru, India",
+      "experience": "2-5 years",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [
+        "Communication",
+        "Stakeholder management"
+      ],
+      "applyUrl": "https://job-boards.eu.greenhouse.io/groww/jobs/5079986101",
+      "sourceType": "official",
+      "source": "greenhouse",
+      "postedOn": "2026-12-16",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "cred-cred-store-growth-and-traffic-bengaluru",
+      "company": "CRED",
+      "role": "CRED store- growth and traffic",
+      "location": "bengaluru",
+      "experience": "2 - 5 years",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [
+        "SQL",
+        "Excel"
+      ],
+      "applyUrl": "https://jobs.lever.co/cred/d35908c1-4a6f-409b-9312-75acb103d83d",
+      "sourceType": "official",
+      "source": "lever",
+      "postedOn": "2026-12-15",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "bosch-business-development-specialist-ect3-bangalore",
+      "company": "Bosch",
+      "role": "Business_Development_Specialist_ECT3",
+      "location": "bangalore, India",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000168221410",
+      "sourceType": "official",
+      "source": "smartrecruiters",
+      "postedOn": "2026-12-21",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "bosch-its-associate-it-support-bangalore",
+      "company": "Bosch",
+      "role": "ITS_Associate_IT Support",
+      "location": "bangalore, India",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000167363699",
+      "sourceType": "official",
+      "source": "smartrecruiters",
+      "postedOn": "2026-12-16",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "bosch-in-rbic-sr-engr-asst-manager-chkp-lop1-1-nanekarwadi",
+      "company": "Bosch",
+      "role": "IN_RBIC_Sr. Engr/ Asst. Manager_ChkP/LOP1.1",
+      "location": "Nanekarwadi, MH, India",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000167358439",
+      "sourceType": "official",
+      "source": "smartrecruiters",
+      "postedOn": "2026-12-16",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "kla-analyst-service-accounting-chennai",
+      "company": "KLA",
+      "role": "Analyst, Service Accounting",
+      "location": "Chennai, India",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Chennai-India/Analyst--Service-Accounting_2641446",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-16",
+      "careersUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "kla-engr-regional-dev-apps-2-chennai",
+      "company": "KLA",
+      "role": "Engr, Regional Dev Apps 2",
+      "location": "Chennai, India",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [
+        "Machine Learning"
+      ],
+      "applyUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Chennai-India/Engr--Regional-Dev-Apps-2_2643304",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-11-28",
+      "careersUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "kla-eng-artificial-intelligence-chennai",
+      "company": "KLA",
+      "role": "Eng, Artificial Intelligence",
+      "location": "Chennai, India",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [
+        "C++",
+        "Linux",
+        "Machine Learning",
+        "Deep Learning",
+        "Computer Vision",
+        "Communication"
+      ],
+      "applyUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Chennai-India/Eng--Artificial-Intelligence_2643240-1",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-04",
+      "careersUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "okta-global-people-operations-compliance-mobility-specialist-bengaluru",
+      "company": "Okta",
+      "role": "Global People Operations, Compliance & Mobility Specialist",
+      "location": "Bengaluru",
+      "experience": "3 to 5 years",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [
+        "HTML",
+        "Machine Learning",
+        "ServiceNow",
+        "Stakeholder management"
+      ],
+      "applyUrl": "https://www.okta.com/company/careers/job-listing/?gh_jid=8354832",
+      "sourceType": "official",
+      "source": "greenhouse",
+      "postedOn": "2026-12-16",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "accenture-accenture-recruitment-2026-custom-software-engineer-india",
+      "company": "Accenture",
+      "role": "Accenture Recruitment 2026 – Custom Software Engineer",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/accenture-recruitment-2026-custom-software-engineer-hyderabad/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-26",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "service",
+      "salary": {
+        "min": 3.5,
+        "max": 7,
+        "estimated": true,
+        "text": "₹3.5–7 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "wtw-wtw-recruitment-2026-graduate-actuarial-analyst-retirement-consulting-india",
+      "company": "WTW",
+      "role": "WTW Recruitment 2026 – Graduate Actuarial Analyst – Retirement Consulting",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/wtw-recruitment-2026-graduate-actuarial-analyst-retirement-consulting-gurugram/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-26",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 4,
+        "max": 10,
+        "estimated": true,
+        "text": "₹4–10 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "qualcomm-qualcomm-recruitment-2026-associate-agentic-application-developer-india",
+      "company": "Qualcomm",
+      "role": "Qualcomm Recruitment 2026 – Associate Agentic Application Developer",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "AI/ML"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/qualcomm-recruitment-2026-associate-agentic-application-developer-bangalore/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-26",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "apple-apple-recruitment-2026-technical-analyst-ets-india",
+      "company": "Apple",
+      "role": "Apple Recruitment 2026 – Technical Analyst – ETS",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/apple-recruitment-2026-technical-analyst-ets-bangalore/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-26",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
     {
       "id": "amazon-data-scientist-ii-ecommerce-services-data-engineering-and-analytics-job-1",
       "company": "Amazon",
@@ -25,45 +940,7 @@
       "postedOn": "2026-12-15",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "25 Dec",
-      "isNew": true,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "visa-global-safety-security-systems-analyst-physical-security-systems-solutions-",
-      "company": "Visa",
-      "role": "Global Safety & Security Systems Analyst – Physical Security Systems Solutions Engineering Physical Security Technology",
-      "location": "IN - Bengaluru, India",
-      "experience": "3+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "SQL",
-        "PostgreSQL",
-        "MongoDB",
-        "CI/CD",
-        "Linux",
-        "REST",
-        "Postman",
-        "Jira",
-        "Grafana",
-        "Networking"
-      ],
-      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Global-Safety---Security-Systems-Analyst---Physical-Security-Systems-Solutions-Engineering-Physical-Security-Technology_REF088925W",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-25",
-      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
-      "foundOn": "25 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -98,7 +975,7 @@
       "postedOn": "2026-12-24",
       "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
       "foundOn": "25 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -128,7 +1005,7 @@
       "postedOn": "2026-12-14",
       "careersUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External",
       "foundOn": "25 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -158,7 +1035,7 @@
       "postedOn": "2026-11-28",
       "careersUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External",
       "foundOn": "25 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -201,7 +1078,7 @@
       "postedOn": "2026-12-24",
       "careersUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External",
       "foundOn": "25 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -246,7 +1123,7 @@
       "postedOn": "2026-12-11",
       "careersUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External",
       "foundOn": "25 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -273,7 +1150,7 @@
       "postedOn": "2026-12-07",
       "careersUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External",
       "foundOn": "25 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -299,7 +1176,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-15",
       "foundOn": "25 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -325,7 +1202,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-15",
       "foundOn": "25 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -356,72 +1233,7 @@
       "postedOn": "2026-12-25",
       "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
       "foundOn": "25 Dec",
-      "isNew": true,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "visa-associate-accountant-t-e-auditor-1-in-bengaluru",
-      "company": "Visa",
-      "role": "Associate Accountant--T&E Auditor-1",
-      "location": "IN - Bengaluru, India",
-      "experience": "2+ yrs",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "Oracle",
-        "Excel",
-        "SAP",
-        "Communication",
-        "MS Office"
-      ],
-      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Associate-Accountant--T-E-Auditor-1_REF091939W",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-25",
-      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
-      "foundOn": "25 Dec",
-      "isNew": true,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "visa-wfp-associate-in-bengaluru",
-      "company": "Visa",
-      "role": "WFP Associate",
-      "location": "IN - Bengaluru, India",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "Power BI",
-        "Tableau",
-        "Excel",
-        "ServiceNow"
-      ],
-      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/WFP-Associate_REF091121W",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-02",
-      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
-      "foundOn": "25 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -441,44 +1253,18 @@
       "tracks": [
         "Non-tech"
       ],
-      "keywords": [],
+      "keywords": [
+        "Agile",
+        "Data Structures",
+        "Communication"
+      ],
       "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Analyst--Workday-Time-tracking-and-Payroll_REF091125W",
       "sourceType": "official",
       "source": "workday",
       "postedOn": "2026-12-15",
       "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
       "foundOn": "25 Dec",
-      "isNew": true,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "kaleris-hr-coordinator-chennai",
-      "company": "Kaleris",
-      "role": "HR Coordinator",
-      "location": "Chennai",
-      "experience": "0–2 years",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "Excel",
-        "Communication"
-      ],
-      "applyUrl": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers/job/Chennai/HR-Coordinator_R-100704",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-22",
-      "careersUrl": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers",
-      "foundOn": "25 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -510,7 +1296,7 @@
       "source": "rss:freshershunt",
       "postedOn": "2026-12-25",
       "foundOn": "25 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": null,
@@ -536,7 +1322,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-25",
       "foundOn": "25 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "service",
       "salary": {
         "min": 3.5,
@@ -566,7 +1352,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-25",
       "foundOn": "25 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "service",
       "salary": {
         "min": 3.5,
@@ -593,7 +1379,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-25",
       "foundOn": "25 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -619,7 +1405,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-25",
       "foundOn": "25 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -647,7 +1433,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-25",
       "foundOn": "25 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -673,7 +1459,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-25",
       "foundOn": "25 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 3,
@@ -682,76 +1468,6 @@
         "text": "₹3–6 LPA (est.)"
       },
       "similar": 0
-    },
-    {
-      "id": "visa-data-engineer-06-months-24-months-experience-in-java-python-go-kafka-flink-",
-      "company": "Visa",
-      "role": "Data Engineer (06 months - 24 months experience in Java / Python / Go, Kafka, Flink, Hadoop)",
-      "location": "IN - Bengaluru, India",
-      "experience": "3+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "Python",
-        "Java"
-      ],
-      "keywords": [
-        "Java",
-        "Python",
-        "Go",
-        "Kafka",
-        "Hadoop"
-      ],
-      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Data-Engineer--06-months---24-months-experience-in-Java---Python---Go--Kafka--Flink--Hadoop-_REF090671W",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-18",
-      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
-      "foundOn": "25 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 1
-    },
-    {
-      "id": "visa-data-engineer-1-2-years-of-experience-in-java-python-go-kafka-flink-hadoop-",
-      "company": "Visa",
-      "role": "Data Engineer (1 - 2 years of experience in Java / Python / Go, Kafka, Flink, Hadoop)",
-      "location": "IN - Bengaluru, India",
-      "experience": "1 - 2 years",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "Python",
-        "Java"
-      ],
-      "keywords": [
-        "Java",
-        "Python",
-        "Go",
-        "Kafka",
-        "Hadoop"
-      ],
-      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Data-Engineer--1---2-years-of-experience-in-Java---Python---Go--Kafka--Flink--Hadoop-_REF087958W",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-18",
-      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
-      "foundOn": "25 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 1
     },
     {
       "id": "target-engineer-target-india-bangalore",
@@ -4666,7 +5382,7 @@
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
       },
-      "similar": 2
+      "similar": 1
     },
     {
       "id": "zepcruit-zepcruit-internship-2026-devops-cloud-intern-pune-apply-now-pune",
@@ -5163,7 +5879,7 @@
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
       },
-      "similar": 2
+      "similar": 1
     },
     {
       "id": "amazon-data-scientist-ii-risk-and-compliance-solutions-rcs-job-10621957-bengalur",
@@ -5713,758 +6429,6 @@
         "text": "₹15–35 LPA (est.)"
       },
       "similar": 1
-    },
-    {
-      "id": "amazon-dceo-engineer-dceo-bom-infraops-job-10631743-mumbai",
-      "company": "Amazon",
-      "role": "DCEO Engineer, DCEO, BOM InfraOps (Job 10631743)",
-      "location": "Mumbai, Maharashtra, IND",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "DevOps"
-      ],
-      "keywords": [
-        "AWS"
-      ],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10631743/dceo-engineer-dceo-bom-infraops",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-17",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "18 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "amazon-data-center-engineering-operations-engineer-bom-dceo-job-10631771-mumbai",
-      "company": "Amazon",
-      "role": "Data Center Engineering Operations Engineer, BOM  DCEO (Job 10631771)",
-      "location": "Mumbai, Maharashtra, IND",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "DevOps"
-      ],
-      "keywords": [
-        "AWS"
-      ],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10631771/data-center-engineering-operations-engineer-bom-dceo",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-17",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "18 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "amazon-associate-ml-data-operations-go-ai-operations-job-10611291-hyderabad",
-      "company": "Amazon",
-      "role": "Associate, ML Data Operations, GO-AI Operations (Job 10611291)",
-      "location": "Hyderabad, Telangana, IND",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "AI/ML"
-      ],
-      "keywords": [
-        "Go",
-        "Computer Vision"
-      ],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10611291/associate-ml-data-operations-go-ai-operations",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-11-23",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "18 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 2
-    },
-    {
-      "id": "bosch-sap-hr-abap-functional-consultant-bangalore",
-      "company": "Bosch",
-      "role": "SAP HR ABAP Functional consultant",
-      "location": "bangalore, India",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "SAP"
-      ],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000167652379",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-12-17",
-      "foundOn": "18 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "rubrik-orders-installed-base-specialist-bangalore",
-      "company": "Rubrik",
-      "role": "Orders & Installed Base Specialist",
-      "location": "Bangalore",
-      "experience": "2+ yrs",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "Salesforce",
-        "Communication"
-      ],
-      "applyUrl": "https://www.rubrik.com/company/careers/departments/job.8492525?gh_jid=8492525",
-      "sourceType": "official",
-      "source": "greenhouse",
-      "postedOn": "2026-12-17",
-      "foundOn": "18 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "dtcc-dtcc-off-campus-drive-2027-edge-it-analyst-2027-batch-chennai-hyderabad-app",
-      "company": "DTCC",
-      "role": "DTCC Off Campus Drive 2027 | EDGE IT Analyst (2027 Batch) | Chennai, Hyderabad — Apply Now",
-      "location": "Chennai / Hyderabad",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "AI/ML"
-      ],
-      "keywords": [],
-      "applyUrl": "https://freshershunt.in/dtcc-off-campus-drive-2027/",
-      "sourceType": "aggregator",
-      "source": "rss:freshershunt",
-      "postedOn": "2026-12-17",
-      "foundOn": "18 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 4,
-        "max": 10,
-        "estimated": true,
-        "text": "₹4–10 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "india-india-job-market-today-ai-jobs-up-29-3-416-close-tonight-17-dec-2026-india",
-      "company": "India",
-      "role": "India Job Market Today: AI Jobs Up 29%, 3,416 Close Tonight — 17 Dec 2026",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "AI/ML"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/india-job-market-today-17-dec-2026/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-17",
-      "foundOn": "17 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 4,
-        "max": 10,
-        "estimated": true,
-        "text": "₹4–10 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "iqvia-iqvia-recruitment-2026-ai-ml-intern-india",
-      "company": "IQVIA",
-      "role": "IQVIA Recruitment 2026 – AI/ML Intern",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "AI/ML"
-      ],
-      "keywords": [
-        "Machine Learning"
-      ],
-      "applyUrl": "https://offcampusjobs4u.com/iqvia-recruitment-2026-aiml-intern/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-17",
-      "foundOn": "17 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": null,
-        "max": null,
-        "estimated": true,
-        "text": "Stipend (internship)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "motorola-solutions-motorola-solutions-recruitment-2026-genai-machine-learning-in",
-      "company": "Motorola Solutions",
-      "role": "Motorola Solutions Recruitment 2026 – GenAI & Machine Learning Intern",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "AI/ML"
-      ],
-      "keywords": [
-        "Machine Learning",
-        "GenAI"
-      ],
-      "applyUrl": "https://offcampusjobs4u.com/motorola-solutions-recruitment-2026-genai-machine-learning-intern/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-17",
-      "foundOn": "17 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": null,
-        "max": null,
-        "estimated": true,
-        "text": "Stipend (internship)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "nov-nov-recruitment-2026-software-engineer-kochi-kochi",
-      "company": "NOV",
-      "role": "NOV Recruitment 2026 – Software Engineer, Kochi",
-      "location": "Kochi",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/nov-recruitment-2026-software-engineer-kochi/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-17",
-      "foundOn": "17 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 4,
-        "max": 10,
-        "estimated": true,
-        "text": "₹4–10 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "red-hat-red-hat-off-campus-drive-2026-associate-data-scientist-apprentice-india",
-      "company": "Red Hat",
-      "role": "Red Hat Off Campus Drive 2026 – Associate Data Scientist Apprentice",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "AI/ML"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/redhat-off-campus-drive-2026-associate-data-scientist/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-17",
-      "foundOn": "17 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "deloitte-deloitte-recruitment-2026-analyst-business-analysis-india",
-      "company": "Deloitte",
-      "role": "Deloitte Recruitment 2026 – Analyst Business Analysis",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "Python"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/deloitte-recruitment-2026-analyst-business-analysis-gurugram/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-17",
-      "foundOn": "17 Dec",
-      "isNew": false,
-      "companyType": "service",
-      "salary": {
-        "min": 3.5,
-        "max": 7,
-        "estimated": true,
-        "text": "₹3.5–7 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "fiserv-fiserv-off-campus-drive-2026-technology-analyst-trainee-bengaluru-bengalu",
-      "company": "Fiserv",
-      "role": "Fiserv Off Campus Drive 2026: Technology Analyst Trainee | Bengaluru",
-      "location": "Bengaluru",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/fiserv-off-campus-drive-2026-technology-analyst-trainee-bengaluru/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-17",
-      "foundOn": "17 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 4,
-        "max": 10,
-        "estimated": true,
-        "text": "₹4–10 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "target-target-recruitment-2026-apprentice-technology-bangalore-cs-it-circuits-ba",
-      "company": "Target",
-      "role": "Target Recruitment 2026: Apprentice – Technology | Bangalore (CS/IT/Circuits)",
-      "location": "Bangalore",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/target-recruitment-2026-apprentice-technology-bangalore/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-16",
-      "foundOn": "17 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "volvo-volvo-off-campus-drive-2026-graduate-apprentice-trainee-india",
-      "company": "Volvo",
-      "role": "Volvo Off Campus Drive 2026 – Graduate Apprentice Trainee",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/volvo-off-campus-drive-2026-graduate-apprentice-trainee/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-17",
-      "foundOn": "17 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 3,
-        "max": 6,
-        "estimated": true,
-        "text": "₹3–6 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "amazon-data-engineer-i-iss-central-science-and-analytics-job-10620761-bengaluru",
-      "company": "Amazon",
-      "role": "Data Engineer I, ISS Central Science and Analytics (Job 10620761)",
-      "location": "Bengaluru, Karnataka, IND",
-      "experience": "1+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "Python"
-      ],
-      "keywords": [],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10620761/data-engineer-i-iss-central-science-and-analytics",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-04",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "17 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "amazon-investigation-specialist-it-psme-abbo-verification-operations-variable-jo",
-      "company": "Amazon",
-      "role": "Investigation Specialist-IT, PSME ABBO Verification Operations-Variable (Job 10620866)",
-      "location": "Bengaluru, Karnataka, IND",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10620866/investigation-specialist-it-psme-abbo-verification-operations-variable",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-04",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "17 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 3
-    },
-    {
-      "id": "amazon-investigation-specialist-it-psme-abbo-verification-operations-variable-jo-2",
-      "company": "Amazon",
-      "role": "Investigation Specialist-IT, PSME ABBO Verification Operations-Variable (Job 10620865)",
-      "location": "Bengaluru, Karnataka, IND",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10620865/investigation-specialist-it-psme-abbo-verification-operations-variable",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-04",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "16 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 3
-    },
-    {
-      "id": "amazon-investigation-specialist-it-psme-abbo-verification-operations-variable-jo-3",
-      "company": "Amazon",
-      "role": "Investigation Specialist-IT, PSME ABBO Verification Operations-Variable (Job 10620864)",
-      "location": "Hyderabad, Telangana, IND",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10620864/investigation-specialist-it-psme-abbo-verification-operations-variable",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-04",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "16 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 3
-    },
-    {
-      "id": "amazon-investigation-specialist-it-psme-abbo-verification-operations-variable-jo-4",
-      "company": "Amazon",
-      "role": "Investigation Specialist-IT, PSME ABBO Verification Operations-Variable (Job 10620863)",
-      "location": "Hyderabad, Telangana, IND",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10620863/investigation-specialist-it-psme-abbo-verification-operations-variable",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-04",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "16 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 3
-    },
-    {
-      "id": "rubrik-software-engineer-enterprise-apps-bangalore",
-      "company": "Rubrik",
-      "role": "Software Engineer - Enterprise Apps",
-      "location": "Bangalore",
-      "experience": "2+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "Java",
-        "Python",
-        "C++",
-        "Go",
-        "Scala",
-        "AWS",
-        "Azure",
-        "GCP",
-        "Docker",
-        "Kubernetes",
-        "Communication"
-      ],
-      "applyUrl": "https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589",
-      "sourceType": "official",
-      "source": "greenhouse",
-      "postedOn": "2026-12-04",
-      "foundOn": "16 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "amazon-investigation-specialist-es-psme-abbo-verification-operations-variable-jo",
-      "company": "Amazon",
-      "role": "Investigation Specialist-ES, PSME ABBO Verification Operations-Variable (Job 10620861)",
-      "location": "Hyderabad, Telangana, IND",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10620861/investigation-specialist-es-psme-abbo-verification-operations-variable",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-04",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "16 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 1
-    },
-    {
-      "id": "amazon-investigation-specialist-es-psme-abbo-verification-operations-variable-jo-2",
-      "company": "Amazon",
-      "role": "Investigation Specialist-ES, PSME ABBO Verification Operations-Variable (Job 10620860)",
-      "location": "Hyderabad, Telangana, IND",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10620860/investigation-specialist-es-psme-abbo-verification-operations-variable",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-04",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "16 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 1
-    },
-    {
-      "id": "amazon-investigation-specialist-de-psme-abbo-verification-operations-variable-jo",
-      "company": "Amazon",
-      "role": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable (Job 10620858)",
-      "location": "Hyderabad, Telangana, IND",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10620858/investigation-specialist-de-psme-abbo-verification-operations-variable",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-04",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "16 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 3
-    },
-    {
-      "id": "amazon-investigation-specialist-de-psme-abbo-verification-operations-variable-jo-2",
-      "company": "Amazon",
-      "role": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable (Job 10620857)",
-      "location": "Hyderabad, Telangana, IND",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10620857/investigation-specialist-de-psme-abbo-verification-operations-variable",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-04",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "16 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 3
-    },
-    {
-      "id": "amazon-investigation-specialist-de-psme-abbo-verification-operations-variable-jo-3",
-      "company": "Amazon",
-      "role": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable (Job 10620854)",
-      "location": "Bengaluru, Karnataka, IND",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10620854/investigation-specialist-de-psme-abbo-verification-operations-variable",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-04",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "16 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 3
-    },
-    {
-      "id": "amazon-investigation-specialist-de-psme-abbo-verification-operations-variable-jo-4",
-      "company": "Amazon",
-      "role": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable (Job 10620853)",
-      "location": "Hyderabad, Telangana, IND",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10620853/investigation-specialist-de-psme-abbo-verification-operations-variable",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-04",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "16 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 3
     }
   ]
 }
