@@ -1,7 +1,119 @@
 {
-  "refreshedAt": "2026-12-26T12:55:52+05:30",
-  "nextRefreshAt": "2026-12-26T18:57:00+05:30",
+  "refreshedAt": "2026-12-26T23:44:59+05:30",
+  "nextRefreshAt": "2026-12-27T06:57:00+05:30",
   "jobs": [
+    {
+      "id": "amazon-data-center-engineering-operations-engineer-bom-infraops-job-10631741-mum",
+      "company": "Amazon",
+      "role": "Data Center Engineering Operations engineer, BOM Infraops  (Job 10631741)",
+      "location": "Mumbai, Maharashtra, IND",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "DevOps"
+      ],
+      "keywords": [
+        "AWS"
+      ],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10631741/data-center-engineering-operations-engineer-bom-infraops",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-17",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 1
+    },
+    {
+      "id": "amazon-data-center-engineering-operations-dceo-engineer-bom-infraops-job-1063174",
+      "company": "Amazon",
+      "role": "Data Center Engineering Operations (DCEO) Engineer, BOM InfraOps (Job 10631740)",
+      "location": "Mumbai, Maharashtra, IND",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "DevOps"
+      ],
+      "keywords": [
+        "AWS"
+      ],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10631740/data-center-engineering-operations-dceo-engineer-bom-infraops",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-17",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 1
+    },
+    {
+      "id": "swiggy-client-servicing-executive-mumbai",
+      "company": "Swiggy",
+      "role": "Client Servicing Executive",
+      "location": "Mumbai, MH, India",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://jobs.smartrecruiters.com/SWIGGY/6000000001673735",
+      "sourceType": "official",
+      "source": "smartrecruiters",
+      "postedOn": "2026-12-26",
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "hcltech-hcltech-mega-off-campus-drive-2027-graduate-engineer-trainee-amp-multipl",
+      "company": "HCLTech",
+      "role": "HCLTech Mega Off Campus Drive 2027 | Graduate Engineer Trainee (AMP) | Multiple Locations — Apply Now",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://freshershunt.in/hcltech-mega-off-campus-drive-2027/",
+      "sourceType": "aggregator",
+      "source": "rss:freshershunt",
+      "postedOn": "2026-12-26",
+      "salary": {
+        "min": 10.0,
+        "max": 10.0,
+        "estimated": false,
+        "text": "₹10 LPA"
+      },
+      "foundOn": "26 Dec",
+      "isNew": true,
+      "companyType": "service",
+      "similar": 0
+    },
     {
       "id": "amazon-dceo-engineer-dceo-bom-infraops-job-10631743-mumbai",
       "company": "Amazon",
@@ -22,7 +134,7 @@
       "postedOn": "2026-12-17",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "26 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -52,7 +164,7 @@
       "postedOn": "2026-12-17",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "26 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -80,7 +192,7 @@
       "postedOn": "2026-12-04",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "26 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -107,7 +219,7 @@
       "postedOn": "2026-12-04",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "26 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -134,7 +246,7 @@
       "postedOn": "2026-12-04",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "26 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -161,7 +273,7 @@
       "postedOn": "2026-12-04",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "26 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -188,7 +300,7 @@
       "postedOn": "2026-12-04",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "26 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -218,7 +330,7 @@
       "postedOn": "2026-11-23",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "26 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -256,7 +368,7 @@
       "source": "greenhouse",
       "postedOn": "2026-12-04",
       "foundOn": "26 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -284,7 +396,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-17",
       "foundOn": "26 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -311,7 +423,7 @@
       "postedOn": "2026-12-04",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "26 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -338,7 +450,7 @@
       "postedOn": "2026-12-04",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "26 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -365,7 +477,7 @@
       "postedOn": "2026-12-04",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "26 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -392,7 +504,7 @@
       "postedOn": "2026-12-04",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "26 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -419,7 +531,7 @@
       "postedOn": "2026-12-04",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "26 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -446,7 +558,7 @@
       "postedOn": "2026-12-04",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "26 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -473,10 +585,10 @@
       "applyUrl": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers/job/Chennai/HR-Coordinator_R-100704",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-12-22",
+      "postedOn": "2026-12-21",
       "careersUrl": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers",
       "foundOn": "26 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -505,7 +617,7 @@
       "source": "greenhouse",
       "postedOn": "2026-12-17",
       "foundOn": "26 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -531,7 +643,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-26",
       "foundOn": "26 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 3,
@@ -1950,33 +2062,6 @@
       "similar": 0
     },
     {
-      "id": "analog-devices-analyst-applications-programming-india",
-      "company": "Analog Devices",
-      "role": "Analyst, Applications Programming",
-      "location": "India, Gandhinagar",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/India-Gandhinagar/Senior-Analyst--Applications-Programming_R267271",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-25",
-      "careersUrl": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External",
-      "foundOn": "25 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "target-apprenticeship-target-apprenticeship-2027-apprentice-technology-retail-op",
       "company": "Target Apprenticeship",
       "role": "Target Apprenticeship 2027 | Apprentice – Technology & Retail Ops | Bangalore — Apply Now",
@@ -2117,7 +2202,7 @@
       "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-12-25",
+      "postedOn": "2026-12-24",
       "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
       "foundOn": "24 Dec",
       "isNew": false,
@@ -2975,7 +3060,7 @@
       "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Technical-Support-Engineer_JR358037",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-12-24",
+      "postedOn": "2026-12-23",
       "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
       "foundOn": "23 Dec",
       "isNew": false,
@@ -3010,7 +3095,7 @@
       "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-12-24",
+      "postedOn": "2026-12-23",
       "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
       "foundOn": "23 Dec",
       "isNew": false,
@@ -5087,7 +5172,7 @@
       "applyUrl": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers/job/Chennai/Technical-Writer_R-100645",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-11-29",
+      "postedOn": "2026-11-28",
       "careersUrl": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers",
       "foundOn": "21 Dec",
       "isNew": false,
@@ -6338,96 +6423,6 @@
         "text": "₹15–35 LPA (est.)"
       },
       "similar": 15
-    },
-    {
-      "id": "cred-influencer-marketing-bengaluru",
-      "company": "CRED",
-      "role": "influencer marketing",
-      "location": "bengaluru",
-      "experience": "1–3 years",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.lever.co/cred/7fb37860-3138-4ea7-9a16-06ab8aabd498",
-      "sourceType": "official",
-      "source": "lever",
-      "postedOn": "2026-12-18",
-      "foundOn": "18 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "abc-fitness-junior-ai-engineer-abc-fitness-junior-ai-engineer-2027-ai-agent-tool",
-      "company": "ABC Fitness Junior AI Engineer",
-      "role": "ABC Fitness Junior AI Engineer 2027 | AI Agent Tooling (MCP), 0–2 Yrs | Hyderabad — Apply Now",
-      "location": "Hyderabad",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "AI/ML",
-        "Python",
-        "Java"
-      ],
-      "keywords": [
-        "Java",
-        "Python",
-        "Go",
-        "LLM"
-      ],
-      "applyUrl": "https://freshershunt.in/abc-fitness-junior-ai-engineer-2027/",
-      "sourceType": "aggregator",
-      "source": "rss:freshershunt",
-      "postedOn": "2026-12-18",
-      "foundOn": "18 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 4,
-        "max": 10,
-        "estimated": true,
-        "text": "₹4–10 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "lowe-s-lowe-s-recruitment-2026-associate-software-engineer-bengaluru-bengaluru",
-      "company": "Lowe’s",
-      "role": "Lowe’s Recruitment 2026 – Associate Software Engineer, Bengaluru",
-      "location": "Bengaluru",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "DevOps"
-      ],
-      "keywords": [
-        "Microservices",
-        "REST"
-      ],
-      "applyUrl": "https://offcampusjobs4u.com/lowes-recruitment-2026-associate-software-engineer/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-18",
-      "foundOn": "18 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 4,
-        "max": 10,
-        "estimated": true,
-        "text": "₹4–10 LPA (est.)"
-      },
-      "similar": 0
     }
   ]
 }
