@@ -1,7 +1,86 @@
 {
-  "refreshedAt": "2026-12-26T23:44:59+05:30",
-  "nextRefreshAt": "2026-12-27T06:57:00+05:30",
+  "refreshedAt": "2026-12-27T12:54:54+05:30",
+  "nextRefreshAt": "2026-12-27T18:57:00+05:30",
   "jobs": [
+    {
+      "id": "cred-influencer-marketing-bengaluru",
+      "company": "CRED",
+      "role": "influencer marketing",
+      "location": "bengaluru",
+      "experience": "1–3 years",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://jobs.lever.co/cred/7fb37860-3138-4ea7-9a16-06ab8aabd498",
+      "sourceType": "official",
+      "source": "lever",
+      "postedOn": "2026-12-18",
+      "foundOn": "27 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "adobe-spot-analyst-bangalore",
+      "company": "Adobe",
+      "role": "SPOT Analyst",
+      "location": "Bangalore",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/SPOT-Analyst_R173963",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-16",
+      "careersUrl": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced",
+      "foundOn": "27 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "india-india-job-market-today-chip-offers-up-20-at-iit-bhu-27-dec-2026-india",
+      "company": "India",
+      "role": "India Job Market Today: Chip Offers Up 20% at IIT (BHU) — 27 Dec 2026",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/india-job-market-today-27-dec-2026/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-27",
+      "foundOn": "27 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 3,
+        "max": 6,
+        "estimated": true,
+        "text": "₹3–6 LPA (est.)"
+      },
+      "similar": 0
+    },
     {
       "id": "amazon-data-center-engineering-operations-engineer-bom-infraops-job-10631741-mum",
       "company": "Amazon",
@@ -22,7 +101,7 @@
       "postedOn": "2026-12-17",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "26 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -52,7 +131,7 @@
       "postedOn": "2026-12-17",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "26 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -78,7 +157,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-26",
       "foundOn": "26 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -110,7 +189,7 @@
         "text": "₹10 LPA"
       },
       "foundOn": "26 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "service",
       "similar": 0
     },
@@ -585,7 +664,7 @@
       "applyUrl": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers/job/Chennai/HR-Coordinator_R-100704",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-12-21",
+      "postedOn": "2026-12-22",
       "careersUrl": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers",
       "foundOn": "26 Dec",
       "isNew": false,
@@ -1494,154 +1573,6 @@
       "similar": 0
     },
     {
-      "id": "intel-intel-foundry-logic-technology-development-yield-engineer-india",
-      "company": "Intel",
-      "role": "Intel Foundry Logic Technology Development Yield Engineer",
-      "location": "India, Bangalore",
-      "experience": "2+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "Machine Learning",
-        "Communication"
-      ],
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/Intel-Foundry-Logic-Technology-Development-Yield-Engineer_JR0289040",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-14",
-      "careersUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External",
-      "foundOn": "25 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "intel-embedded-firmware-engineer-india",
-      "company": "Intel",
-      "role": "Embedded Firmware Engineer",
-      "location": "India, Bangalore",
-      "experience": "2+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "DevOps"
-      ],
-      "keywords": [
-        "C++"
-      ],
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/Embedded-Firmware-Engineer_JR0289547",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-11-28",
-      "careersUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External",
-      "foundOn": "25 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "intel-infrastructure-devops-platform-engineer-india",
-      "company": "Intel",
-      "role": "Infrastructure Devops Platform Engineer",
-      "location": "India, Bangalore",
-      "experience": "3+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "DevOps"
-      ],
-      "keywords": [
-        "Python",
-        "AWS",
-        "Azure",
-        "Docker",
-        "Kubernetes",
-        "Terraform",
-        "Ansible",
-        "Jenkins",
-        "CI/CD",
-        "Linux",
-        "Git",
-        "REST",
-        "Prometheus",
-        "Grafana"
-      ],
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/Infrastructure-Devops-Platform-Engineer_JR0290379",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-24",
-      "careersUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External",
-      "foundOn": "25 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "intel-data-platform-capability-engineer-india",
-      "company": "Intel",
-      "role": "Data Platform Capability Engineer",
-      "location": "India, Bangalore",
-      "experience": "3+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "DevOps",
-        "Python"
-      ],
-      "keywords": [
-        "Python",
-        "Go",
-        "Golang",
-        "SQL",
-        "Spark",
-        "Snowflake",
-        "Databricks",
-        "Azure",
-        "GCP",
-        "Terraform",
-        "GitHub Actions",
-        "Git",
-        "REST",
-        "Networking",
-        "Communication"
-      ],
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/Data-Platform-Capability-Engineer_JR0289992",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-11",
-      "careersUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External",
-      "foundOn": "25 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "intel-supply-chain-technical-analyst-india",
       "company": "Intel",
       "role": "Supply Chain Technical Analyst",
@@ -2202,7 +2133,7 @@
       "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-12-24",
+      "postedOn": "2026-12-25",
       "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
       "foundOn": "24 Dec",
       "isNew": false,
@@ -3060,7 +2991,7 @@
       "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Technical-Support-Engineer_JR358037",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-12-23",
+      "postedOn": "2026-12-24",
       "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
       "foundOn": "23 Dec",
       "isNew": false,
@@ -3095,7 +3026,7 @@
       "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-12-23",
+      "postedOn": "2026-12-24",
       "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
       "foundOn": "23 Dec",
       "isNew": false,
@@ -4590,34 +4521,6 @@
       "similar": 0
     },
     {
-      "id": "micron-technology-automation-intern-engineer-sanand-303a-at-ssd-mod",
-      "company": "Micron Technology",
-      "role": "Automation Intern/Engineer",
-      "location": "Sanand - 303A - AT/SSD/MOD, India",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "Python"
-      ],
-      "keywords": [],
-      "applyUrl": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-22",
-      "careersUrl": "https://micron.wd1.myworkdayjobs.com/en-US/External",
-      "foundOn": "22 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": null,
-        "max": null,
-        "estimated": true,
-        "text": "Stipend (internship)"
-      },
-      "similar": 0
-    },
-    {
       "id": "kla-associate-specialist-software-technology-program-chennai",
       "company": "KLA",
       "role": "Associate Specialist, Software Technology Program",
@@ -5172,7 +5075,7 @@
       "applyUrl": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers/job/Chennai/Technical-Writer_R-100645",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-11-28",
+      "postedOn": "2026-11-29",
       "careersUrl": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers",
       "foundOn": "21 Dec",
       "isNew": false,
