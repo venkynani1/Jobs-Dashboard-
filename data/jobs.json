@@ -1,6 +1,6 @@
 {
-  "refreshedAt": "2026-12-27T12:54:54+05:30",
-  "nextRefreshAt": "2026-12-27T18:57:00+05:30",
+  "refreshedAt": "2026-12-28T00:02:39+05:30",
+  "nextRefreshAt": "2026-12-28T06:57:00+05:30",
   "jobs": [
     {
       "id": "cred-influencer-marketing-bengaluru",
@@ -18,34 +18,7 @@
       "source": "lever",
       "postedOn": "2026-12-18",
       "foundOn": "27 Dec",
-      "isNew": true,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "adobe-spot-analyst-bangalore",
-      "company": "Adobe",
-      "role": "SPOT Analyst",
-      "location": "Bangalore",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/SPOT-Analyst_R173963",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-16",
-      "careersUrl": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced",
-      "foundOn": "27 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -71,7 +44,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-27",
       "foundOn": "27 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 3,
