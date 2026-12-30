@@ -1,7 +1,407 @@
 {
-  "refreshedAt": "2026-12-30T13:32:47+05:30",
-  "nextRefreshAt": "2026-12-30T18:57:00+05:30",
+  "refreshedAt": "2026-12-31T01:51:15+05:30",
+  "nextRefreshAt": "2026-12-31T06:57:00+05:30",
   "jobs": [
+    {
+      "id": "amazon-data-engineer-i-data-engineer-i-job-10625261-bengaluru",
+      "company": "Amazon",
+      "role": "Data Engineer I, Data Engineer I (Job 10625261)",
+      "location": "Bengaluru, Karnataka, IND",
+      "experience": "3+ yrs",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "AI/ML",
+        "DevOps",
+        "Python"
+      ],
+      "keywords": [
+        "Python",
+        "Scala",
+        "SQL",
+        "PL/SQL",
+        "ETL",
+        "AWS"
+      ],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10625261/data-engineer-i-data-engineer-i",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-10",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "31 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "dbs-tech-india-associate-specialist-data-scientist-transformation-and-data-regio",
+      "company": "DBS Tech India",
+      "role": "Associate, Specialist, Data Scientist, Transformation and Data",
+      "location": "Regional Office Mumbai",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "AI/ML"
+      ],
+      "keywords": [],
+      "applyUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Regional-Office-Mumbai/Associate--Specialist--Data-Scientist--Transformation-and-Data_WD92117",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-30",
+      "careersUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers",
+      "foundOn": "31 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "bosch-calibration-engineer-adas-application-bangalore",
+      "company": "Bosch",
+      "role": "Calibration Engineer - ADAS Application",
+      "location": "bangalore, India",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000168044794",
+      "sourceType": "official",
+      "source": "smartrecruiters",
+      "postedOn": "2026-12-20",
+      "foundOn": "31 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "kla-specialist-software-technology-chennai",
+      "company": "KLA",
+      "role": "Specialist, Software Technology",
+      "location": "Chennai, India",
+      "experience": "3+ yrs",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [
+        "Python",
+        "C++",
+        "C#",
+        ".NET",
+        "Linux",
+        "Machine Learning",
+        "Algorithms",
+        "Communication"
+      ],
+      "applyUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Chennai-India/Software-Engineer_2636644-2",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-08",
+      "careersUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search",
+      "foundOn": "31 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "dbs-tech-india-associate-specialist-kyc-due-diligence-securities-services-transa",
+      "company": "DBS Tech India",
+      "role": "Associate, Specialist, KYC Due Diligence- Securities Services, Transaction Banking (Product & DDP)",
+      "location": "Mumbai",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Mumbai/Analyst--Specialist--KYC-Due-Diligence--Securities-Services--Transaction-Banking--Product---DDP-_WD91236",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-30",
+      "careersUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers",
+      "foundOn": "31 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "dbs-tech-india-associate-regulatory-risk-control-governance-small-medium-enterpr",
+      "company": "DBS Tech India",
+      "role": "Associate, Regulatory Risk Control & Governance, Small Medium enterprises",
+      "location": "Mumbai",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [
+        "Excel",
+        "Communication"
+      ],
+      "applyUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Mumbai/Associate--Regulatory-Risk-Control---Governance--Small-Medium-enterprises_WD91187",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-30",
+      "careersUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers",
+      "foundOn": "31 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "dbs-tech-india-associate-specialist-credit-analysis-digital-economy-group-corpor",
+      "company": "DBS Tech India",
+      "role": "Associate, Specialist, Credit Analysis - Digital Economy Group, Corporate Banking",
+      "location": "Bangalore",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Bangalore/Associate--Specialist--Credit-Analysis---Digital-Economy-Group--Corporate-Banking_WD92073",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-25",
+      "careersUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers",
+      "foundOn": "31 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "amazon-go-ai-associate-amazon-go-ai-associate-2027-6-month-contract-any-graduate",
+      "company": "Amazon GO-AI Associate",
+      "role": "Amazon GO-AI Associate 2027 | 6-Month Contract, Any Graduate | India — Apply Now",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "AI/ML"
+      ],
+      "keywords": [
+        "Go"
+      ],
+      "applyUrl": "https://freshershunt.in/amazon-go-ai-associate-2027/",
+      "sourceType": "aggregator",
+      "source": "rss:freshershunt",
+      "postedOn": "2026-12-30",
+      "foundOn": "31 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "ntt-data-ntt-data-recruitment-2026-technical-service-desk-coimbatore-coimbatore",
+      "company": "NTT DATA",
+      "role": "NTT DATA Recruitment 2026 | Technical Service Desk | Coimbatore",
+      "location": "Coimbatore",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/ntt-data-recruitment-2026-technical-service-desk-coimbatore/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-31",
+      "foundOn": "31 Dec",
+      "isNew": true,
+      "companyType": "service",
+      "salary": {
+        "min": 3.5,
+        "max": 7,
+        "estimated": true,
+        "text": "₹3.5–7 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "intel-intel-recruitment-2026-ai-model-optimisation-engineer-bangalore-bangalore",
+      "company": "Intel",
+      "role": "Intel Recruitment 2026 | AI Model Optimisation Engineer | Bangalore",
+      "location": "Bangalore",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "AI/ML"
+      ],
+      "keywords": [
+        "Machine Learning",
+        "Algorithms"
+      ],
+      "applyUrl": "https://offcampusjobs4u.com/intel-recruitment-2026-ai-model-optimisation-engineer-bangalore/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-31",
+      "foundOn": "31 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "swiss-re-swiss-re-recruitment-2026-apprentice-bangalore-bangalore",
+      "company": "Swiss Re",
+      "role": "Swiss Re Recruitment 2026 | Apprentice | Bangalore",
+      "location": "Bangalore",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/swiss-re-recruitment-2026-apprentice-bangalore/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-31",
+      "foundOn": "31 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 4,
+        "max": 10,
+        "estimated": true,
+        "text": "₹4–10 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "barclays-barclays-recruitment-2026-quality-assurance-analyst-chennai-chennai",
+      "company": "Barclays",
+      "role": "Barclays Recruitment 2026 | Quality Assurance Analyst | Chennai",
+      "location": "Chennai",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/barclays-recruitment-2026-quality-assurance-analyst-chennai/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-31",
+      "foundOn": "31 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 4,
+        "max": 10,
+        "estimated": true,
+        "text": "₹4–10 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "eaton-eaton-recruitment-2027-engineer-data-management-india",
+      "company": "Eaton",
+      "role": "Eaton Recruitment 2027 – Engineer Data Management",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/eaton-recruitment-2027-engineer-data-management/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-31",
+      "foundOn": "31 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "kyndryl-kyndryl-recruitment-2027-technical-support-specialist-india",
+      "company": "Kyndryl",
+      "role": "Kyndryl Recruitment 2027 – Technical Support Specialist",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [
+        "Networking"
+      ],
+      "applyUrl": "https://offcampusjobs4u.com/kyndryl-recruitment-2027-technical-support-specialist/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-31",
+      "foundOn": "31 Dec",
+      "isNew": true,
+      "companyType": "service",
+      "salary": {
+        "min": 3.5,
+        "max": 7,
+        "estimated": true,
+        "text": "₹3.5–7 LPA (est.)"
+      },
+      "similar": 0
+    },
     {
       "id": "intel-ai-model-optimization-engineer-india",
       "company": "Intel",
@@ -34,7 +434,7 @@
       "postedOn": "2026-12-29",
       "careersUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External",
       "foundOn": "30 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -65,7 +465,7 @@
       "postedOn": "2026-12-03",
       "careersUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External",
       "foundOn": "30 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -94,7 +494,7 @@
       "postedOn": "2026-12-30",
       "careersUrl": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs",
       "foundOn": "30 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": null,
@@ -128,7 +528,7 @@
       "postedOn": "2026-12-30",
       "careersUrl": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs",
       "foundOn": "30 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": null,
@@ -163,7 +563,7 @@
       "postedOn": "2026-12-15",
       "careersUrl": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs",
       "foundOn": "30 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -189,7 +589,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-30",
       "foundOn": "30 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -215,7 +615,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-30",
       "foundOn": "30 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -246,7 +646,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-30",
       "foundOn": "30 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -272,7 +672,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-30",
       "foundOn": "30 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -298,7 +698,7 @@
       "source": "rss:freshershunt",
       "postedOn": "2026-12-30",
       "foundOn": "30 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 3,
@@ -324,7 +724,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-30",
       "foundOn": "30 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 3,
@@ -1382,7 +1782,7 @@
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
       },
-      "similar": 15
+      "similar": 14
     },
     {
       "id": "amazon-data-engineer-i-job-10616803-hyderabad",
@@ -2561,7 +2961,7 @@
       "applyUrl": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers/job/Chennai/HR-Coordinator_R-100704",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-12-21",
+      "postedOn": "2026-12-22",
       "careersUrl": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers",
       "foundOn": "26 Dec",
       "isNew": false,
@@ -3696,7 +4096,7 @@
       "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-12-24",
+      "postedOn": "2026-12-25",
       "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
       "foundOn": "24 Dec",
       "isNew": false,
@@ -5308,7 +5708,7 @@
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
       },
-      "similar": 15
+      "similar": 14
     },
     {
       "id": "amazon-data-center-technician-dco-data-center-operations-job-10625641-mumbai",
@@ -5338,7 +5738,7 @@
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
       },
-      "similar": 15
+      "similar": 14
     },
     {
       "id": "amazon-data-center-technician-dco-data-center-operations-job-10625640-mumbai",
@@ -5368,7 +5768,7 @@
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
       },
-      "similar": 15
+      "similar": 14
     },
     {
       "id": "amazon-data-center-technician-dco-data-center-operations-job-10625639-mumbai",
@@ -5398,7 +5798,7 @@
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
       },
-      "similar": 15
+      "similar": 14
     },
     {
       "id": "amazon-data-center-technician-dco-data-center-operations-job-10625637-mumbai",
@@ -5428,7 +5828,7 @@
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
       },
-      "similar": 15
+      "similar": 14
     },
     {
       "id": "amazon-data-center-technician-dco-data-center-operations-job-10625644-mumbai",
@@ -5458,7 +5858,7 @@
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
       },
-      "similar": 15
+      "similar": 14
     },
     {
       "id": "amazon-data-center-technician-dco-data-center-operations-job-10625636-mumbai",
@@ -5488,7 +5888,7 @@
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
       },
-      "similar": 15
+      "similar": 14
     },
     {
       "id": "amazon-data-center-technician-dco-data-center-operations-job-10625646-mumbai",
@@ -5518,7 +5918,7 @@
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
       },
-      "similar": 15
+      "similar": 14
     },
     {
       "id": "amazon-data-center-technician-dco-data-center-operations-job-10626520-mumbai",
@@ -5548,7 +5948,7 @@
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
       },
-      "similar": 15
+      "similar": 14
     },
     {
       "id": "amazon-data-center-technician-dco-data-center-operations-job-10626518-mumbai",
@@ -5578,7 +5978,7 @@
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
       },
-      "similar": 15
+      "similar": 14
     },
     {
       "id": "amazon-data-center-technician-dco-data-center-operations-job-10626517-mumbai",
@@ -5608,7 +6008,7 @@
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
       },
-      "similar": 15
+      "similar": 14
     },
     {
       "id": "amazon-data-center-technician-dco-data-center-operations-job-10625647-mumbai",
@@ -5638,7 +6038,7 @@
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
       },
-      "similar": 15
+      "similar": 14
     },
     {
       "id": "amazon-data-center-technician-dco-data-center-operations-job-10625643-mumbai",
@@ -5668,7 +6068,7 @@
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
       },
-      "similar": 15
+      "similar": 14
     },
     {
       "id": "amazon-data-center-technician-dco-data-center-operations-job-10625645-mumbai",
@@ -5698,7 +6098,7 @@
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
       },
-      "similar": 15
+      "similar": 14
     },
     {
       "id": "mongodb-recruiter-contract-bengaluru-gurugram",
@@ -5803,7 +6203,7 @@
       "applyUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Chennai-India/Tech-Program-Project-Mgr_2638281-1",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-12-04",
+      "postedOn": "2026-12-05",
       "careersUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search",
       "foundOn": "22 Dec",
       "isNew": false,
@@ -5902,420 +6302,6 @@
         "max": null,
         "estimated": true,
         "text": "Stipend (internship)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "cornerstone-cornerstone-recruitment-2026-associate-ai-engineer-india",
-      "company": "Cornerstone",
-      "role": "Cornerstone Recruitment 2026 – Associate AI Engineer",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "AI/ML"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/cornerstone-recruitment-2026-associate-ai-engineer-hyderabad/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-22",
-      "foundOn": "22 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 4,
-        "max": 10,
-        "estimated": true,
-        "text": "₹4–10 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "yash-yash-recruitment-2026-trainee-ai-bangalore-bangalore",
-      "company": "YASH",
-      "role": "YASH Recruitment 2026 – Trainee AI, Bangalore",
-      "location": "Bangalore",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "AI/ML"
-      ],
-      "keywords": [
-        "Machine Learning"
-      ],
-      "applyUrl": "https://offcampusjobs4u.com/yash-recruitment-2026-trainee-ai-bangalore/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-22",
-      "foundOn": "22 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 4,
-        "max": 10,
-        "estimated": true,
-        "text": "₹4–10 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "nokia-nokia-recruitment-2026-applied-r-d-engineer-sw-bangalore-bangalore",
-      "company": "Nokia",
-      "role": "Nokia Recruitment 2026 – Applied R&D Engineer SW, Bangalore",
-      "location": "Bangalore",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/nokia-recruitment-2026-applied-rd-engineer-sw/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-22",
-      "foundOn": "22 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 4,
-        "max": 10,
-        "estimated": true,
-        "text": "₹4–10 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "genpact-genpact-recruitment-2027-analyst-domain-analytics-india",
-      "company": "Genpact",
-      "role": "Genpact Recruitment 2027 – Analyst, Domain Analytics",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/genpact-recruitment-2027-analyst-domain-analytics/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-22",
-      "foundOn": "22 Dec",
-      "isNew": false,
-      "companyType": "service",
-      "salary": {
-        "min": 3.5,
-        "max": 7,
-        "estimated": true,
-        "text": "₹3.5–7 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "abb-abb-recruitment-2026-associate-technical-support-specialist-bangalore-bangal",
-      "company": "ABB",
-      "role": "ABB Recruitment 2026 – Associate Technical Support Specialist, Bangalore",
-      "location": "Bangalore",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/abb-recruitment-2026-associate-technical-support-specialist/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-22",
-      "foundOn": "22 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 4,
-        "max": 10,
-        "estimated": true,
-        "text": "₹4–10 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "cognizant-cognizant-recruitment-2026-intelligence-analyst-chennai-chennai",
-      "company": "Cognizant",
-      "role": "Cognizant Recruitment 2026 – Intelligence Analyst, Chennai",
-      "location": "Chennai",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/cognizant-recruitment-2026-intelligence-analyst/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-22",
-      "foundOn": "22 Dec",
-      "isNew": false,
-      "companyType": "service",
-      "salary": {
-        "min": 3.5,
-        "max": 7,
-        "estimated": true,
-        "text": "₹3.5–7 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "iqvia-iqvia-internship-2026-software-engineer-intern-bangalore-bangalore",
-      "company": "IQVIA",
-      "role": "IQVIA Internship 2026 – Software Engineer Intern | Bangalore",
-      "location": "Bangalore",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "DevOps",
-        "Python"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/iqvia-internship-2026-software-engineer/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-22",
-      "foundOn": "22 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": null,
-        "max": null,
-        "estimated": true,
-        "text": "Stipend (internship)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "vedantu-vedantu-off-campus-drive-2026-business-development-associate-india",
-      "company": "Vedantu",
-      "role": "Vedantu Off Campus Drive 2026 – Business Development Associate",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/vedantu-business-development-associate-chennai/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-21",
-      "foundOn": "22 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 3,
-        "max": 6,
-        "estimated": true,
-        "text": "₹3–6 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "amazon-sdet-embedded-ssg-job-10634042-bengaluru",
-      "company": "Amazon",
-      "role": "SDET - Embedded, SSG (Job 10634042)",
-      "location": "Bengaluru, Karnataka, IND",
-      "experience": "1+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "DevOps",
-        "Python"
-      ],
-      "keywords": [
-        "Linux"
-      ],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10634042/sdet-embedded-ssg",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-21",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "21 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "amazon-system-development-engineer-amazon-global-logistics-job-10634023-hyderaba",
-      "company": "Amazon",
-      "role": "System Development Engineer, Amazon Global Logistics (Job 10634023)",
-      "location": "Hyderabad, Telangana, IND",
-      "experience": "1+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "Python",
-        "Java"
-      ],
-      "keywords": [
-        "Java",
-        "Python",
-        "C++",
-        "C#",
-        "Golang",
-        "Rust",
-        "CI/CD",
-        "Linux"
-      ],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10634023/system-development-engineer-amazon-global-logistics",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-21",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "21 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 2
-    },
-    {
-      "id": "amazon-system-development-engineer-amazon-global-logistics-job-10634024-hyderaba",
-      "company": "Amazon",
-      "role": "System Development Engineer, Amazon Global Logistics (Job 10634024)",
-      "location": "Hyderabad, Telangana, IND",
-      "experience": "1+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "Python",
-        "Java"
-      ],
-      "keywords": [
-        "Java",
-        "Python",
-        "C++",
-        "C#",
-        "Golang",
-        "Rust",
-        "CI/CD",
-        "Linux"
-      ],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10634024/system-development-engineer-amazon-global-logistics",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-21",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "21 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 2
-    },
-    {
-      "id": "amazon-system-development-engineer-amazon-global-logistics-job-10634025-hyderaba",
-      "company": "Amazon",
-      "role": "System Development Engineer, Amazon Global Logistics (Job 10634025)",
-      "location": "Hyderabad, Telangana, IND",
-      "experience": "1+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "Python",
-        "Java"
-      ],
-      "keywords": [
-        "Java",
-        "Python",
-        "C++",
-        "C#",
-        "Golang",
-        "Rust",
-        "CI/CD",
-        "Linux"
-      ],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10634025/system-development-engineer-amazon-global-logistics",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-21",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "21 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 2
-    },
-    {
-      "id": "amazon-data-center-technician-dco-data-center-operations-job-10625638-mumbai",
-      "company": "Amazon",
-      "role": "Data Center Technician (DCO), Data Center Operations (Job 10625638)",
-      "location": "Mumbai, Maharashtra, IND",
-      "experience": "1+ yrs",
-      "category": "technical",
-      "tracks": [
-        "DevOps"
-      ],
-      "keywords": [
-        "AWS",
-        "Networking"
-      ],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10625638/data-center-technician-dco-data-center-operations",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-21",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "21 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 15
-    },
-    {
-      "id": "qualcomm-qualcomm-recruitment-2026-dsp-systems-engineer-hyderabad-hyderabad",
-      "company": "Qualcomm",
-      "role": "Qualcomm Recruitment 2026 – DSP Systems Engineer, Hyderabad",
-      "location": "Hyderabad",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/qualcomm-recruitment-2026-dsp-systems-engineer/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-21",
-      "foundOn": "21 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
       },
       "similar": 0
     }
