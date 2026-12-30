@@ -1,7 +1,339 @@
 {
-  "refreshedAt": "2026-12-30T02:24:07+05:30",
-  "nextRefreshAt": "2026-12-30T06:57:00+05:30",
+  "refreshedAt": "2026-12-30T13:32:47+05:30",
+  "nextRefreshAt": "2026-12-30T18:57:00+05:30",
   "jobs": [
+    {
+      "id": "intel-ai-model-optimization-engineer-india",
+      "company": "Intel",
+      "role": "AI Model Optimization Engineer",
+      "location": "India, Bangalore",
+      "experience": "1-3 years",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "AI/ML",
+        "DevOps"
+      ],
+      "keywords": [
+        "Python",
+        "C++",
+        "Linux",
+        "Git",
+        "Machine Learning",
+        "Deep Learning",
+        "TensorFlow",
+        "PyTorch",
+        "LLM",
+        "GenAI",
+        "Algorithms",
+        "Communication"
+      ],
+      "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/AI-Model-Optimization-Engineer_JR0290481-1",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-29",
+      "careersUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External",
+      "foundOn": "30 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "intel-circuit-design-engineer-india",
+      "company": "Intel",
+      "role": "Circuit Design Engineer",
+      "location": "India, Bangalore",
+      "experience": "3+ yrs",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [
+        "Python",
+        "Shell scripting",
+        "Communication"
+      ],
+      "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/Circuit-Design-Engineer_JR0289634",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-03",
+      "careersUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External",
+      "foundOn": "30 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "paypal-machine-learning-ai-intern-2-locations",
+      "company": "PayPal",
+      "role": "Machine Learning, AI Intern",
+      "location": "2 Locations",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "AI/ML"
+      ],
+      "keywords": [
+        "Machine Learning"
+      ],
+      "applyUrl": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Machine-Learning--AI-Intern_R0139940",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-30",
+      "careersUrl": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs",
+      "foundOn": "30 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": null,
+        "max": null,
+        "estimated": true,
+        "text": "Stipend (internship)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "paypal-cyber-security-engineer-intern-bangalore",
+      "company": "PayPal",
+      "role": "Cyber Security Engineer – Intern",
+      "location": "Bangalore, Karnataka, India",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [
+        "Python",
+        "Go",
+        "Linux",
+        "Git",
+        "Networking",
+        "Communication"
+      ],
+      "applyUrl": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-30",
+      "careersUrl": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs",
+      "foundOn": "30 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": null,
+        "max": null,
+        "estimated": true,
+        "text": "Stipend (internship)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "paypal-software-engineer-ios-2-locations",
+      "company": "PayPal",
+      "role": "Software Engineer, iOS",
+      "location": "2 Locations",
+      "experience": "1 to 3 years",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [
+        "Go",
+        "Swift",
+        "CI/CD",
+        "REST",
+        "GraphQL",
+        "Networking",
+        "Communication"
+      ],
+      "applyUrl": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139494-1",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-15",
+      "careersUrl": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs",
+      "foundOn": "30 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "medline-medline-recruitment-2027-assoc-developer-analyst-it-india",
+      "company": "Medline",
+      "role": "Medline Recruitment 2027 – Assoc Developer Analyst IT",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/medline-recruitment-2027-assoc-developer-analyst-it/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-30",
+      "foundOn": "30 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 4,
+        "max": 10,
+        "estimated": true,
+        "text": "₹4–10 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "ups-ups-recruitment-2027-applications-devt-associate-india",
+      "company": "UPS",
+      "role": "UPS Recruitment 2027 – Applications Devt Associate",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/ups-recruitment-2027-applications-devt-associate/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-30",
+      "foundOn": "30 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 4,
+        "max": 10,
+        "estimated": true,
+        "text": "₹4–10 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "harman-harman-recruitment-2027-associate-engineer-dot-net-developer-india",
+      "company": "HARMAN",
+      "role": "HARMAN Recruitment 2027 – Associate Engineer Dot Net Developer",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [
+        "C#",
+        ".NET",
+        "SQL",
+        "SQL Server"
+      ],
+      "applyUrl": "https://offcampusjobs4u.com/harman-recruitment-2027-associate-engineer-dot-net-developer/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-30",
+      "foundOn": "30 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "s-p-global-s-p-global-recruitment-2027-apprentice-jobs-in-hyderabad-hyderabad",
+      "company": "S&P Global",
+      "role": "S&P Global Recruitment 2027 – Apprentice Jobs in Hyderabad",
+      "location": "Hyderabad",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/sp-global-recruitment-2027-apprentice-hyderabad/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-30",
+      "foundOn": "30 Dec",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "ienergizer-virtual-ienergizer-virtual-drive-2027-customer-support-travel-voice-n",
+      "company": "iEnergizer Virtual",
+      "role": "iEnergizer Virtual Drive 2027 | Customer Support, Travel Voice | Noida — Apply Now",
+      "location": "Noida",
+      "experience": "Freshers",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://freshershunt.in/ienergizer-virtual-drive-2027/",
+      "sourceType": "aggregator",
+      "source": "rss:freshershunt",
+      "postedOn": "2026-12-30",
+      "foundOn": "30 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 3,
+        "max": 6,
+        "estimated": true,
+        "text": "₹3–6 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "india-india-job-market-today-pspcl-450-clerk-posts-open-30-dec-2026-india",
+      "company": "India",
+      "role": "India Job Market Today: PSPCL 450 Clerk Posts Open — 30 Dec 2026",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/india-job-market-today-30-dec-2026/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2026-12-30",
+      "foundOn": "30 Dec",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 3,
+        "max": 6,
+        "estimated": true,
+        "text": "₹3–6 LPA (est.)"
+      },
+      "similar": 0
+    },
     {
       "id": "amazon-data-engineer-i-data-engineer-rbs-job-10638403-bengaluru",
       "company": "Amazon",
@@ -27,7 +359,7 @@
       "postedOn": "2026-12-29",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "30 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -62,7 +394,7 @@
       "postedOn": "2026-12-09",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "30 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -99,7 +431,7 @@
       "postedOn": "2026-12-09",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "30 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -131,7 +463,7 @@
       "postedOn": "2026-12-09",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "30 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -161,7 +493,7 @@
       "postedOn": "2026-11-23",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "30 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -198,7 +530,7 @@
       "source": "lever",
       "postedOn": "2026-12-09",
       "foundOn": "30 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -224,7 +556,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-08",
       "foundOn": "30 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -253,7 +585,7 @@
       "postedOn": "2026-12-30",
       "careersUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers",
       "foundOn": "30 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -283,7 +615,7 @@
       "source": "rss:freshershunt",
       "postedOn": "2026-12-29",
       "foundOn": "30 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -309,7 +641,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-30",
       "foundOn": "30 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -336,7 +668,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-30",
       "foundOn": "30 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -362,7 +694,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-30",
       "foundOn": "30 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -388,7 +720,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-30",
       "foundOn": "30 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -414,7 +746,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-30",
       "foundOn": "30 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -440,7 +772,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-30",
       "foundOn": "30 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -466,7 +798,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2026-12-30",
       "foundOn": "30 Dec",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": null,
@@ -532,33 +864,6 @@
         "max": 20,
         "estimated": true,
         "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "paypal-data-science-intern-chennai",
-      "company": "PayPal",
-      "role": "Data Science Intern",
-      "location": "Chennai, Tamil Nadu, India",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "AI/ML"
-      ],
-      "keywords": [],
-      "applyUrl": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-30",
-      "careersUrl": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs",
-      "foundOn": "29 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": null,
-        "max": null,
-        "estimated": true,
-        "text": "Stipend (internship)"
       },
       "similar": 0
     },
@@ -3391,7 +3696,7 @@
       "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-12-25",
+      "postedOn": "2026-12-24",
       "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
       "foundOn": "24 Dec",
       "isNew": false,
@@ -6011,294 +6316,6 @@
         "max": 20,
         "estimated": true,
         "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "citi-citi-recruitment-2026-java-full-stack-developer-chennai-chennai",
-      "company": "Citi",
-      "role": "Citi Recruitment 2026 – Java Full Stack Developer, Chennai",
-      "location": "Chennai",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "Java"
-      ],
-      "keywords": [
-        "Java",
-        "Spring Boot",
-        "Spring",
-        "Angular"
-      ],
-      "applyUrl": "https://offcampusjobs4u.com/citigroup-recruitment-2026-java-full-stack-developer/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-21",
-      "foundOn": "21 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "fujitsu-fujitsu-off-campus-drive-2026-apprentice-developer-across-india-across-i",
-      "company": "Fujitsu",
-      "role": "Fujitsu Off Campus Drive 2026: Apprentice Developer | Across India",
-      "location": "Across India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "Communication"
-      ],
-      "applyUrl": "https://offcampusjobs4u.com/fujitsu-off-campus-drive-2026-apprentice-associate-developer-india/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-21",
-      "foundOn": "21 Dec",
-      "isNew": false,
-      "companyType": "service",
-      "salary": {
-        "min": 3.5,
-        "max": 7,
-        "estimated": true,
-        "text": "₹3.5–7 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "ibm-ibm-recruitment-2026-associate-system-engineer-freshers-across-india-across-",
-      "company": "IBM",
-      "role": "IBM Recruitment 2026: Associate System Engineer (Freshers) | Across India",
-      "location": "Across India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "Python",
-        "Java"
-      ],
-      "keywords": [
-        "Java",
-        "Python"
-      ],
-      "applyUrl": "https://offcampusjobs4u.com/ibm-recruitment-2026-associate-system-engineer-across-india/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-21",
-      "foundOn": "21 Dec",
-      "isNew": false,
-      "companyType": "service",
-      "salary": {
-        "min": 3.5,
-        "max": 7,
-        "estimated": true,
-        "text": "₹3.5–7 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "genpact-genpact-off-campus-drive-2027-analyst-tech-associate-service-desk-hydera",
-      "company": "Genpact",
-      "role": "Genpact Off Campus Drive 2027 | Analyst & Tech Associate, Service Desk | Hyderabad — Apply Now",
-      "location": "Hyderabad",
-      "experience": "Freshers",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://freshershunt.in/genpact-off-campus-drive-2027/",
-      "sourceType": "aggregator",
-      "source": "rss:freshershunt",
-      "postedOn": "2026-12-21",
-      "foundOn": "21 Dec",
-      "isNew": false,
-      "companyType": "service",
-      "salary": {
-        "min": 2.5,
-        "max": 5,
-        "estimated": true,
-        "text": "₹2.5–5 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "india-india-job-market-today-14-000-return-nda-closes-tomorrow-21-dec-2026-india",
-      "company": "India",
-      "role": "India Job Market Today: 14,000 Return, NDA Closes Tomorrow — 21 Dec 2026",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/india-job-market-today-21-dec-2026/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-21",
-      "foundOn": "21 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 3,
-        "max": 6,
-        "estimated": true,
-        "text": "₹3–6 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "amazon-data-engineer-i-data-engineer-i-job-10625261-bengaluru",
-      "company": "Amazon",
-      "role": "Data Engineer I, Data Engineer I (Job 10625261)",
-      "location": "Bengaluru, Karnataka, IND",
-      "experience": "3+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "AI/ML",
-        "DevOps",
-        "Python"
-      ],
-      "keywords": [
-        "Python",
-        "Scala",
-        "SQL",
-        "PL/SQL",
-        "ETL",
-        "AWS"
-      ],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10625261/data-engineer-i-data-engineer-i",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-10",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "20 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "bosch-calibration-engineer-adas-application-bangalore",
-      "company": "Bosch",
-      "role": "Calibration Engineer - ADAS Application",
-      "location": "bangalore, India",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000168044794",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-12-20",
-      "foundOn": "20 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "india-india-job-market-today-it-hiring-down-50-rrb-mains-20-dec-2026-india",
-      "company": "India",
-      "role": "India Job Market Today: IT Hiring Down 50%, RRB Mains — 20 Dec 2026",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/india-job-market-today-20-dec-2026/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-20",
-      "foundOn": "20 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 4,
-        "max": 10,
-        "estimated": true,
-        "text": "₹4–10 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "united-airlines-united-airlines-internship-2026-data-analytics-intern-gurugram-g",
-      "company": "United Airlines",
-      "role": "United Airlines Internship 2026 – Data Analytics Intern, Gurugram",
-      "location": "Gurugram",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "AI/ML"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/united-airlines-internship-2026-data-analytics-intern/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-20",
-      "foundOn": "20 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": null,
-        "max": null,
-        "estimated": true,
-        "text": "Stipend (internship)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "phonepe-phonepe-recruitment-2026-site-reliability-engineer-bangalore-bangalore",
-      "company": "PhonePe",
-      "role": "PhonePe Recruitment 2026 – Site Reliability Engineer, Bangalore",
-      "location": "Bangalore",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "DevOps"
-      ],
-      "keywords": [
-        "Linux",
-        "Networking"
-      ],
-      "applyUrl": "https://offcampusjobs4u.com/phonepe-recruitment-2026-site-reliability-engineer/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-20",
-      "foundOn": "20 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
       },
       "similar": 0
     }
