@@ -1,7 +1,498 @@
 {
-  "refreshedAt": "2027-01-01T02:07:59+05:30",
-  "nextRefreshAt": "2027-01-01T06:57:00+05:30",
+  "refreshedAt": "2027-01-01T14:03:58+05:30",
+  "nextRefreshAt": "2027-01-01T18:57:00+05:30",
   "jobs": [
+    {
+      "id": "amazon-data-center-technician-dco-data-center-operations-job-10625644-mumbai",
+      "company": "Amazon",
+      "role": "Data Center Technician (DCO), Data Center Operations (Job 10625644)",
+      "location": "Mumbai, Maharashtra, IND",
+      "experience": "1+ yrs",
+      "category": "technical",
+      "tracks": [
+        "DevOps"
+      ],
+      "keywords": [
+        "AWS",
+        "Networking"
+      ],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10625644/data-center-technician-dco-data-center-operations",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-21",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "1 Jan",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 10
+    },
+    {
+      "id": "amazon-data-center-technician-dco-data-center-operations-job-10625636-mumbai",
+      "company": "Amazon",
+      "role": "Data Center Technician (DCO), Data Center Operations (Job 10625636)",
+      "location": "Mumbai, Maharashtra, IND",
+      "experience": "1+ yrs",
+      "category": "technical",
+      "tracks": [
+        "DevOps"
+      ],
+      "keywords": [
+        "AWS",
+        "Networking"
+      ],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10625636/data-center-technician-dco-data-center-operations",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-21",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "1 Jan",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 10
+    },
+    {
+      "id": "amazon-data-center-technician-dco-data-center-operations-job-10625646-mumbai",
+      "company": "Amazon",
+      "role": "Data Center Technician (DCO), Data Center Operations (Job 10625646)",
+      "location": "Mumbai, Maharashtra, IND",
+      "experience": "1+ yrs",
+      "category": "technical",
+      "tracks": [
+        "DevOps"
+      ],
+      "keywords": [
+        "AWS",
+        "Networking"
+      ],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10625646/data-center-technician-dco-data-center-operations",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-21",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "1 Jan",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 10
+    },
+    {
+      "id": "amazon-data-center-technician-dco-data-center-operations-job-10626520-mumbai",
+      "company": "Amazon",
+      "role": "Data Center Technician (DCO), Data Center Operations (Job 10626520)",
+      "location": "Mumbai, Maharashtra, IND",
+      "experience": "1+ yrs",
+      "category": "technical",
+      "tracks": [
+        "DevOps"
+      ],
+      "keywords": [
+        "AWS",
+        "Networking"
+      ],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10626520/data-center-technician-dco-data-center-operations",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-21",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "1 Jan",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 10
+    },
+    {
+      "id": "amazon-data-center-technician-dco-data-center-operations-job-10626518-mumbai",
+      "company": "Amazon",
+      "role": "Data Center Technician (DCO), Data Center Operations (Job 10626518)",
+      "location": "Mumbai, Maharashtra, IND",
+      "experience": "1+ yrs",
+      "category": "technical",
+      "tracks": [
+        "DevOps"
+      ],
+      "keywords": [
+        "AWS",
+        "Networking"
+      ],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10626518/data-center-technician-dco-data-center-operations",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-21",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "1 Jan",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 10
+    },
+    {
+      "id": "amazon-data-center-technician-dco-data-center-operations-job-10626517-mumbai",
+      "company": "Amazon",
+      "role": "Data Center Technician (DCO), Data Center Operations (Job 10626517)",
+      "location": "Mumbai, Maharashtra, IND",
+      "experience": "1+ yrs",
+      "category": "technical",
+      "tracks": [
+        "DevOps"
+      ],
+      "keywords": [
+        "AWS",
+        "Networking"
+      ],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10626517/data-center-technician-dco-data-center-operations",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-21",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "1 Jan",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 10
+    },
+    {
+      "id": "amazon-data-center-technician-dco-data-center-operations-job-10625647-mumbai",
+      "company": "Amazon",
+      "role": "Data Center Technician (DCO), Data Center Operations (Job 10625647)",
+      "location": "Mumbai, Maharashtra, IND",
+      "experience": "1+ yrs",
+      "category": "technical",
+      "tracks": [
+        "DevOps"
+      ],
+      "keywords": [
+        "AWS",
+        "Networking"
+      ],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10625647/data-center-technician-dco-data-center-operations",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-21",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "1 Jan",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 10
+    },
+    {
+      "id": "amazon-data-center-technician-dco-data-center-operations-job-10625643-mumbai",
+      "company": "Amazon",
+      "role": "Data Center Technician (DCO), Data Center Operations (Job 10625643)",
+      "location": "Mumbai, Maharashtra, IND",
+      "experience": "1+ yrs",
+      "category": "technical",
+      "tracks": [
+        "DevOps"
+      ],
+      "keywords": [
+        "AWS",
+        "Networking"
+      ],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10625643/data-center-technician-dco-data-center-operations",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-21",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "1 Jan",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 10
+    },
+    {
+      "id": "amazon-data-center-technician-dco-data-center-operations-job-10625645-mumbai",
+      "company": "Amazon",
+      "role": "Data Center Technician (DCO), Data Center Operations (Job 10625645)",
+      "location": "Mumbai, Maharashtra, IND",
+      "experience": "1+ yrs",
+      "category": "technical",
+      "tracks": [
+        "DevOps"
+      ],
+      "keywords": [
+        "AWS",
+        "Networking"
+      ],
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10625645/data-center-technician-dco-data-center-operations",
+      "sourceType": "official",
+      "source": "amazon",
+      "postedOn": "2026-12-21",
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
+      "foundOn": "1 Jan",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 10
+    },
+    {
+      "id": "nvidia-hardware-test-engineer-india",
+      "company": "NVIDIA",
+      "role": "Hardware Test Engineer",
+      "location": "India, Bengaluru",
+      "experience": "3+ yrs",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [
+        "Linux",
+        "Deep Learning",
+        "LLM",
+        "GenAI",
+        "Algorithms"
+      ],
+      "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Hardware-Test-Engineer_JR2031020",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-04",
+      "careersUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite",
+      "foundOn": "1 Jan",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "dbs-tech-india-associate-specialist-data-scientist-transformation-and-data-regio",
+      "company": "DBS Tech India",
+      "role": "Associate, Specialist, Data Scientist, Transformation and Data",
+      "location": "Regional Office Mumbai",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "AI/ML"
+      ],
+      "keywords": [],
+      "applyUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Regional-Office-Mumbai/Associate--Specialist--Data-Scientist--Transformation-and-Data_WD92117",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-29",
+      "careersUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers",
+      "foundOn": "1 Jan",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "dbs-tech-india-associate-regulatory-risk-control-governance-small-medium-enterpr",
+      "company": "DBS Tech India",
+      "role": "Associate, Regulatory Risk Control & Governance, Small Medium enterprises",
+      "location": "Mumbai",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Mumbai/Associate--Regulatory-Risk-Control---Governance--Small-Medium-enterprises_WD91187",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-29",
+      "careersUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers",
+      "foundOn": "1 Jan",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "dbs-tech-india-associate-specialist-credit-analysis-digital-economy-group-corpor",
+      "company": "DBS Tech India",
+      "role": "Associate, Specialist, Credit Analysis - Digital Economy Group, Corporate Banking",
+      "location": "Bangalore",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Bangalore/Associate--Specialist--Credit-Analysis---Digital-Economy-Group--Corporate-Banking_WD92073",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-24",
+      "careersUrl": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers",
+      "foundOn": "1 Jan",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "adobe-spot-analyst-bangalore",
+      "company": "Adobe",
+      "role": "SPOT Analyst",
+      "location": "Bangalore",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/SPOT-Analyst_R173963",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-15",
+      "careersUrl": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced",
+      "foundOn": "1 Jan",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "adobe-value-analyst-bangalore",
+      "company": "Adobe",
+      "role": "Value Analyst",
+      "location": "Bangalore",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Value-Analyst_R174248",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-17",
+      "careersUrl": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced",
+      "foundOn": "1 Jan",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "kla-analyst-revenue-accounting-chennai",
+      "company": "KLA",
+      "role": "Analyst, Revenue Accounting",
+      "location": "Chennai, India",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Chennai-India/Analyst--Revenue-Accounting_2641443",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-15",
+      "careersUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search",
+      "foundOn": "1 Jan",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "india-india-job-market-today-startup-hiring-up-13-15-in-2027-1-jan-2027-india",
+      "company": "India",
+      "role": "India Job Market Today: Startup Hiring Up 13-15% in 2027 — 1 Jan 2027",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/india-job-market-today-1-jan-2027/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2027-01-01",
+      "foundOn": "1 Jan",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 3,
+        "max": 6,
+        "estimated": true,
+        "text": "₹3–6 LPA (est.)"
+      },
+      "similar": 0
+    },
     {
       "id": "paypal-cybersecurity-threat-analyst-bangalore",
       "company": "PayPal",
@@ -19,7 +510,7 @@
       "postedOn": "2026-12-17",
       "careersUrl": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs",
       "foundOn": "1 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -54,7 +545,7 @@
       "source": "greenhouse",
       "postedOn": "2026-12-11",
       "foundOn": "1 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -80,7 +571,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-21",
       "foundOn": "1 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -106,7 +597,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-21",
       "foundOn": "1 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -130,10 +621,10 @@
       "applyUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Chennai-India/Tech-Program-Project-Mgr_2638281-1",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-12-05",
+      "postedOn": "2026-12-04",
       "careersUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search",
       "foundOn": "1 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -162,99 +653,13 @@
       "postedOn": "2026-12-23",
       "careersUrl": "https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers",
       "foundOn": "1 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
         "max": 20,
         "estimated": true,
         "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "visa-associate-finance-analyst-in-bengaluru",
-      "company": "Visa",
-      "role": "Associate Finance Analyst",
-      "location": "IN - Bengaluru, India",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Associate-Finance-Analyst_REF092125W",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-25",
-      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
-      "foundOn": "1 Jan",
-      "isNew": true,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "visa-associate-accountant-t-e-auditor-1-in-bengaluru",
-      "company": "Visa",
-      "role": "Associate Accountant--T&E Auditor-1",
-      "location": "IN - Bengaluru, India",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Associate-Accountant--T-E-Auditor-1_REF091939W",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-25",
-      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
-      "foundOn": "1 Jan",
-      "isNew": true,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "visa-wfp-associate-in-bengaluru",
-      "company": "Visa",
-      "role": "WFP Associate",
-      "location": "IN - Bengaluru, India",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "Power BI",
-        "Tableau",
-        "Excel",
-        "ServiceNow"
-      ],
-      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/WFP-Associate_REF091121W",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-02",
-      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
-      "foundOn": "1 Jan",
-      "isNew": true,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
       },
       "similar": 0
     },
@@ -274,7 +679,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-31",
       "foundOn": "1 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -303,7 +708,7 @@
       "source": "greenhouse",
       "postedOn": "2026-12-11",
       "foundOn": "1 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -329,7 +734,7 @@
       "source": "rss:freshershunt",
       "postedOn": "2026-12-31",
       "foundOn": "1 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -359,7 +764,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2027-01-01",
       "foundOn": "1 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -388,7 +793,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2027-01-01",
       "foundOn": "1 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -414,7 +819,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2027-01-01",
       "foundOn": "1 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -440,7 +845,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2027-01-01",
       "foundOn": "1 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -466,7 +871,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2027-01-01",
       "foundOn": "1 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -492,7 +897,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2027-01-01",
       "foundOn": "1 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "service",
       "salary": {
         "min": 3.5,
@@ -518,7 +923,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2027-01-01",
       "foundOn": "1 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -544,7 +949,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2027-01-01",
       "foundOn": "1 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -570,7 +975,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2027-01-01",
       "foundOn": "1 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -597,7 +1002,7 @@
       "source": "rss:offcampusjobs4u",
       "postedOn": "2027-01-01",
       "foundOn": "1 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -780,7 +1185,7 @@
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
       },
-      "similar": 6
+      "similar": 10
     },
     {
       "id": "amazon-data-engineer-i-scot-bizops-infrastructure-job-10639715-bengaluru",
@@ -1565,7 +1970,7 @@
         "estimated": true,
         "text": "₹8–20 LPA (est.)"
       },
-      "similar": 1
+      "similar": 0
     },
     {
       "id": "swiggy-executive-slp-security-lucknow",
@@ -2272,7 +2677,7 @@
         "estimated": true,
         "text": "₹15–35 LPA (est.)"
       },
-      "similar": 6
+      "similar": 10
     },
     {
       "id": "amazon-data-engineer-i-job-10616803-hyderabad",
@@ -2482,37 +2887,6 @@
         "Communication"
       ],
       "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8381898",
-      "sourceType": "official",
-      "source": "greenhouse",
-      "postedOn": "2026-11-16",
-      "foundOn": "29 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "okta-benefits-operations-specialist-bengaluru",
-      "company": "Okta",
-      "role": "Benefits Operations Specialist",
-      "location": "Bengaluru",
-      "experience": "2 to 5 years",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "HTML",
-        "Machine Learning",
-        "ServiceNow",
-        "Communication"
-      ],
-      "applyUrl": "https://www.okta.com/company/careers/job-listing/?gh_jid=8354829",
       "sourceType": "official",
       "source": "greenhouse",
       "postedOn": "2026-11-16",
@@ -3451,7 +3825,7 @@
       "applyUrl": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers/job/Chennai/HR-Coordinator_R-100704",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-12-22",
+      "postedOn": "2026-12-21",
       "careersUrl": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers",
       "foundOn": "26 Dec",
       "isNew": false,
@@ -4586,7 +4960,7 @@
       "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-12-25",
+      "postedOn": "2026-12-24",
       "careersUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
       "foundOn": "24 Dec",
       "isNew": false,
@@ -5861,401 +6235,6 @@
         "text": "₹4–10 LPA (est.)"
       },
       "similar": 0
-    },
-    {
-      "id": "zeta-site-reliability-engineer-ii-bangalore",
-      "company": "Zeta",
-      "role": "Site Reliability Engineer- II",
-      "location": "Bangalore",
-      "experience": "2+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "DevOps"
-      ],
-      "keywords": [
-        "Python",
-        "Go",
-        "AWS",
-        "Azure",
-        "GCP",
-        "Terraform",
-        "Ansible",
-        "CI/CD",
-        "Networking"
-      ],
-      "applyUrl": "https://jobs.lever.co/zeta/f827a249-2537-4f7f-aade-25b829fc13f2",
-      "sourceType": "official",
-      "source": "lever",
-      "postedOn": "2026-11-18",
-      "foundOn": "22 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 1
-    },
-    {
-      "id": "twilio-technical-support-engineer-2-remote-india",
-      "company": "Twilio",
-      "role": "Technical Support Engineer 2",
-      "location": "Remote - India",
-      "experience": "2+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "Java",
-        "Python",
-        "JavaScript",
-        "React",
-        "Node.js",
-        "C#",
-        "SQL",
-        "OOP",
-        "Communication"
-      ],
-      "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8414242",
-      "sourceType": "official",
-      "source": "greenhouse",
-      "postedOn": "2026-12-02",
-      "foundOn": "22 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "zeta-intern-people-partner-bangalore-dd",
-      "company": "Zeta",
-      "role": "Intern - People Partner",
-      "location": "Bangalore - DD",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "Communication"
-      ],
-      "applyUrl": "https://jobs.lever.co/zeta/331526ff-cb2d-4b93-a812-ff37ebb7edc2",
-      "sourceType": "official",
-      "source": "lever",
-      "postedOn": "2026-11-26",
-      "foundOn": "22 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": null,
-        "max": null,
-        "estimated": true,
-        "text": "Stipend (internship)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "bosch-in-rbic-front-line-manager-production-vds-nanekarwadi",
-      "company": "Bosch",
-      "role": "IN_RBIC_Front_Line_Manager_Production_VDS",
-      "location": "Nanekarwadi, MH, India",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000168459739",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-12-22",
-      "foundOn": "22 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "hcltech-virtual-hcltech-virtual-drive-2027-customer-service-voice-23-dec-process",
-      "company": "HCLTech Virtual",
-      "role": "HCLTech Virtual Drive 2027 | Customer Service Voice 23 Dec, Process Associate 22 Dec | Delhi NCR — Apply Now",
-      "location": "Delhi / Ncr",
-      "experience": "Freshers",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://freshershunt.in/hcltech-virtual-drive-2027/",
-      "sourceType": "aggregator",
-      "source": "rss:freshershunt",
-      "postedOn": "2026-12-22",
-      "foundOn": "22 Dec",
-      "isNew": false,
-      "companyType": "service",
-      "salary": {
-        "min": 2.5,
-        "max": 5,
-        "estimated": true,
-        "text": "₹2.5–5 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "india-india-job-market-today-6-907-selected-544-apprentice-seats-22-dec-2026-ind",
-      "company": "India",
-      "role": "India Job Market Today: 6,907 Selected, 544 Apprentice Seats — 22 Dec 2026",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/india-job-market-today-22-dec-2026/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-22",
-      "foundOn": "22 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 3,
-        "max": 6,
-        "estimated": true,
-        "text": "₹3–6 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "amazon-sde-i-intern-amazon-university-talent-acquisition-job-10627794-bengaluru",
-      "company": "Amazon",
-      "role": "SDE I Intern, Amazon University Talent Acquisition (Job 10627794)",
-      "location": "Bengaluru, Karnataka, IND",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE",
-        "Python",
-        "Java"
-      ],
-      "keywords": [
-        "Java",
-        "Python",
-        "C++",
-        "Data Structures",
-        "Algorithms"
-      ],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-14",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "22 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": null,
-        "max": null,
-        "estimated": true,
-        "text": "Stipend (internship)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "amazon-software-development-engineer-finance-technology-job-10615646-hyderabad",
-      "company": "Amazon",
-      "role": "Software Development Engineer, Finance Technology (Job 10615646)",
-      "location": "Hyderabad, Telangana, IND",
-      "experience": "1+ yrs",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "Java",
-        "C++",
-        "C#"
-      ],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10615646/software-development-engineer-finance-technology",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-11-27",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "22 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "amazon-data-center-technician-dco-data-center-operations-job-10625642-mumbai",
-      "company": "Amazon",
-      "role": "Data Center Technician (DCO), Data Center Operations (Job 10625642)",
-      "location": "Mumbai, Maharashtra, IND",
-      "experience": "1+ yrs",
-      "category": "technical",
-      "tracks": [
-        "DevOps"
-      ],
-      "keywords": [
-        "AWS",
-        "Networking"
-      ],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10625642/data-center-technician-dco-data-center-operations",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-21",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "22 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 6
-    },
-    {
-      "id": "amazon-data-center-technician-dco-data-center-operations-job-10625641-mumbai",
-      "company": "Amazon",
-      "role": "Data Center Technician (DCO), Data Center Operations (Job 10625641)",
-      "location": "Mumbai, Maharashtra, IND",
-      "experience": "1+ yrs",
-      "category": "technical",
-      "tracks": [
-        "DevOps"
-      ],
-      "keywords": [
-        "AWS",
-        "Networking"
-      ],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10625641/data-center-technician-dco-data-center-operations",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-21",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "22 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 6
-    },
-    {
-      "id": "amazon-data-center-technician-dco-data-center-operations-job-10625640-mumbai",
-      "company": "Amazon",
-      "role": "Data Center Technician (DCO), Data Center Operations (Job 10625640)",
-      "location": "Mumbai, Maharashtra, IND",
-      "experience": "1+ yrs",
-      "category": "technical",
-      "tracks": [
-        "DevOps"
-      ],
-      "keywords": [
-        "AWS",
-        "Networking"
-      ],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10625640/data-center-technician-dco-data-center-operations",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-21",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "22 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 6
-    },
-    {
-      "id": "amazon-data-center-technician-dco-data-center-operations-job-10625639-mumbai",
-      "company": "Amazon",
-      "role": "Data Center Technician (DCO), Data Center Operations (Job 10625639)",
-      "location": "Mumbai, Maharashtra, IND",
-      "experience": "1+ yrs",
-      "category": "technical",
-      "tracks": [
-        "DevOps"
-      ],
-      "keywords": [
-        "AWS",
-        "Networking"
-      ],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10625639/data-center-technician-dco-data-center-operations",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-21",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "22 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 6
-    },
-    {
-      "id": "amazon-data-center-technician-dco-data-center-operations-job-10625637-mumbai",
-      "company": "Amazon",
-      "role": "Data Center Technician (DCO), Data Center Operations (Job 10625637)",
-      "location": "Mumbai, Maharashtra, IND",
-      "experience": "1+ yrs",
-      "category": "technical",
-      "tracks": [
-        "DevOps"
-      ],
-      "keywords": [
-        "AWS",
-        "Networking"
-      ],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10625637/data-center-technician-dco-data-center-operations",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-21",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "22 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 6
     }
   ]
 }
