@@ -1,7 +1,324 @@
 {
-  "refreshedAt": "2027-01-02T13:23:55+05:30",
-  "nextRefreshAt": "2027-01-02T18:57:00+05:30",
+  "refreshedAt": "2027-01-03T00:30:08+05:30",
+  "nextRefreshAt": "2027-01-03T06:57:00+05:30",
   "jobs": [
+    {
+      "id": "motorola-solutions-software-engineer-go-python-aws-gcp-azure-bigquery-kubernetes",
+      "company": "Motorola Solutions",
+      "role": "Software Engineer(Go/Python, AWS/GCP/Azure/ Bigquery,Kubernetes , Docker CI/CD)",
+      "location": "Bangalore, India",
+      "experience": "3-5 years",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "DevOps",
+        "Python"
+      ],
+      "keywords": [
+        "Microservices",
+        "Python",
+        "Go",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Linux",
+        "Machine Learning",
+        "RAG",
+        "Networking",
+        "Communication"
+      ],
+      "applyUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Software-Engineer-Go-Python--AWS-GCP-Azure--Bigquery-Kubernetes---Docker-CI-CD-_R70892",
+      "sourceType": "official",
+      "source": "workday",
+      "postedOn": "2026-12-09",
+      "careersUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers",
+      "foundOn": "3 Jan",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "smartdocs-smartdocs-off-campus-drive-2027-associate-developer-hyderabad-apply-no",
+      "company": "SmartDocs",
+      "role": "SmartDocs Off Campus Drive 2027 | Associate Developer | Hyderabad — Apply Now",
+      "location": "Hyderabad",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://freshershunt.in/smartdocs-off-campus-drive-2027/",
+      "sourceType": "aggregator",
+      "source": "rss:freshershunt",
+      "postedOn": "2027-01-02",
+      "salary": {
+        "min": 4.0,
+        "max": 6.0,
+        "estimated": false,
+        "text": "₹4–6 LPA"
+      },
+      "foundOn": "3 Jan",
+      "isNew": true,
+      "companyType": "unknown",
+      "similar": 0
+    },
+    {
+      "id": "hcltech-hcltech-recruitment-2027-campus-trainee-bengaluru-bengaluru",
+      "company": "HCLTech",
+      "role": "HCLTech Recruitment 2027 | Campus Trainee | Bengaluru",
+      "location": "Bengaluru",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/hcltech-recruitment-2027-campus-trainee-bengaluru/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2027-01-02",
+      "foundOn": "3 Jan",
+      "isNew": true,
+      "companyType": "service",
+      "salary": {
+        "min": 3.5,
+        "max": 7,
+        "estimated": true,
+        "text": "₹3.5–7 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "automationedge-automationedge-recruitment-2027-java-developer-fresher-pune-pune",
+      "company": "AutomationEdge",
+      "role": "AutomationEdge Recruitment 2027 | Java Developer Fresher | Pune",
+      "location": "Pune",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "Python",
+        "Java"
+      ],
+      "keywords": [
+        "Java"
+      ],
+      "applyUrl": "https://offcampusjobs4u.com/automationedge-recruitment-2027-java-developer-fresher-pune/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2027-01-02",
+      "foundOn": "3 Jan",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 4,
+        "max": 10,
+        "estimated": true,
+        "text": "₹4–10 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "amazon-amazon-recruitment-2027-programmer-analyst-hyderabad-hyderabad",
+      "company": "Amazon",
+      "role": "Amazon Recruitment 2027 | Programmer/Analyst | Hyderabad",
+      "location": "Hyderabad",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/amazon-recruitment-2027-programmer-analyst-hyderabad/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2027-01-02",
+      "foundOn": "3 Jan",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "centric-software-centric-software-recruitment-2027-jr-ai-engineer-andhra-pradesh",
+      "company": "Centric Software",
+      "role": "Centric Software Recruitment 2027 | Jr. AI Engineer | Andhra Pradesh",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "AI/ML"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/centric-software-recruitment-2027-jr-ai-engineer-andhra-pradesh/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2027-01-02",
+      "foundOn": "3 Jan",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 4,
+        "max": 10,
+        "estimated": true,
+        "text": "₹4–10 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "ge-ge-recruitment-2027-control-protection-software-engineer-hyderabad-hyderabad",
+      "company": "GE",
+      "role": "GE Recruitment 2027 | Control & Protection Software Engineer | Hyderabad",
+      "location": "Hyderabad",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/ge-recruitment-2027-control-protection-application-software-engineer-hyderabad/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2027-01-02",
+      "foundOn": "3 Jan",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 4,
+        "max": 10,
+        "estimated": true,
+        "text": "₹4–10 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "zycus-zycus-recruitment-2027-software-engineer-mumbai-2026-batch-mumbai",
+      "company": "Zycus",
+      "role": "Zycus Recruitment 2027 | Software Engineer | Mumbai | 2026 Batch",
+      "location": "Mumbai",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "AI/ML"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/zycus-recruitment-2027-software-engineer-mumbai/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2027-01-02",
+      "foundOn": "3 Jan",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 4,
+        "max": 10,
+        "estimated": true,
+        "text": "₹4–10 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "microsoft-microsoft-recruitment-2026-software-engineer-hyderabad-hyderabad",
+      "company": "Microsoft",
+      "role": "Microsoft Recruitment 2026: Software Engineer | Hyderabad",
+      "location": "Hyderabad",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "DevOps",
+        "Python"
+      ],
+      "keywords": [
+        "Azure",
+        "Data Structures",
+        "Algorithms"
+      ],
+      "applyUrl": "https://offcampusjobs4u.com/microsoft-recruitment-2026-software-engineer-hyderabad/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2027-01-02",
+      "foundOn": "3 Jan",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 15,
+        "max": 35,
+        "estimated": true,
+        "text": "₹15–35 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "wipro-wipro-recruitment-2026-developer-l1-india",
+      "company": "Wipro",
+      "role": "Wipro Recruitment 2026 – Developer L1",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "AI/ML"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/wipro-recruitment-2026-developer-l1-bangalore/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2027-01-01",
+      "foundOn": "3 Jan",
+      "isNew": true,
+      "companyType": "service",
+      "salary": {
+        "min": 3.5,
+        "max": 7,
+        "estimated": true,
+        "text": "₹3.5–7 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "india-india-job-market-today-hssc-announces-11-317-govt-posts-2-jan-2027-india",
+      "company": "India",
+      "role": "India Job Market Today: HSSC Announces 11,317 Govt Posts — 2 Jan 2027",
+      "location": "India",
+      "experience": "Freshers",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://offcampusjobs4u.com/india-job-market-today-2-jan-2027/",
+      "sourceType": "aggregator",
+      "source": "rss:offcampusjobs4u",
+      "postedOn": "2027-01-02",
+      "foundOn": "3 Jan",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 3,
+        "max": 6,
+        "estimated": true,
+        "text": "₹3–6 LPA (est.)"
+      },
+      "similar": 0
+    },
     {
       "id": "mongodb-software-engineer-3-atlas-clusters-gurugram",
       "company": "MongoDB",
@@ -27,7 +344,7 @@
       "source": "greenhouse",
       "postedOn": "2026-12-09",
       "foundOn": "2 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -61,7 +378,7 @@
       "source": "lever",
       "postedOn": "2026-11-19",
       "foundOn": "2 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -87,7 +404,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-22",
       "foundOn": "2 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -113,7 +430,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-22",
       "foundOn": "2 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -139,7 +456,7 @@
       "source": "rss:freshershunt",
       "postedOn": "2027-01-02",
       "foundOn": "2 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "unknown",
       "salary": {
         "min": 4,
@@ -903,33 +1220,6 @@
       "similar": 0
     },
     {
-      "id": "adobe-spot-analyst-bangalore",
-      "company": "Adobe",
-      "role": "SPOT Analyst",
-      "location": "Bangalore",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/SPOT-Analyst_R173963",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-15",
-      "careersUrl": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced",
-      "foundOn": "1 Jan",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
       "id": "adobe-value-analyst-bangalore",
       "company": "Adobe",
       "role": "Value Analyst",
@@ -943,7 +1233,7 @@
       "applyUrl": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Value-Analyst_R174248",
       "sourceType": "official",
       "source": "workday",
-      "postedOn": "2026-12-17",
+      "postedOn": "2026-12-18",
       "careersUrl": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced",
       "foundOn": "1 Jan",
       "isNew": false,
@@ -5997,249 +6287,6 @@
         "max": 9,
         "estimated": true,
         "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "bosch-csw-integration-specialist-bangalore",
-      "company": "Bosch",
-      "role": "CSW Integration Specialist",
-      "location": "bangalore, India",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000167092809",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-12-15",
-      "foundOn": "24 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 1
-    },
-    {
-      "id": "bosch-csw-integration-specialist-telengana",
-      "company": "Bosch",
-      "role": "CSW Integration Specialist",
-      "location": "telengana, India",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000167092253",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-12-15",
-      "foundOn": "24 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 1
-    },
-    {
-      "id": "slb-slb-off-campus-drive-2027-full-stack-software-engineer-pune-apply-now-pune",
-      "company": "SLB",
-      "role": "SLB Off Campus Drive 2027 | Full Stack Software Engineer | Pune — Apply Now",
-      "location": "Pune",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://freshershunt.in/slb-off-campus-drive-2027/",
-      "sourceType": "aggregator",
-      "source": "rss:freshershunt",
-      "postedOn": "2026-12-23",
-      "foundOn": "24 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 4,
-        "max": 10,
-        "estimated": true,
-        "text": "₹4–10 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "data-analyst-data-analyst-jobs-for-freshers-india",
-      "company": "Data Analyst",
-      "role": "Data Analyst Jobs for Freshers",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://offcampusjobs4u.com/data-analyst-jobs-for-freshers/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-23",
-      "foundOn": "24 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 4,
-        "max": 10,
-        "estimated": true,
-        "text": "₹4–10 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "bosch-software-engineer-full-stack-coimbatore",
-      "company": "Bosch",
-      "role": "Software Engineer_Full_Stack",
-      "location": "coimbatore, India",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000168678530",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-12-23",
-      "foundOn": "23 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 8,
-        "max": 20,
-        "estimated": true,
-        "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "amazon-business-analyst-ii-gfs-ppt-job-10636320-bengaluru",
-      "company": "Amazon",
-      "role": "Business Analyst II, GFS PPT (Job 10636320)",
-      "location": "Bengaluru, Karnataka, IND",
-      "experience": "3+ yrs",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [
-        "Python",
-        "SQL",
-        "Machine Learning",
-        "Tableau",
-        "Excel"
-      ],
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10636320/business-analyst-ii-gfs-ppt",
-      "sourceType": "official",
-      "source": "amazon",
-      "postedOn": "2026-12-23",
-      "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
-      "foundOn": "23 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "bosch-in-rbai-product-audit-quality-management-in-bengaluru",
-      "company": "Bosch",
-      "role": "IN_RBAI_Product Audit – Quality Management_IN",
-      "location": "Bengaluru, KA, India",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000168678639",
-      "sourceType": "official",
-      "source": "smartrecruiters",
-      "postedOn": "2026-12-23",
-      "foundOn": "23 Dec",
-      "isNew": false,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "phoenix-phoenix-off-campus-drive-2027-software-developer-online-test-0-4-years-j",
-      "company": "Phoenix",
-      "role": "Phoenix Off Campus Drive 2027 | Software Developer Online Test (0–4 Years) | Jaipur / Bengaluru — Apply Now",
-      "location": "Jaipur / Bengaluru",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://freshershunt.in/phoenix-off-campus-drive-2027/",
-      "sourceType": "aggregator",
-      "source": "rss:freshershunt",
-      "postedOn": "2026-12-23",
-      "foundOn": "23 Dec",
-      "isNew": false,
-      "companyType": "unknown",
-      "salary": {
-        "min": 4,
-        "max": 10,
-        "estimated": true,
-        "text": "₹4–10 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "zensar-zensar-recruitment-2027-qa-engineer-jobs-for-freshers-india",
-      "company": "Zensar",
-      "role": "Zensar Recruitment 2027 – QA Engineer Jobs for Freshers",
-      "location": "India",
-      "experience": "Freshers",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [
-        "Oracle"
-      ],
-      "applyUrl": "https://offcampusjobs4u.com/zensar-recruitment-2027-qa-engineer/",
-      "sourceType": "aggregator",
-      "source": "rss:offcampusjobs4u",
-      "postedOn": "2026-12-23",
-      "foundOn": "23 Dec",
-      "isNew": false,
-      "companyType": "service",
-      "salary": {
-        "min": 3.5,
-        "max": 7,
-        "estimated": true,
-        "text": "₹3.5–7 LPA (est.)"
       },
       "similar": 0
     }
