@@ -1,7 +1,154 @@
 {
-  "refreshedAt": "2027-01-02T02:27:32+05:30",
-  "nextRefreshAt": "2027-01-02T06:57:00+05:30",
+  "refreshedAt": "2027-01-02T13:23:55+05:30",
+  "nextRefreshAt": "2027-01-02T18:57:00+05:30",
   "jobs": [
+    {
+      "id": "mongodb-software-engineer-3-atlas-clusters-gurugram",
+      "company": "MongoDB",
+      "role": "Software Engineer 3- Atlas Clusters",
+      "location": "Gurugram",
+      "experience": "3+ yrs",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [
+        "Java",
+        "C#",
+        "Go",
+        "MongoDB",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Communication"
+      ],
+      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
+      "sourceType": "official",
+      "source": "greenhouse",
+      "postedOn": "2026-12-09",
+      "foundOn": "2 Jan",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "zeta-technical-support-engineer-i-ii-hyderabad-bangalore",
+      "company": "Zeta",
+      "role": "Technical Support Engineer I/II",
+      "location": "Hyderabad/Bangalore",
+      "experience": "1+ yrs",
+      "category": "technical",
+      "tracks": [
+        "SDE",
+        "DevOps"
+      ],
+      "keywords": [
+        "SQL",
+        "PostgreSQL",
+        "Linux",
+        "Postman",
+        "Grafana",
+        "Communication"
+      ],
+      "applyUrl": "https://jobs.lever.co/zeta/d7608271-a46f-4783-b5a9-05737398d320",
+      "sourceType": "official",
+      "source": "lever",
+      "postedOn": "2026-11-19",
+      "foundOn": "2 Jan",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "bosch-mes-application-engineer-ecf2-bengaluru",
+      "company": "Bosch",
+      "role": "MES Application Engineer-ECF2",
+      "location": "bengaluru, India",
+      "experience": "Entry level",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000168461099",
+      "sourceType": "official",
+      "source": "smartrecruiters",
+      "postedOn": "2026-12-22",
+      "foundOn": "2 Jan",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 8,
+        "max": 20,
+        "estimated": true,
+        "text": "₹8–20 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "bosch-in-rbic-senior-manager-esp-bu-ctg-in-kurli",
+      "company": "Bosch",
+      "role": "IN_RBIC_Senior_Manager_ESP_BU_CTG_IN",
+      "location": "Kurli, MH, India",
+      "experience": "Entry level",
+      "category": "non-technical",
+      "tracks": [
+        "Non-tech"
+      ],
+      "keywords": [],
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000168584904",
+      "sourceType": "official",
+      "source": "smartrecruiters",
+      "postedOn": "2026-12-22",
+      "foundOn": "2 Jan",
+      "isNew": true,
+      "companyType": "product",
+      "salary": {
+        "min": 4,
+        "max": 9,
+        "estimated": true,
+        "text": "₹4–9 LPA (est.)"
+      },
+      "similar": 0
+    },
+    {
+      "id": "iqvia-iqvia-off-campus-drive-2027-software-development-engineer-1-bengaluru-appl",
+      "company": "IQVIA",
+      "role": "IQVIA Off Campus Drive 2027 | Software Development Engineer 1 | Bengaluru — Apply Now",
+      "location": "Bengaluru",
+      "experience": "Freshers",
+      "category": "technical",
+      "tracks": [
+        "SDE"
+      ],
+      "keywords": [],
+      "applyUrl": "https://freshershunt.in/iqvia-off-campus-drive-2027/",
+      "sourceType": "aggregator",
+      "source": "rss:freshershunt",
+      "postedOn": "2027-01-02",
+      "foundOn": "2 Jan",
+      "isNew": true,
+      "companyType": "unknown",
+      "salary": {
+        "min": 4,
+        "max": 10,
+        "estimated": true,
+        "text": "₹4–10 LPA (est.)"
+      },
+      "similar": 0
+    },
     {
       "id": "amazon-sde-i-intern-amazon-university-talent-acquisition-job-10627794-bengaluru",
       "company": "Amazon",
@@ -27,7 +174,7 @@
       "postedOn": "2026-12-14",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "2 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": null,
@@ -58,7 +205,7 @@
       "postedOn": "2026-11-27",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "2 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -88,7 +235,7 @@
       "postedOn": "2026-12-21",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "2 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -118,7 +265,7 @@
       "postedOn": "2026-12-21",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "2 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -148,7 +295,7 @@
       "postedOn": "2026-12-21",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "2 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -178,7 +325,7 @@
       "postedOn": "2026-12-21",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "2 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -208,7 +355,7 @@
       "postedOn": "2026-12-21",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND",
       "foundOn": "2 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 15,
@@ -217,114 +364,6 @@
         "text": "₹15–35 LPA (est.)"
       },
       "similar": 15
-    },
-    {
-      "id": "visa-technical-client-support-analyst-in-bengaluru",
-      "company": "Visa",
-      "role": "Technical Client Support Analyst",
-      "location": "IN - Bengaluru, India",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Technical-Client-Support-Analyst_REF092058W-2",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-24",
-      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
-      "foundOn": "2 Jan",
-      "isNew": true,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "visa-client-consulting-analyst-data-science-exp-in-portfolio-analytics-mandate-i",
-      "company": "Visa",
-      "role": "Client Consulting Analyst(Data Science exp in Portfolio Analytics mandate)",
-      "location": "IN - Bengaluru, India",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "AI/ML"
-      ],
-      "keywords": [],
-      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Portfolio-Specialist_REF089167W",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-16",
-      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
-      "foundOn": "2 Jan",
-      "isNew": true,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "visa-financial-analyst-revenue-contract-accounting-experience-is-a-must-with-ca-",
-      "company": "Visa",
-      "role": "Financial Analyst(Revenue/Contract Accounting experience is a must with CA/CPA/ICWA or equivalent)",
-      "location": "IN - Bengaluru, India",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Financial-Analyst_REF090735W-1",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-09",
-      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
-      "foundOn": "2 Jan",
-      "isNew": true,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "visa-finance-analyst-it-sox-audit-in-bengaluru",
-      "company": "Visa",
-      "role": "Finance Analyst (IT SOX Audit)",
-      "location": "IN - Bengaluru, India",
-      "experience": "Entry level",
-      "category": "technical",
-      "tracks": [
-        "SDE"
-      ],
-      "keywords": [],
-      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Finance-Analyst--IT-SOX-Audit-_REF090608W",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-03",
-      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
-      "foundOn": "2 Jan",
-      "isNew": true,
-      "companyType": "product",
-      "salary": {
-        "min": 15,
-        "max": 35,
-        "estimated": true,
-        "text": "₹15–35 LPA (est.)"
-      },
-      "similar": 0
     },
     {
       "id": "zeta-site-reliability-engineer-ii-bangalore",
@@ -353,7 +392,7 @@
       "source": "lever",
       "postedOn": "2026-11-18",
       "foundOn": "2 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
@@ -389,67 +428,13 @@
       "source": "greenhouse",
       "postedOn": "2026-12-02",
       "foundOn": "2 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
         "max": 20,
         "estimated": true,
         "text": "₹8–20 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "visa-service-experience-analyst-in-bengaluru",
-      "company": "Visa",
-      "role": "Service Experience Analyst",
-      "location": "IN - Bengaluru, India",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Service-Experience-Analyst_REF092112W",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-31",
-      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
-      "foundOn": "2 Jan",
-      "isNew": true,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
-      },
-      "similar": 0
-    },
-    {
-      "id": "visa-associate-finance-analyst-in-bengaluru",
-      "company": "Visa",
-      "role": "Associate Finance Analyst",
-      "location": "IN - Bengaluru, India",
-      "experience": "Entry level",
-      "category": "non-technical",
-      "tracks": [
-        "Non-tech"
-      ],
-      "keywords": [],
-      "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Associate-Finance-Analyst_REF092125W",
-      "sourceType": "official",
-      "source": "workday",
-      "postedOn": "2026-12-25",
-      "careersUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa",
-      "foundOn": "2 Jan",
-      "isNew": true,
-      "companyType": "product",
-      "salary": {
-        "min": 4,
-        "max": 9,
-        "estimated": true,
-        "text": "₹4–9 LPA (est.)"
       },
       "similar": 0
     },
@@ -471,7 +456,7 @@
       "source": "lever",
       "postedOn": "2026-11-26",
       "foundOn": "2 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": null,
@@ -497,7 +482,7 @@
       "source": "smartrecruiters",
       "postedOn": "2026-12-22",
       "foundOn": "2 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 4,
@@ -523,7 +508,7 @@
       "source": "rss:freshershunt",
       "postedOn": "2027-01-01",
       "foundOn": "2 Jan",
-      "isNew": true,
+      "isNew": false,
       "companyType": "product",
       "salary": {
         "min": 8,
